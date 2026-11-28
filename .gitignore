@@ -1,0 +1,22 @@
+node_modules/
+.next/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.turbo/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# AI development tools
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
+
+# Generated Prisma client
+/backend/generated/prisma/
