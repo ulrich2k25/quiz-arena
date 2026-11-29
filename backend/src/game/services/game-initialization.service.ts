@@ -1,0 +1,399 @@
+import {
+  Injectable,
+  BadRequestException,
+  ConflictException,
+  NotFoundException,
+} from '@nestjs/common';
+
+import { randomInt } from 'node:crypto';
+
+import {
+  PrismaService,
+} from '../../prisma/prisma.service.js';
+
+import {
+  QuestionSelectionService,
+} from '../../questions/services/question-selection.service.js';
+
+import {
+  GameRuntimeService,
+} from './game-runtime.service.js';
+
+import {
+  GAME_RULES,
+} from '../config/game-rules.js';
+
+import type {
+  RuntimeGameState,
+  GameMode,
+  GamePlayerType,
+} from '../types/game-state.js';
+
+@Injectable()
+export class GameInitializationService {
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly selection: QuestionSelectionService,
+    private readonly runtime: GameRuntimeService,
+  ) {}
+
+  private shuffle<T>(items: T[]): T[] {
+    const result = [...items];
+
+    for (let i = result.length - 1; i > 0; i--) {
+      const j = randomInt(i + 1);
+
+      [result[i], result[j]] =
+        [result[j], result[i]];
+    }
+
+    return result;
+  }
+
+  private validateParticipants(
+    mode: GameMode,
+    players: {
+      type: GamePlayerType;
+      isConnected: boolean;
+    }[],
+  ): void {
+    const humans = players.filter(
+      player =>
+        player.type === 'HUMAN' &&
+        player.isConnected,
+    ).length;
+
+    const bots = players.filter(
+      player =>
+        player.type === 'BOT' &&
+        player.isConnected,
+    ).length;
+
+    const total = humans + bots;
+
+    if (total > GAME_RULES.MAX_PLAYERS) {
+      throw new BadRequestException(
+        'TOO_MANY_PLAYERS',
+      );
+    }
+
+    let valid = false;
+
+    switch (mode) {
+      case 'SOLO_TRAINING':
+        valid = humans === 1 && bots === 0;
+        break;
+
+      case 'SOLO_BATTLE':
+        valid = humans === 1 && bots >= 1;
+        break;
+
+      case 'LOCAL':
+      case 'ONLINE':
+        valid = humans >= 2 && bots === 0;
+        break;
+
+      case 'HYBRID':
+        valid = humans >= 1 && bots >= 1;
+        break;
+    }
+
+    if (!valid) {
+      throw new BadRequestException(
+        'INVALID_PARTICIPANTS_FOR_GAME_MODE',
+      );
+    }
+  }
+
+  async initialize(
+    roomId: string,
+    replay = false,
+  ) {
+    const previousState = this.runtime.find(roomId);
+
+    if (
+      previousState &&
+      (!replay || previousState.phase !== 'FINISHED')
+    ) {
+      throw new ConflictException(
+        'GAME_ALREADY_EXISTS',
+      );
+    }
+
+    const room = await this.prisma.gameRoom.findUnique({
+      where: {
+        id: roomId,
+      },
+      include: {
+        players: true,
+        categories: true,
+      },
+    });
+
+    if (!room) {
+      throw new NotFoundException(
+        'ROOM_NOT_FOUND',
+      );
+    }
+
+    const expectedStatus =
+      replay ? 'FINISHED' : 'WAITING';
+
+    if (room.status !== expectedStatus) {
+      throw new ConflictException(
+        'ROOM_NOT_WAITING',
+      );
+    }
+
+    const connectedPlayers = room.players.filter(
+      player => player.isConnected,
+    );
+
+    this.validateParticipants(
+      room.mode,
+      connectedPlayers,
+    );
+
+    const selectedIds = await this.selection.select({
+      language: room.language,
+      count: room.questionCount,
+      difficulty: room.difficulty,
+      categoryIds: room.categories.map(
+        category => category.categoryId,
+      ),
+    });
+
+    const reserveIds =
+      room.mode === 'SOLO_TRAINING'
+        ? []
+        : await this.selection.select({
+            language: room.language,
+            count: 10,
+            difficulty: room.difficulty,
+            categoryIds: room.categories.map(
+              category => category.categoryId,
+            ),
+            excludeIds: selectedIds,
+            allowPartial: true,
+          });
+
+    const state = await this.prisma.$transaction(async tx => {
+      const startedAt = new Date();
+
+      const updatedRoom = await tx.gameRoom.updateMany({
+        where: {
+          id: room.id,
+          status: expectedStatus,
+        },
+        data: {
+          status: 'IN_PROGRESS',
+          startedAt,
+          finishedAt: null,
+        },
+      });
+
+      if (updatedRoom.count !== 1) {
+        throw new ConflictException(
+          'GAME_ALREADY_STARTED',
+        );
+      }
+
+      const players = await tx.player.findMany({
+        where: {
+          roomId: room.id,
+          isConnected: true,
+        },
+      });
+
+      this.validateParticipants(
+        room.mode,
+        players,
+      );
+
+      const questions = await tx.question.findMany({
+        where: {
+          id: { in: selectedIds },
+          status: 'APPROVED',
+          language: room.language,
+          category: {
+            isActive: true,
+          },
+        },
+        include: {
+          category: true,
+          options: true,
+        },
+      });
+
+      if (questions.length !== selectedIds.length) {
+        throw new ConflictException(
+          'QUESTION_SELECTION_CHANGED',
+        );
+      }
+
+      const previousMatch =
+        await tx.gameMatch.findFirst({
+          where: { roomId: room.id },
+          orderBy: { number: 'desc' },
+          select: { number: true },
+        });
+
+      const match = await tx.gameMatch.create({
+        data: {
+          roomId: room.id,
+          number: (previousMatch?.number ?? 0) + 1,
+          status: 'IN_PROGRESS',
+          startedAt,
+        },
+      });
+
+      const gameQuestions = [];
+
+      for (const [position, questionId] of selectedIds.entries()) {
+        const question = questions.find(
+          item => item.id === questionId,
+        )!;
+
+        if (
+          question.options.length !== 4 ||
+          question.options.filter(
+            option => option.isCorrect,
+          ).length !== 1
+        ) {
+          throw new BadRequestException(
+            'INVALID_QUESTION_OPTIONS',
+          );
+        }
+
+        const gameQuestion = await tx.gameQuestion.create({
+          data: {
+            roomId: room.id,
+            matchId: match.id,
+            questionId,
+            position,
+            status: 'PENDING',
+          },
+        });
+
+        gameQuestions.push({
+          id: question.id,
+          gameQuestionId: gameQuestion.id,
+          text: question.text,
+          explanation: question.explanation,
+          category: question.category.name,
+          categorySlug: question.category.slug,
+          difficulty: question.difficulty,
+          options: this.shuffle(
+            question.options.map(option => ({
+              id: option.id,
+              text: option.text,
+              isCorrect: option.isCorrect,
+            })),
+          ),
+        });
+      }
+
+      await tx.player.updateMany({
+        where: {
+          roomId: room.id,
+        },
+        data: {
+          score: 0,
+        },
+      });
+
+      const reserveQuestions = reserveIds.length > 0
+        ? await tx.question.findMany({
+            where: {
+              id: { in: reserveIds },
+              status: 'APPROVED',
+              language: room.language,
+              category: { isActive: true },
+            },
+            include: {
+              category: true,
+              options: true,
+            },
+          })
+        : [];
+
+      const runtimeState: RuntimeGameState = {
+        regularQuestionCount: room.questionCount,
+        tieBreak: null,
+
+        reserveQuestions: this.shuffle(
+          reserveQuestions.map(question => ({
+            id: question.id,
+            text: question.text,
+            explanation: question.explanation,
+            category: question.category.name,
+            categorySlug: question.category.slug,
+            difficulty: question.difficulty,
+            options: this.shuffle(
+              question.options.map(option => ({
+                id: option.id,
+                text: option.text,
+                isCorrect: option.isCorrect,
+              })),
+            ),
+          })),
+        ),
+
+        roomId: room.id,
+        matchId: match.id,
+        roomCode: room.code,
+        mode: room.mode,
+
+        phase: 'LOBBY',
+
+        questions: gameQuestions,
+        currentQuestionIndex: 0,
+
+        players: players.map(player => ({
+          id: player.id,
+          nickname: player.nickname,
+          color: player.color,
+          avatar: player.avatar,
+          type: player.type,
+          botProfileId: player.botProfileId,
+          score: 0,
+          isConnected: player.isConnected,
+          correctAnswers: 0,
+          incorrectAnswers: 0,
+          totalReactionTimeMs: 0,
+          buzzCount: 0,
+        })),
+
+        buzzTimeSeconds: room.buzzTimeSeconds,
+        answerTimeSeconds: room.answerTimeSeconds,
+
+        phaseStartedAt: null,
+        phaseEndsAt: null,
+        buzzOpenedAt: null,
+
+        activePlayerId: null,
+        attemptedPlayerIds: [],
+
+        roundResult: null,
+
+        startedAt: startedAt.getTime(),
+        finishedAt: null,
+
+        version: (previousState?.version ?? 0) + 1,
+      };
+
+      return runtimeState;
+    }, {
+      isolationLevel: 'Serializable',
+      timeout: 30000,
+    });
+
+    if (previousState) {
+      this.runtime.remove(roomId);
+    }
+
+    this.runtime.create(state);
+
+    return state;
+  }
+}

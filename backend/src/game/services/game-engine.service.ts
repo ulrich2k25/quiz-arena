@@ -1,0 +1,724 @@
+import {
+  Injectable,
+  OnModuleDestroy,
+} from '@nestjs/common';
+
+import { EventEmitter } from 'node:events';
+
+import {
+  GamePersistenceService,
+} from './game-persistence.service.js';
+
+import {
+  GamePersistenceQueueService,
+} from './game-persistence-queue.service.js';
+
+import type {
+  GameAttempt,
+} from '../types/game-attempt.js';
+
+import {
+  GameAttemptService,
+} from './game-attempt.service.js';
+
+import {
+  BotControllerService,
+} from '../bots/bot-controller.service.js';
+
+import type {
+  ScheduledBotAction,
+} from '../bots/bot-scheduler.service.js';
+
+import {
+  GameInitializationService,
+} from './game-initialization.service.js';
+
+import {
+  GameRuntimeService,
+} from './game-runtime.service.js';
+
+import {
+  GameTransitionService,
+} from './game-transition.service.js';
+
+import {
+  GameTimerService,
+} from './game-timer.service.js';
+
+import {
+  GameTimeoutService,
+} from './game-timeout.service.js';
+
+import {
+  GameBuzzerService,
+} from './game-buzzer.service.js';
+
+import {
+  GameAnswerService,
+} from './game-answer.service.js';
+
+import {
+  GameStateService,
+} from './game-state.service.js';
+
+@Injectable()
+export class GameEngineService implements OnModuleDestroy {
+  private readonly events = new EventEmitter();
+
+  private readonly startingRooms =
+    new Set<string>();
+
+  constructor(
+    private readonly initialization: GameInitializationService,
+    private readonly runtime: GameRuntimeService,
+    private readonly transitions: GameTransitionService,
+    private readonly timers: GameTimerService,
+    private readonly timeouts: GameTimeoutService,
+    private readonly buzzer: GameBuzzerService,
+    private readonly answers: GameAnswerService,
+    private readonly gameState: GameStateService,
+    private readonly botController: BotControllerService,
+    private readonly attempts: GameAttemptService,
+    private readonly persistence: GamePersistenceService,
+    private readonly persistenceQueue: GamePersistenceQueueService,
+  ) {}
+
+  onEvent(
+    listener: (
+      roomId: string,
+      event: string,
+      payload: unknown,
+    ) => void,
+  ): () => void {
+    this.events.on('game-event', listener);
+
+    return () => {
+      this.events.off('game-event', listener);
+    };
+  }
+
+  private emit(
+    roomId: string,
+    event: string,
+    payload: unknown,
+  ): void {
+    this.events.emit(
+      'game-event',
+      roomId,
+      event,
+      payload,
+    );
+  }
+
+  private publishState(roomId: string): void {
+    const state = this.runtime.get(roomId);
+
+    this.emit(
+      roomId,
+      'game:state',
+      this.gameState.toPublicState(state),
+    );
+  }
+
+  getState(roomId: string) {
+    return this.gameState.toPublicState(
+      this.runtime.get(roomId),
+    );
+  }
+
+  hasGame(roomId: string): boolean {
+    return this.runtime.has(roomId);
+  }
+
+  updatePlayerPresence(
+    roomId: string,
+    playerId: string,
+    isConnected: boolean,
+  ): void {
+    const state = this.runtime.find(roomId);
+
+    if (!state) {
+      return;
+    }
+
+    const player = state.players.find(
+      item => item.id === playerId,
+    );
+
+    if (!player || player.isConnected === isConnected) {
+      return;
+    }
+
+    player.isConnected = isConnected;
+
+    this.publishState(roomId);
+  }
+
+  pause(roomId: string) {
+    const state = this.runtime.get(roomId);
+
+    if (state.pause) {
+      throw new Error('GAME_ALREADY_PAUSED');
+    }
+
+    if (
+      state.phase === 'LOBBY' ||
+      state.phase === 'FINISHED' ||
+      state.phaseEndsAt === null
+    ) {
+      throw new Error('PAUSE_NOT_AVAILABLE');
+    }
+
+    const now = Date.now();
+
+    if (now >= state.phaseEndsAt) {
+      throw new Error('PHASE_ALREADY_EXPIRED');
+    }
+
+    state.pause = {
+      pausedAt: now,
+      remainingMs: state.phaseEndsAt - now,
+      originalPhaseStartedAt: state.phaseStartedAt,
+      originalBuzzOpenedAt: state.buzzOpenedAt,
+      resumeAt: null,
+    };
+
+    state.phaseEndsAt = null;
+    state.version++;
+
+    this.timers.cancel(roomId);
+    this.botController.cancelRoom(roomId);
+
+    this.publishState(roomId);
+
+    return this.getState(roomId);
+  }
+
+  resume(roomId: string) {
+    const state = this.runtime.get(roomId);
+    const pause = state.pause;
+
+    if (!pause) {
+      throw new Error('GAME_NOT_PAUSED');
+    }
+
+    if (pause.resumeAt !== null) {
+      throw new Error('RESUME_ALREADY_SCHEDULED');
+    }
+
+    pause.resumeAt = Date.now() + 3000;
+    state.version++;
+
+    const expectedVersion = state.version;
+
+    this.timers.schedule(
+      roomId,
+      pause.resumeAt,
+      () => {
+        const current = this.runtime.find(roomId);
+
+        if (
+          !current ||
+          current.version !== expectedVersion ||
+          !current.pause
+        ) {
+          return;
+        }
+
+        const savedPause = current.pause;
+        const now = Date.now();
+
+        const pausedDuration =
+          now - savedPause.pausedAt;
+
+        current.phaseStartedAt =
+          savedPause.originalPhaseStartedAt === null
+            ? null
+            : savedPause.originalPhaseStartedAt +
+              pausedDuration;
+
+        current.buzzOpenedAt =
+          savedPause.originalBuzzOpenedAt === null
+            ? null
+            : savedPause.originalBuzzOpenedAt +
+              pausedDuration;
+
+        current.phaseEndsAt =
+          now + savedPause.remainingMs;
+
+        this.attempts.shiftPendingAttempt(
+          roomId,
+          pausedDuration,
+        );
+
+        current.pause = null;
+        current.version++;
+
+        this.scheduleNextTransition(roomId);
+        this.publishState(roomId);
+      },
+    );
+
+    this.publishState(roomId);
+
+    return this.getState(roomId);
+  }
+
+  async start(roomId: string) {
+    return this.startMatch(roomId, false);
+  }
+
+  async replay(roomId: string) {
+    return this.startMatch(roomId, true);
+  }
+
+  private async startMatch(
+    roomId: string,
+    replay: boolean,
+  ) {
+    if (this.startingRooms.has(roomId)) {
+      throw new Error('MATCH_START_IN_PROGRESS');
+    }
+
+    this.startingRooms.add(roomId);
+
+    try {
+      if (replay) {
+        const previous = this.runtime.get(roomId);
+
+        if (previous.phase !== 'FINISHED') {
+          throw new Error('GAME_NOT_FINISHED');
+        }
+
+        try {
+          await this.persistenceQueue.flush(roomId);
+        } catch (error) {
+          if (
+            !(error instanceof Error) ||
+            error.message !== 'PERSISTENCE_JOBS_FAILED'
+          ) {
+            throw error;
+          }
+
+          const retried =
+            this.persistenceQueue.retryFailed(roomId);
+
+          if (retried === 0) {
+            throw error;
+          }
+
+          await this.persistenceQueue.flush(roomId);
+        }
+
+        this.timers.cancel(roomId);
+        this.attempts.clearRoom(roomId);
+      }
+
+      const state =
+        await this.initialization.initialize(
+          roomId,
+          replay,
+        );
+
+      this.transitions.startCountdown(state);
+
+      this.scheduleNextTransition(roomId);
+
+      this.publishState(roomId);
+
+      return this.getState(roomId);
+
+    } finally {
+      this.startingRooms.delete(roomId);
+    }
+  }
+
+  buzz(
+    roomId: string,
+    playerId: string,
+    gameQuestionId: string,
+  ) {
+    if (this.runtime.get(roomId).pause) {
+      throw new Error('GAME_PAUSED');
+    }
+
+    const result = this.buzzer.buzz(
+      roomId,
+      playerId,
+      gameQuestionId,
+    );
+
+    this.attempts.registerBuzz(
+      roomId,
+      gameQuestionId,
+      playerId,
+      result.buzzedAt,
+      result.reactionTimeMs,
+    );
+
+    this.scheduleNextTransition(roomId);
+
+    this.emit(
+      roomId,
+      'game:buzz-accepted',
+      result,
+    );
+
+    this.publishState(roomId);
+
+    return result;
+  }
+
+  answer(
+    roomId: string,
+    playerId: string,
+    gameQuestionId: string,
+    optionId: string,
+  ) {
+    if (this.runtime.get(roomId).pause) {
+      throw new Error('GAME_PAUSED');
+    }
+
+    const result = this.answers.answer(
+      roomId,
+      playerId,
+      gameQuestionId,
+      optionId,
+    );
+
+    const attempt = this.attempts.completeAttempt(
+      roomId,
+      gameQuestionId,
+      playerId,
+      result.selectedOptionId,
+      result.isCorrect,
+      result.points,
+      result.answeredAt,
+    );
+
+    this.persistAttempt(attempt);
+
+    this.persistCompletedQuestion(roomId);
+
+    this.scheduleNextTransition(roomId);
+
+    this.emit(
+      roomId,
+      'game:answer-result',
+      {
+        ...result,
+        selectedOptionId: result.isCorrect
+          ? result.selectedOptionId
+          : null,
+      },
+    );
+
+    this.publishState(roomId);
+
+    return result;
+  }
+
+  private persistCompletedQuestion(
+    roomId: string,
+  ): void {
+    const state = this.runtime.get(roomId);
+
+    if (state.phase !== 'ROUND_RESULT') {
+      return;
+    }
+
+    const question =
+      state.questions[state.currentQuestionIndex];
+
+    if (!question) {
+      return;
+    }
+
+    const gameQuestionId = question.gameQuestionId;
+
+    this.persistenceQueue.enqueue(
+      roomId,
+      `question-completed:${gameQuestionId}`,
+      () => this.persistence.completeQuestion(
+        gameQuestionId,
+      ),
+    );
+  }
+
+  private persistFinishedGame(
+    roomId: string,
+  ): void {
+    const state = this.runtime.get(roomId);
+
+    if (state.phase !== 'FINISHED') {
+      return;
+    }
+
+    const snapshot = structuredClone(state);
+
+    this.persistenceQueue.enqueue(
+      roomId,
+      `game-finished:${snapshot.matchId}`,
+      async () => {
+        await this.persistence.finishGame(snapshot);
+
+        this.attempts.clearRoom(roomId);
+      },
+    );
+  }
+
+  private persistAttempt(
+    attempt: GameAttempt,
+  ): void {
+    const answeredAt = attempt.answeredAt;
+    const isCorrect = attempt.isCorrect;
+
+    if (
+      answeredAt === null ||
+      isCorrect === null
+    ) {
+      return;
+    }
+
+    const input = {
+      playerId: attempt.playerId,
+      gameQuestionId: attempt.gameQuestionId,
+      selectedOptionId: attempt.selectedOptionId,
+      isCorrect,
+      points: attempt.points,
+      reactionTimeMs: attempt.reactionTimeMs,
+      answerTimeMs: attempt.answerTimeMs,
+      buzzedAt: attempt.buzzedAt,
+      answeredAt,
+    };
+
+    this.persistenceQueue.enqueue(
+      attempt.roomId,
+      `answer:${attempt.gameQuestionId}:${attempt.playerId}`,
+      () => this.persistence.saveAnswer(input),
+    );
+  }
+
+  private isBotActionValid(
+    action: ScheduledBotAction,
+  ): boolean {
+    const state = this.runtime.find(action.roomId);
+
+    if (
+      !state ||
+      state.version !== action.phaseVersion ||
+      state.phaseEndsAt === null ||
+      Date.now() >= state.phaseEndsAt
+    ) {
+      return false;
+    }
+
+    const question =
+      state.questions[state.currentQuestionIndex];
+
+    if (
+      !question ||
+      question.gameQuestionId !== action.gameQuestionId
+    ) {
+      return false;
+    }
+
+    const player = state.players.find(
+      item => item.id === action.playerId,
+    );
+
+    if (
+      !player ||
+      player.type !== 'BOT' ||
+      !player.isConnected
+    ) {
+      return false;
+    }
+
+    if (action.type === 'BUZZ') {
+      return (
+        state.phase === 'BUZZ_OPEN' &&
+        !state.attemptedPlayerIds.includes(player.id)
+      );
+    }
+
+    return (
+      state.phase === 'ANSWERING' &&
+      state.activePlayerId === player.id
+    );
+  }
+
+  private synchronizeBots(roomId: string): void {
+    const state = this.runtime.get(roomId);
+
+    this.botController.synchronize(state, {
+      buzz: action => {
+        if (!this.isBotActionValid(action)) {
+          return;
+        }
+
+        this.buzz(
+          action.roomId,
+          action.playerId,
+          action.gameQuestionId,
+        );
+      },
+
+      answer: (action, optionId) => {
+        if (!this.isBotActionValid(action)) {
+          return;
+        }
+
+        this.answer(
+          action.roomId,
+          action.playerId,
+          action.gameQuestionId,
+          optionId,
+        );
+      },
+    });
+  }
+
+  private scheduleNextTransition(
+    roomId: string,
+    synchronizeBots = true,
+  ): void {
+    this.timers.cancel(roomId);
+
+    const state = this.runtime.get(roomId);
+
+    if (synchronizeBots) {
+      this.synchronizeBots(roomId);
+    }
+
+    if (
+      state.phase === 'FINISHED' ||
+      state.phaseEndsAt === null
+    ) {
+      return;
+    }
+
+    const expectedVersion = state.version;
+    const deadline = state.phaseEndsAt;
+
+    this.timers.schedule(
+      roomId,
+      deadline,
+      () => {
+        const previousState = this.runtime.find(roomId);
+
+        const expiredAttempt =
+          previousState?.phase === 'ANSWERING' &&
+          previousState.activePlayerId
+            ? {
+                playerId: previousState.activePlayerId,
+                gameQuestionId:
+                  previousState.questions[
+                    previousState.currentQuestionIndex
+                  ]?.gameQuestionId,
+                answeredAt: previousState.phaseEndsAt,
+              }
+            : null;
+
+        const previousQuestionCount =
+          previousState?.questions.length ?? 0;
+
+        const result = this.timeouts.handleTimeout(
+          roomId,
+          expectedVersion,
+        );
+
+        const currentState = this.runtime.find(roomId);
+
+        if (
+          result &&
+          currentState?.tieBreak &&
+          currentState.questions.length > previousQuestionCount
+        ) {
+          const question = currentState.questions[
+            currentState.currentQuestionIndex
+          ];
+
+          if (question) {
+            const input = {
+              id: question.gameQuestionId,
+              roomId: currentState.roomId,
+              matchId: currentState.matchId,
+              questionId: question.id,
+              position: currentState.currentQuestionIndex,
+            };
+
+            this.persistenceQueue.enqueue(
+              roomId,
+              `tie-break:${question.gameQuestionId}`,
+              () => this.persistence.saveTieBreakQuestion(input),
+            );
+          }
+        }
+
+        if (!result) {
+          const current = this.runtime.find(roomId);
+
+          if (
+            current &&
+            current.version === expectedVersion &&
+            current.phaseEndsAt !== null
+          ) {
+            this.scheduleNextTransition(
+              roomId,
+              false,
+            );
+          }
+
+          return;
+        }
+
+        if (
+          result.previousPhase === 'ANSWERING' &&
+          expiredAttempt &&
+          expiredAttempt.gameQuestionId &&
+          expiredAttempt.answeredAt !== null
+        ) {
+          const attempt = this.attempts.completeAttempt(
+            roomId,
+            expiredAttempt.gameQuestionId,
+            expiredAttempt.playerId,
+            null,
+            false,
+            0,
+            expiredAttempt.answeredAt,
+          );
+
+          this.persistAttempt(attempt);
+        }
+
+        this.persistCompletedQuestion(roomId);
+
+        this.scheduleNextTransition(roomId);
+
+        this.emit(
+          roomId,
+          'game:phase-changed',
+          result,
+        );
+
+        this.publishState(roomId);
+
+        if (result.phase === 'FINISHED') {
+          this.persistFinishedGame(roomId);
+
+          this.emit(
+            roomId,
+            'game:finished',
+            this.getState(roomId),
+          );
+        }
+      },
+    );
+  }
+
+  onModuleDestroy(): void {
+    this.timers.cancelAll();
+    this.events.removeAllListeners();
+  }
+}
