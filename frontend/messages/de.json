@@ -118,6 +118,9 @@
     "local": "Lokaler Modus",
     "online": "Online-Modus",
     "invalidSession": "Deine Sitzung ist nicht mehr gültig.",
-    "startUnavailable": "Die Spiellogik ist noch nicht verfügbar."
+    "startUnavailable": "Die Spiellogik ist noch nicht verfügbar.",
+    "interruptedTitle": "Spiel unterbrochen",
+    "interruptedDescription": "Dieses Spiel wurde unterbrochen und kann nicht fortgesetzt werden. Du kannst einen neuen Raum erstellen.",
+    "createNewRoom": "Neuen Raum erstellen"
   }
 }

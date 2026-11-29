@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "mathematics",
+  "questions": [
+    {
+      "text": "Combien font 7 × 8 ?",
+      "difficulty": "EASY",
+      "explanation": "Le produit de 7 et 8 est 56.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "56",
+          "isCorrect": true
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "48",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien font 144 ÷ 12 ?",
+      "difficulty": "EASY",
+      "explanation": "Douze multiplié par douze donne 144.",
+      "options": [
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel est le double de 37 ?",
+      "difficulty": "EASY",
+      "explanation": "37 multiplié par 2 donne 74.",
+      "options": [
+        {
+          "text": "77",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": true
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de côtés possède un hexagone ?",
+      "difficulty": "EASY",
+      "explanation": "Un hexagone est un polygone à six côtés.",
+      "options": [
+        {
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien représentent 50 % de 80 ?",
+      "difficulty": "EASY",
+      "explanation": "Cinquante pour cent représentent la moitié.",
+      "options": [
+        {
+          "text": "40",
+          "isCorrect": true
+        },
+        {
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "60",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle est la racine carrée positive de 225 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La racine carrée positive de 225 est 15, car 15 multiplié par 15 donne 225.",
+      "options": [
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle est l'aire d'un triangle de base 12 cm et de hauteur 7 cm ?",
+      "difficulty": "MEDIUM",
+      "explanation": "L'aire est égale à la base multipliée par la hauteur, divisée par deux.",
+      "options": [
+        {
+          "text": "38 cm²",
+          "isCorrect": false
+        },
+        {
+          "text": "84 cm²",
+          "isCorrect": false
+        },
+        {
+          "text": "42 cm²",
+          "isCorrect": true
+        },
+        {
+          "text": "19 cm²",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle valeur de x vérifie 3x + 7 = 22 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "En soustrayant 7, puis en divisant par 3, on obtient x = 5.",
+      "options": [
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel est le plus petit multiple commun de 12 et 18 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "36 est le plus petit entier positif divisible par 12 et par 18.",
+      "options": [
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle est la moyenne arithmétique de 8, 12 et 19 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La somme est 39. Divisée par 3, elle donne 13.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": true
+        },
+        {
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle est la valeur du déterminant de la matrice [[3,2],[5,4]] ?",
+      "difficulty": "HARD",
+      "explanation": "Le déterminant vaut 3 × 4 moins 2 × 5, soit 2.",
+      "options": [
+        {
+          "text": "2",
+          "isCorrect": true
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "-2",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle est la dérivée de f(x) = x³ + 2x ?",
+      "difficulty": "HARD",
+      "explanation": "La dérivée de x³ est 3x² et celle de 2x est 2.",
+      "options": [
+        {
+          "text": "3x + 2",
+          "isCorrect": false
+        },
+        {
+          "text": "3x²",
+          "isCorrect": false
+        },
+        {
+          "text": "3x² + 2",
+          "isCorrect": true
+        },
+        {
+          "text": "x² + 2",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de sous-ensembles possède un ensemble de six éléments ?",
+      "difficulty": "HARD",
+      "explanation": "Chaque élément peut être inclus ou exclu : il existe donc 2⁶ sous-ensembles.",
+      "options": [
+        {
+          "text": "720",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": true
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "32",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle est la somme des dix premiers entiers strictement positifs ?",
+      "difficulty": "HARD",
+      "explanation": "La formule n(n+1)/2 donne 10 × 11 ÷ 2 = 55.",
+      "options": [
+        {
+          "text": "55",
+          "isCorrect": true
+        },
+        {
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "text": "65",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de permutations distinctes existe-t-il pour quatre éléments différents ?",
+      "difficulty": "HARD",
+      "explanation": "Le nombre de permutations est 4! = 4 × 3 × 2 × 1.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": true
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

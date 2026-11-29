@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "science",
+  "questions": [
+    {
+      "text": "Quelle planète est la plus proche du Soleil ?",
+      "difficulty": "EASY",
+      "explanation": "Mercure est la première planète du Système solaire.",
+      "options": [
+        {
+          "text": "Jupiter",
+          "isCorrect": false
+        },
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Vénus",
+          "isCorrect": false
+        },
+        {
+          "text": "Mercure",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel organe pompe le sang dans le corps humain ?",
+      "difficulty": "EASY",
+      "explanation": "Le cœur assure la circulation du sang dans l'organisme.",
+      "options": [
+        {
+          "text": "Poumon",
+          "isCorrect": false
+        },
+        {
+          "text": "Estomac",
+          "isCorrect": false
+        },
+        {
+          "text": "Cœur",
+          "isCorrect": true
+        },
+        {
+          "text": "Foie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+      "difficulty": "EASY",
+      "explanation": "La photosynthèse utilise le dioxyde de carbone, l'eau et l'énergie lumineuse.",
+      "options": [
+        {
+          "text": "Hélium",
+          "isCorrect": false
+        },
+        {
+          "text": "Dioxyde de carbone",
+          "isCorrect": true
+        },
+        {
+          "text": "Argon",
+          "isCorrect": false
+        },
+        {
+          "text": "Hydrogène",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel est le satellite naturel de la Terre ?",
+      "difficulty": "EASY",
+      "explanation": "La Lune est le satellite naturel de la Terre.",
+      "options": [
+        {
+          "text": "Vénus",
+          "isCorrect": false
+        },
+        {
+          "text": "Lune",
+          "isCorrect": true
+        },
+        {
+          "text": "Soleil",
+          "isCorrect": false
+        },
+        {
+          "text": "Mars",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle force attire les objets vers le sol ?",
+      "difficulty": "EASY",
+      "explanation": "La gravitation terrestre attire les objets vers le centre de la Terre.",
+      "options": [
+        {
+          "text": "Magnétisme",
+          "isCorrect": false
+        },
+        {
+          "text": "Tension superficielle",
+          "isCorrect": false
+        },
+        {
+          "text": "Frottement",
+          "isCorrect": false
+        },
+        {
+          "text": "Gravitation",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel est le symbole chimique du potassium ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le symbole K provient du nom latin kalium.",
+      "options": [
+        {
+          "text": "Pt",
+          "isCorrect": false
+        },
+        {
+          "text": "P",
+          "isCorrect": false
+        },
+        {
+          "text": "Po",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle unité mesure la résistance électrique ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La résistance électrique se mesure en ohms, de symbole Ω.",
+      "options": [
+        {
+          "text": "Ampère",
+          "isCorrect": false
+        },
+        {
+          "text": "Volt",
+          "isCorrect": false
+        },
+        {
+          "text": "Watt",
+          "isCorrect": false
+        },
+        {
+          "text": "Ohm",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel organite produit principalement l'ATP lors de la respiration cellulaire aérobie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Les mitochondries produisent de l'ATP notamment par phosphorylation oxydative.",
+      "options": [
+        {
+          "text": "Ribosome",
+          "isCorrect": false
+        },
+        {
+          "text": "Appareil de Golgi",
+          "isCorrect": false
+        },
+        {
+          "text": "Lysosome",
+          "isCorrect": false
+        },
+        {
+          "text": "Mitochondrie",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel élément chimique possède le numéro atomique 6 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Un atome de carbone possède six protons dans son noyau.",
+      "options": [
+        {
+          "text": "Carbone",
+          "isCorrect": true
+        },
+        {
+          "text": "Bore",
+          "isCorrect": false
+        },
+        {
+          "text": "Azote",
+          "isCorrect": false
+        },
+        {
+          "text": "Oxygène",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle partie de l'œil contrôle la taille de la pupille ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Les muscles de l'iris régulent le diamètre de la pupille.",
+      "options": [
+        {
+          "text": "Cornée",
+          "isCorrect": false
+        },
+        {
+          "text": "Rétine",
+          "isCorrect": false
+        },
+        {
+          "text": "Cristallin",
+          "isCorrect": false
+        },
+        {
+          "text": "Iris",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle particule est le médiateur de l'interaction électromagnétique ?",
+      "difficulty": "HARD",
+      "explanation": "Le photon est le boson associé à l'interaction électromagnétique.",
+      "options": [
+        {
+          "text": "Gluon",
+          "isCorrect": false
+        },
+        {
+          "text": "Neutron",
+          "isCorrect": false
+        },
+        {
+          "text": "Photon",
+          "isCorrect": true
+        },
+        {
+          "text": "Boson Z",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle enzyme synthétise l'ARN à partir d'une matrice d'ADN lors de la transcription ?",
+      "difficulty": "HARD",
+      "explanation": "L'ARN polymérase catalyse la synthèse de l'ARN pendant la transcription.",
+      "options": [
+        {
+          "text": "ADN ligase",
+          "isCorrect": false
+        },
+        {
+          "text": "ARN polymérase",
+          "isCorrect": true
+        },
+        {
+          "text": "Amylase",
+          "isCorrect": false
+        },
+        {
+          "text": "Pepsine",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle loi relie la longueur d'onde du maximum d'émission d'un corps noir à sa température ?",
+      "difficulty": "HARD",
+      "explanation": "La longueur d'onde du maximum spectral est inversement proportionnelle à la température absolue.",
+      "options": [
+        {
+          "text": "Loi de Wien",
+          "isCorrect": true
+        },
+        {
+          "text": "Loi de Coulomb",
+          "isCorrect": false
+        },
+        {
+          "text": "Loi de Faraday",
+          "isCorrect": false
+        },
+        {
+          "text": "Loi de Hooke",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel acide aminé est codé par le codon UGG dans le code génétique standard ?",
+      "difficulty": "HARD",
+      "explanation": "UGG code le tryptophane dans le code génétique standard.",
+      "options": [
+        {
+          "text": "Glycine",
+          "isCorrect": false
+        },
+        {
+          "text": "Lysine",
+          "isCorrect": false
+        },
+        {
+          "text": "Alanine",
+          "isCorrect": false
+        },
+        {
+          "text": "Tryptophane",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle unité SI mesure l'activité catalytique ?",
+      "difficulty": "HARD",
+      "explanation": "Un katal correspond à une mole transformée par seconde.",
+      "options": [
+        {
+          "text": "Weber",
+          "isCorrect": false
+        },
+        {
+          "text": "Tesla",
+          "isCorrect": false
+        },
+        {
+          "text": "Becquerel",
+          "isCorrect": false
+        },
+        {
+          "text": "Katal",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

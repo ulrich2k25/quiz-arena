@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "animals-nature",
+  "questions": [
+    {
+      "text": "How many legs does a typical adult spider have?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 8.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which animal is the largest living mammal?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Blue whale.",
+      "options": [
+        {
+          "text": "African elephant",
+          "isCorrect": false
+        },
+        {
+          "text": "Orca",
+          "isCorrect": false
+        },
+        {
+          "text": "Giraffe",
+          "isCorrect": false
+        },
+        {
+          "text": "Blue whale",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which animal naturally produces silk used in traditional sericulture?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Silkworm.",
+      "options": [
+        {
+          "text": "Ant",
+          "isCorrect": false
+        },
+        {
+          "text": "Silkworm",
+          "isCorrect": true
+        },
+        {
+          "text": "Bee",
+          "isCorrect": false
+        },
+        {
+          "text": "Locust",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which animal group includes frogs?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Amphibians.",
+      "options": [
+        {
+          "text": "Amphibians",
+          "isCorrect": true
+        },
+        {
+          "text": "Reptiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Mammals",
+          "isCorrect": false
+        },
+        {
+          "text": "Birds",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many legs does an adult insect normally have?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 6.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many hearts does an octopus have?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is 3.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which is the tallest living bird?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Ostrich.",
+      "options": [
+        {
+          "text": "Emperor penguin",
+          "isCorrect": false
+        },
+        {
+          "text": "Cassowary",
+          "isCorrect": false
+        },
+        {
+          "text": "Ostrich",
+          "isCorrect": true
+        },
+        {
+          "text": "Emu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which pigment mainly gives leaves their green colour?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Chlorophyll.",
+      "options": [
+        {
+          "text": "Chlorophyll",
+          "isCorrect": true
+        },
+        {
+          "text": "Melanin",
+          "isCorrect": false
+        },
+        {
+          "text": "Hemoglobin",
+          "isCorrect": false
+        },
+        {
+          "text": "Keratin",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which group do dolphins belong to?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Mammals.",
+      "options": [
+        {
+          "text": "Reptiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Fish",
+          "isCorrect": false
+        },
+        {
+          "text": "Mammals",
+          "isCorrect": true
+        },
+        {
+          "text": "Amphibians",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which Australian mammal has a bill and lays eggs?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Platypus.",
+      "options": [
+        {
+          "text": "Wombat",
+          "isCorrect": false
+        },
+        {
+          "text": "Platypus",
+          "isCorrect": true
+        },
+        {
+          "text": "Kangaroo",
+          "isCorrect": false
+        },
+        {
+          "text": "Koala",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which mammalian order includes bats?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Chiroptera.",
+      "options": [
+        {
+          "text": "Rodentia",
+          "isCorrect": false
+        },
+        {
+          "text": "Chiroptera",
+          "isCorrect": true
+        },
+        {
+          "text": "Carnivora",
+          "isCorrect": false
+        },
+        {
+          "text": "Primates",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which biological genus includes lions and tigers?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Panthera.",
+      "options": [
+        {
+          "text": "Panthera",
+          "isCorrect": true
+        },
+        {
+          "text": "Felis",
+          "isCorrect": false
+        },
+        {
+          "text": "Canis",
+          "isCorrect": false
+        },
+        {
+          "text": "Lynx",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What substance mainly forms porcupine quills?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Keratin.",
+      "options": [
+        {
+          "text": "Starch",
+          "isCorrect": false
+        },
+        {
+          "text": "Keratin",
+          "isCorrect": true
+        },
+        {
+          "text": "Chitin",
+          "isCorrect": false
+        },
+        {
+          "text": "Cellulose",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What term describes animals mainly active at dawn and dusk?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Crepuscular.",
+      "options": [
+        {
+          "text": "Nocturnal",
+          "isCorrect": false
+        },
+        {
+          "text": "Crepuscular",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquatic",
+          "isCorrect": false
+        },
+        {
+          "text": "Diurnal",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the name of the group of egg-laying mammals?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Monotremes.",
+      "options": [
+        {
+          "text": "Cetaceans",
+          "isCorrect": false
+        },
+        {
+          "text": "Monotremes",
+          "isCorrect": true
+        },
+        {
+          "text": "Primates",
+          "isCorrect": false
+        },
+        {
+          "text": "Marsupials",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

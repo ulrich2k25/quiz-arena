@@ -1,0 +1,627 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "movies-tv",
+  "questions": [
+    {
+      "text": "Who directed the film 'V for Vendetta'?",
+      "difficulty": "MEDIUM",
+      "explanation": "The film 'V for Vendetta' was directed by James McTeigue.",
+      "options": [
+        {
+          "text": "Ben Rock",
+          "isCorrect": false
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "James McTeigue",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q5890",
+        "answerEntity": "http://www.wikidata.org/entity/Q456008",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'E.T. the Extra-Terrestrial'?",
+      "difficulty": "EASY",
+      "explanation": "The film 'E.T. the Extra-Terrestrial' was directed by Steven Spielberg.",
+      "options": [
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": true
+        },
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q11621",
+        "answerEntity": "http://www.wikidata.org/entity/Q8877",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film '8½'?",
+      "difficulty": "MEDIUM",
+      "explanation": "The film '8½' was directed by Federico Fellini.",
+      "options": [
+        {
+          "text": "Federico Fellini",
+          "isCorrect": true
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Julian Farino",
+          "isCorrect": false
+        },
+        {
+          "text": "Arnold Laven",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q12018",
+        "answerEntity": "http://www.wikidata.org/entity/Q7371",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Cleopatra' (1963)?",
+      "difficulty": "MEDIUM",
+      "explanation": "The film 'Cleopatra' was directed by Joseph L. Mankiewicz.",
+      "options": [
+        {
+          "text": "Fritz Lang",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": true
+        },
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4430",
+        "answerEntity": "http://www.wikidata.org/entity/Q51583",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Wanted'?",
+      "difficulty": "MEDIUM",
+      "explanation": "The film 'Wanted' was directed by Timur Bekmambetov.",
+      "options": [
+        {
+          "text": "Timur Bekmambetov",
+          "isCorrect": true
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": false
+        },
+        {
+          "text": "Ben Rock",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4444",
+        "answerEntity": "http://www.wikidata.org/entity/Q344854",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film '101 Dalmatians' (1996)?",
+      "difficulty": "MEDIUM",
+      "explanation": "The film '101 Dalmatians' was directed by Stephen Herek.",
+      "options": [
+        {
+          "text": "Ernesto Díaz Espinoza",
+          "isCorrect": false
+        },
+        {
+          "text": "Chris Morris",
+          "isCorrect": false
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": true
+        },
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q8594",
+        "answerEntity": "http://www.wikidata.org/entity/Q545669",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Hackers' (1995)?",
+      "difficulty": "MEDIUM",
+      "explanation": "The film 'Hackers' was directed by Iain Softley.",
+      "options": [
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": false
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": false
+        },
+        {
+          "text": "Carol Reed",
+          "isCorrect": false
+        },
+        {
+          "text": "Iain Softley",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q13908",
+        "answerEntity": "http://www.wikidata.org/entity/Q387412",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Matchstick Men'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Matchstick Men' was directed by Ridley Scott.",
+      "options": [
+        {
+          "text": "Arnold Laven",
+          "isCorrect": false
+        },
+        {
+          "text": "Ridley Scott",
+          "isCorrect": true
+        },
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        },
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4536",
+        "answerEntity": "http://www.wikidata.org/entity/Q56005",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Four Lions'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Four Lions' was directed by Chris Morris.",
+      "options": [
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Chris Morris",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q5590",
+        "answerEntity": "http://www.wikidata.org/entity/Q552780",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Swing Vote'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Swing Vote' was directed by Joshua Michael Stern.",
+      "options": [
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Joshua Michael Stern",
+          "isCorrect": true
+        },
+        {
+          "text": "Timur Bekmambetov",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q11928",
+        "answerEntity": "http://www.wikidata.org/entity/Q4137738",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Swept Away'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Swept Away' was directed by Lina Wertmüller.",
+      "options": [
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeff Kanew",
+          "isCorrect": false
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1365",
+        "answerEntity": "http://www.wikidata.org/entity/Q53039",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Rough Night in Jericho'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Rough Night in Jericho' was directed by Arnold Laven.",
+      "options": [
+        {
+          "text": "Carol Reed",
+          "isCorrect": false
+        },
+        {
+          "text": "Arnold Laven",
+          "isCorrect": true
+        },
+        {
+          "text": "Joshua Michael Stern",
+          "isCorrect": false
+        },
+        {
+          "text": "Ernesto Díaz Espinoza",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q3187",
+        "answerEntity": "http://www.wikidata.org/entity/Q695676",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'A Gang Story'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'A Gang Story' was directed by Olivier Marchal.",
+      "options": [
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "Olivier Marchal",
+          "isCorrect": true
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": false
+        },
+        {
+          "text": "Fritz Lang",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q593",
+        "answerEntity": "http://www.wikidata.org/entity/Q694259",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Gotcha!'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Gotcha!' was directed by Jeff Kanew.",
+      "options": [
+        {
+          "text": "Ben Burtt",
+          "isCorrect": false
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeff Kanew",
+          "isCorrect": true
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q8328",
+        "answerEntity": "http://www.wikidata.org/entity/Q374480",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Delirious' (2006)?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Delirious' was directed by Tom DiCillo.",
+      "options": [
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": false
+        },
+        {
+          "text": "Ridley Scott",
+          "isCorrect": false
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": true
+        },
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4471",
+        "answerEntity": "http://www.wikidata.org/entity/Q784641",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'The Oranges'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'The Oranges' was directed by Julian Farino.",
+      "options": [
+        {
+          "text": "Arnold Laven",
+          "isCorrect": false
+        },
+        {
+          "text": "Julian Farino",
+          "isCorrect": true
+        },
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4739",
+        "answerEntity": "http://www.wikidata.org/entity/Q15500352",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'The Man Between'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'The Man Between' was directed by Carol Reed.",
+      "options": [
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        },
+        {
+          "text": "Fritz Lang",
+          "isCorrect": false
+        },
+        {
+          "text": "Carol Reed",
+          "isCorrect": true
+        },
+        {
+          "text": "Timur Bekmambetov",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q3092",
+        "answerEntity": "http://www.wikidata.org/entity/Q95143",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Das wandernde Bild'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Das wandernde Bild' was directed by Fritz Lang.",
+      "options": [
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fritz Lang",
+          "isCorrect": true
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": false
+        },
+        {
+          "text": "Ray Cameron",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4744",
+        "answerEntity": "http://www.wikidata.org/entity/Q19504",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Bloodbath at the House of Death'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Bloodbath at the House of Death' was directed by Ray Cameron.",
+      "options": [
+        {
+          "text": "Ray Cameron",
+          "isCorrect": true
+        },
+        {
+          "text": "Ben Rock",
+          "isCorrect": false
+        },
+        {
+          "text": "Charles Gervais",
+          "isCorrect": false
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4733",
+        "answerEntity": "http://www.wikidata.org/entity/Q16012937",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Who directed the film 'Adhisaya Manithan'?",
+      "difficulty": "HARD",
+      "explanation": "The film 'Adhisaya Manithan' was directed by Velu Prabhakaran.",
+      "options": [
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": true
+        },
+        {
+          "text": "James McTeigue",
+          "isCorrect": false
+        },
+        {
+          "text": "Olivier Marchal",
+          "isCorrect": false
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q3998",
+        "answerEntity": "http://www.wikidata.org/entity/Q16734684",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    }
+  ]
+}

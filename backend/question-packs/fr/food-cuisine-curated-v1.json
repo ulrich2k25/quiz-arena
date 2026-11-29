@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "food-cuisine",
+  "questions": [
+    {
+      "text": "De quel pays le sushi est-il originaire ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Japon.",
+      "options": [
+        {
+          "text": "Japon",
+          "isCorrect": true
+        },
+        {
+          "text": "Mexique",
+          "isCorrect": false
+        },
+        {
+          "text": "Italie",
+          "isCorrect": false
+        },
+        {
+          "text": "Grèce",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel fruit est l'ingrédient principal du guacamole ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Avocat.",
+      "options": [
+        {
+          "text": "Banane",
+          "isCorrect": false
+        },
+        {
+          "text": "Avocat",
+          "isCorrect": true
+        },
+        {
+          "text": "Pomme",
+          "isCorrect": false
+        },
+        {
+          "text": "Mangue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle céréale sert principalement à fabriquer le risotto ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Riz.",
+      "options": [
+        {
+          "text": "Riz",
+          "isCorrect": true
+        },
+        {
+          "text": "Orge",
+          "isCorrect": false
+        },
+        {
+          "text": "Blé",
+          "isCorrect": false
+        },
+        {
+          "text": "Maïs",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel ingrédient donne au chocolat son goût caractéristique ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Cacao.",
+      "options": [
+        {
+          "text": "Vanille",
+          "isCorrect": false
+        },
+        {
+          "text": "Café",
+          "isCorrect": false
+        },
+        {
+          "text": "Cacao",
+          "isCorrect": true
+        },
+        {
+          "text": "Cannelle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "À quelle cuisine associe-t-on traditionnellement la paella ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Espagnole.",
+      "options": [
+        {
+          "text": "Espagnole",
+          "isCorrect": true
+        },
+        {
+          "text": "Japonaise",
+          "isCorrect": false
+        },
+        {
+          "text": "Allemande",
+          "isCorrect": false
+        },
+        {
+          "text": "Indienne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle légumineuse constitue la base du houmous traditionnel ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Pois chiche.",
+      "options": [
+        {
+          "text": "Lentille",
+          "isCorrect": false
+        },
+        {
+          "text": "Pois chiche",
+          "isCorrect": true
+        },
+        {
+          "text": "Haricot rouge",
+          "isCorrect": false
+        },
+        {
+          "text": "Soja",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel ingrédient est utilisé pour préparer le tahini ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Sésame.",
+      "options": [
+        {
+          "text": "Sésame",
+          "isCorrect": true
+        },
+        {
+          "text": "Noisette",
+          "isCorrect": false
+        },
+        {
+          "text": "Tournesol",
+          "isCorrect": false
+        },
+        {
+          "text": "Amande",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle herbe domine dans le pesto alla genovese ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Basilic.",
+      "options": [
+        {
+          "text": "Basilic",
+          "isCorrect": true
+        },
+        {
+          "text": "Thym",
+          "isCorrect": false
+        },
+        {
+          "text": "Romarin",
+          "isCorrect": false
+        },
+        {
+          "text": "Menthe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel fromage est traditionnellement utilisé dans le tiramisu ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Mascarpone.",
+      "options": [
+        {
+          "text": "Gouda",
+          "isCorrect": false
+        },
+        {
+          "text": "Feta",
+          "isCorrect": false
+        },
+        {
+          "text": "Mascarpone",
+          "isCorrect": true
+        },
+        {
+          "text": "Cheddar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel tubercule est utilisé pour préparer le gari en Afrique de l'Ouest ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Manioc.",
+      "options": [
+        {
+          "text": "Patate douce",
+          "isCorrect": false
+        },
+        {
+          "text": "Pomme de terre",
+          "isCorrect": false
+        },
+        {
+          "text": "Igname",
+          "isCorrect": false
+        },
+        {
+          "text": "Manioc",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "De quelle partie du crocus provient le safran ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Stigmates.",
+      "options": [
+        {
+          "text": "Stigmates",
+          "isCorrect": true
+        },
+        {
+          "text": "Feuilles",
+          "isCorrect": false
+        },
+        {
+          "text": "Racines",
+          "isCorrect": false
+        },
+        {
+          "text": "Graines",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle légumineuse est fermentée pour produire le tempeh traditionnel ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Soja.",
+      "options": [
+        {
+          "text": "Soja",
+          "isCorrect": true
+        },
+        {
+          "text": "Fève",
+          "isCorrect": false
+        },
+        {
+          "text": "Pois",
+          "isCorrect": false
+        },
+        {
+          "text": "Lentille",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne le beurre clarifié traditionnel de la cuisine indienne ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Ghee.",
+      "options": [
+        {
+          "text": "Ghee",
+          "isCorrect": true
+        },
+        {
+          "text": "Dashi",
+          "isCorrect": false
+        },
+        {
+          "text": "Miso",
+          "isCorrect": false
+        },
+        {
+          "text": "Tofu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel nom porte le goût associé notamment au glutamate ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Umami.",
+      "options": [
+        {
+          "text": "Umami",
+          "isCorrect": true
+        },
+        {
+          "text": "Sucré",
+          "isCorrect": false
+        },
+        {
+          "text": "Acide",
+          "isCorrect": false
+        },
+        {
+          "text": "Amer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle céréale est utilisée dans le boulgour traditionnel ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Blé.",
+      "options": [
+        {
+          "text": "Riz",
+          "isCorrect": false
+        },
+        {
+          "text": "Blé",
+          "isCorrect": true
+        },
+        {
+          "text": "Avoine",
+          "isCorrect": false
+        },
+        {
+          "text": "Seigle",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

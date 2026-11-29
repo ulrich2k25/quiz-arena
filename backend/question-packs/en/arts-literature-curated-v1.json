@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "arts-literature",
+  "questions": [
+    {
+      "text": "Who painted the Mona Lisa?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Leonardo da Vinci.",
+      "options": [
+        {
+          "text": "Claude Monet",
+          "isCorrect": false
+        },
+        {
+          "text": "Leonardo da Vinci",
+          "isCorrect": true
+        },
+        {
+          "text": "Rembrandt",
+          "isCorrect": false
+        },
+        {
+          "text": "Pablo Picasso",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who wrote The Little Prince?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Antoine de Saint-Exupéry.",
+      "options": [
+        {
+          "text": "Victor Hugo",
+          "isCorrect": false
+        },
+        {
+          "text": "Jules Verne",
+          "isCorrect": false
+        },
+        {
+          "text": "Alexandre Dumas",
+          "isCorrect": false
+        },
+        {
+          "text": "Antoine de Saint-Exupéry",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who wrote Romeo and Juliet?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is William Shakespeare.",
+      "options": [
+        {
+          "text": "Charles Dickens",
+          "isCorrect": false
+        },
+        {
+          "text": "Oscar Wilde",
+          "isCorrect": false
+        },
+        {
+          "text": "William Shakespeare",
+          "isCorrect": true
+        },
+        {
+          "text": "Mark Twain",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which art involves creating three-dimensional works in stone or wood?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Sculpture.",
+      "options": [
+        {
+          "text": "Painting",
+          "isCorrect": false
+        },
+        {
+          "text": "Poetry",
+          "isCorrect": false
+        },
+        {
+          "text": "Photography",
+          "isCorrect": false
+        },
+        {
+          "text": "Sculpture",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who wrote Les Misérables?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Victor Hugo.",
+      "options": [
+        {
+          "text": "Émile Zola",
+          "isCorrect": false
+        },
+        {
+          "text": "Victor Hugo",
+          "isCorrect": true
+        },
+        {
+          "text": "Honoré de Balzac",
+          "isCorrect": false
+        },
+        {
+          "text": "Gustave Flaubert",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who painted The Starry Night in 1889?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Vincent van Gogh.",
+      "options": [
+        {
+          "text": "Edgar Degas",
+          "isCorrect": false
+        },
+        {
+          "text": "Paul Cézanne",
+          "isCorrect": false
+        },
+        {
+          "text": "Claude Monet",
+          "isCorrect": false
+        },
+        {
+          "text": "Vincent van Gogh",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who wrote Don Quixote?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Miguel de Cervantes.",
+      "options": [
+        {
+          "text": "Dante Alighieri",
+          "isCorrect": false
+        },
+        {
+          "text": "Federico García Lorca",
+          "isCorrect": false
+        },
+        {
+          "text": "Homer",
+          "isCorrect": false
+        },
+        {
+          "text": "Miguel de Cervantes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which artist painted Guernica?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Pablo Picasso.",
+      "options": [
+        {
+          "text": "Joan Miró",
+          "isCorrect": false
+        },
+        {
+          "text": "Pablo Picasso",
+          "isCorrect": true
+        },
+        {
+          "text": "Henri Matisse",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvador Dalí",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who wrote the novel Nineteen Eighty-Four?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is George Orwell.",
+      "options": [
+        {
+          "text": "H. G. Wells",
+          "isCorrect": false
+        },
+        {
+          "text": "Aldous Huxley",
+          "isCorrect": false
+        },
+        {
+          "text": "George Orwell",
+          "isCorrect": true
+        },
+        {
+          "text": "J. R. R. Tolkien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who wrote Faust, Part One, published in 1808?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Johann Wolfgang von Goethe.",
+      "options": [
+        {
+          "text": "Johann Wolfgang von Goethe",
+          "isCorrect": true
+        },
+        {
+          "text": "Heinrich Heine",
+          "isCorrect": false
+        },
+        {
+          "text": "Thomas Mann",
+          "isCorrect": false
+        },
+        {
+          "text": "Friedrich Schiller",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who painted Girl with a Pearl Earring?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Johannes Vermeer.",
+      "options": [
+        {
+          "text": "Rembrandt",
+          "isCorrect": false
+        },
+        {
+          "text": "Johannes Vermeer",
+          "isCorrect": true
+        },
+        {
+          "text": "Jan van Eyck",
+          "isCorrect": false
+        },
+        {
+          "text": "Peter Paul Rubens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who wrote Things Fall Apart?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Chinua Achebe.",
+      "options": [
+        {
+          "text": "Wole Soyinka",
+          "isCorrect": false
+        },
+        {
+          "text": "Léopold Sédar Senghor",
+          "isCorrect": false
+        },
+        {
+          "text": "Ngũgĩ wa Thiong'o",
+          "isCorrect": false
+        },
+        {
+          "text": "Chinua Achebe",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who wrote One Hundred Years of Solitude?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Gabriel García Márquez.",
+      "options": [
+        {
+          "text": "Mario Vargas Llosa",
+          "isCorrect": false
+        },
+        {
+          "text": "Jorge Luis Borges",
+          "isCorrect": false
+        },
+        {
+          "text": "Julio Cortázar",
+          "isCorrect": false
+        },
+        {
+          "text": "Gabriel García Márquez",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who painted The Persistence of Memory in 1931?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Salvador Dalí.",
+      "options": [
+        {
+          "text": "Max Ernst",
+          "isCorrect": false
+        },
+        {
+          "text": "Salvador Dalí",
+          "isCorrect": true
+        },
+        {
+          "text": "Paul Klee",
+          "isCorrect": false
+        },
+        {
+          "text": "René Magritte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who wrote the novel The Trial?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Franz Kafka.",
+      "options": [
+        {
+          "text": "Franz Kafka",
+          "isCorrect": true
+        },
+        {
+          "text": "Hermann Hesse",
+          "isCorrect": false
+        },
+        {
+          "text": "Stefan Zweig",
+          "isCorrect": false
+        },
+        {
+          "text": "Bertolt Brecht",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

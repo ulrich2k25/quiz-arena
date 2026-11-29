@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "geography",
+  "questions": [
+    {
+      "text": "Dans quel pays se trouve la tour de Pise ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Italie.",
+      "options": [
+        {
+          "text": "Portugal",
+          "isCorrect": false
+        },
+        {
+          "text": "France",
+          "isCorrect": false
+        },
+        {
+          "text": "Italie",
+          "isCorrect": true
+        },
+        {
+          "text": "Grèce",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sur quel continent se trouve le Kenya ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Afrique.",
+      "options": [
+        {
+          "text": "Amérique du Sud",
+          "isCorrect": false
+        },
+        {
+          "text": "Afrique",
+          "isCorrect": true
+        },
+        {
+          "text": "Asie",
+          "isCorrect": false
+        },
+        {
+          "text": "Europe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel océan sépare principalement l'Europe de l'Amérique du Nord ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Atlantique.",
+      "options": [
+        {
+          "text": "Arctique",
+          "isCorrect": false
+        },
+        {
+          "text": "Pacifique",
+          "isCorrect": false
+        },
+        {
+          "text": "Indien",
+          "isCorrect": false
+        },
+        {
+          "text": "Atlantique",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Dans quel pays se trouve la ville de Barcelone ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Espagne.",
+      "options": [
+        {
+          "text": "Espagne",
+          "isCorrect": true
+        },
+        {
+          "text": "Italie",
+          "isCorrect": false
+        },
+        {
+          "text": "Allemagne",
+          "isCorrect": false
+        },
+        {
+          "text": "Belgique",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sur quel continent se trouve la cordillère des Andes ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Amérique du Sud.",
+      "options": [
+        {
+          "text": "Afrique",
+          "isCorrect": false
+        },
+        {
+          "text": "Amérique du Sud",
+          "isCorrect": true
+        },
+        {
+          "text": "Australie",
+          "isCorrect": false
+        },
+        {
+          "text": "Europe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel fleuve traverse la ville de Budapest ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Danube.",
+      "options": [
+        {
+          "text": "Tamise",
+          "isCorrect": false
+        },
+        {
+          "text": "Rhin",
+          "isCorrect": false
+        },
+        {
+          "text": "Danube",
+          "isCorrect": true
+        },
+        {
+          "text": "Elbe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel détroit sépare l'île de Sakhaline du continent asiatique ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Détroit de Tartarie.",
+      "options": [
+        {
+          "text": "Bosporus",
+          "isCorrect": false
+        },
+        {
+          "text": "Détroit de Tartarie",
+          "isCorrect": true
+        },
+        {
+          "text": "Détroit de Malacca",
+          "isCorrect": false
+        },
+        {
+          "text": "Détroit de Béring",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Dans quel pays se trouve le désert d'Atacama dans sa majeure partie ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Chili.",
+      "options": [
+        {
+          "text": "Colombie",
+          "isCorrect": false
+        },
+        {
+          "text": "Chili",
+          "isCorrect": true
+        },
+        {
+          "text": "Mexique",
+          "isCorrect": false
+        },
+        {
+          "text": "Brésil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel lac se trouve entre le Pérou et la Bolivie ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Titicaca.",
+      "options": [
+        {
+          "text": "Baïkal",
+          "isCorrect": false
+        },
+        {
+          "text": "Lac Victoria",
+          "isCorrect": false
+        },
+        {
+          "text": "Titicaca",
+          "isCorrect": true
+        },
+        {
+          "text": "Lac Érié",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle chaîne montagneuse sépare traditionnellement une partie de l'Europe et de l'Asie ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Oural.",
+      "options": [
+        {
+          "text": "Alpes",
+          "isCorrect": false
+        },
+        {
+          "text": "Atlas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pyrénées",
+          "isCorrect": false
+        },
+        {
+          "text": "Oural",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

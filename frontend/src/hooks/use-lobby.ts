@@ -100,6 +100,7 @@ export function useLobby(
         if (
           previous &&
           previous.roomCode === state.roomCode &&
+          previous.matchId === state.matchId &&
           previous.version > state.version
         ) {
           return previous;
@@ -138,8 +139,28 @@ export function useLobby(
       (state: LobbyState) => {
         setLobby(state);
         synchronizeClock(state.serverTime);
+
+        if (state.status === 'CANCELLED') {
+          setGame(null);
+          setLastBuzz(null);
+          setLastAnswer(null);
+          setLastPhaseChange(null);
+        }
       },
     );
+
+    socket.on('game:cancelled', () => {
+      setLobby(previous =>
+        previous
+          ? { ...previous, status: 'CANCELLED' }
+          : previous,
+      );
+
+      setGame(null);
+      setLastBuzz(null);
+      setLastAnswer(null);
+      setLastPhaseChange(null);
+    });
 
     socket.on('game:state', handleGameState);
 

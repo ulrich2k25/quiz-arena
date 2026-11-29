@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "amazing-facts",
+  "questions": [
+    {
+      "text": "Welche Form hat jede der sechs Flächen eines Würfels?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Quadrat.",
+      "options": [
+        {
+          "text": "Quadrat",
+          "isCorrect": true
+        },
+        {
+          "text": "Fünfeck",
+          "isCorrect": false
+        },
+        {
+          "text": "Kreis",
+          "isCorrect": false
+        },
+        {
+          "text": "Dreieck",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Minuten hat ein Tag mit 24 Stunden?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 1440.",
+      "options": [
+        {
+          "text": "1200",
+          "isCorrect": false
+        },
+        {
+          "text": "1440",
+          "isCorrect": true
+        },
+        {
+          "text": "2400",
+          "isCorrect": false
+        },
+        {
+          "text": "1400",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche römische Zahl steht für 50?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: L.",
+      "options": [
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "X",
+          "isCorrect": false
+        },
+        {
+          "text": "D",
+          "isCorrect": false
+        },
+        {
+          "text": "L",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Metall ist bei 20 Grad Celsius flüssig?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Quecksilber.",
+      "options": [
+        {
+          "text": "Gold",
+          "isCorrect": false
+        },
+        {
+          "text": "Kupfer",
+          "isCorrect": false
+        },
+        {
+          "text": "Eisen",
+          "isCorrect": false
+        },
+        {
+          "text": "Quecksilber",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Sekunden hat eine Stunde?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 3600.",
+      "options": [
+        {
+          "text": "600",
+          "isCorrect": false
+        },
+        {
+          "text": "1800",
+          "isCorrect": false
+        },
+        {
+          "text": "6000",
+          "isCorrect": false
+        },
+        {
+          "text": "3600",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Bei welchem Planeten ist die siderische Rotationsperiode länger als die Umlaufzeit?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Venus.",
+      "options": [
+        {
+          "text": "Venus",
+          "isCorrect": true
+        },
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Neptun",
+          "isCorrect": false
+        },
+        {
+          "text": "Jupiter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Material ist eine kristalline Form von Kohlenstoff?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Diamant.",
+      "options": [
+        {
+          "text": "Salz",
+          "isCorrect": false
+        },
+        {
+          "text": "Diamant",
+          "isCorrect": true
+        },
+        {
+          "text": "Gips",
+          "isCorrect": false
+        },
+        {
+          "text": "Quarz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Knochen hat ein typisches erwachsenes menschliches Skelett?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 206.",
+      "options": [
+        {
+          "text": "226",
+          "isCorrect": false
+        },
+        {
+          "text": "206",
+          "isCorrect": true
+        },
+        {
+          "text": "186",
+          "isCorrect": false
+        },
+        {
+          "text": "246",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Planet besitzt den Großen Roten Fleck?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Jupiter.",
+      "options": [
+        {
+          "text": "Jupiter",
+          "isCorrect": true
+        },
+        {
+          "text": "Merkur",
+          "isCorrect": false
+        },
+        {
+          "text": "Uranus",
+          "isCorrect": false
+        },
+        {
+          "text": "Saturn",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Einheit entspricht genau 1000 Metern?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Kilometer.",
+      "options": [
+        {
+          "text": "Meile",
+          "isCorrect": false
+        },
+        {
+          "text": "Hektometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Kilometer",
+          "isCorrect": true
+        },
+        {
+          "text": "Dekameter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man die Lichterzeugung durch einen lebenden Organismus?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Biolumineszenz.",
+      "options": [
+        {
+          "text": "Biolumineszenz",
+          "isCorrect": true
+        },
+        {
+          "text": "Beugung",
+          "isCorrect": false
+        },
+        {
+          "text": "Fotosynthese",
+          "isCorrect": false
+        },
+        {
+          "text": "Brechung",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt der sonnennächste Punkt der Erdbahn?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Perihel.",
+      "options": [
+        {
+          "text": "Nadir",
+          "isCorrect": false
+        },
+        {
+          "text": "Aphel",
+          "isCorrect": false
+        },
+        {
+          "text": "Perihel",
+          "isCorrect": true
+        },
+        {
+          "text": "Zenit",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man ein Jahr mit 366 Tagen?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Schaltjahr.",
+      "options": [
+        {
+          "text": "Gemeinjahr",
+          "isCorrect": false
+        },
+        {
+          "text": "Jahrzehnt",
+          "isCorrect": false
+        },
+        {
+          "text": "Schaltjahr",
+          "isCorrect": true
+        },
+        {
+          "text": "Mondjahr",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Phänomen erklärt hauptsächlich die blaue Farbe eines klaren Himmels?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Rayleigh-Streuung.",
+      "options": [
+        {
+          "text": "Doppler-Effekt",
+          "isCorrect": false
+        },
+        {
+          "text": "Rayleigh-Streuung",
+          "isCorrect": true
+        },
+        {
+          "text": "Photoelektrischer Effekt",
+          "isCorrect": false
+        },
+        {
+          "text": "Magnetische Induktion",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Instrument misst den Luftdruck?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Barometer.",
+      "options": [
+        {
+          "text": "Anemometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Hygrometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Barometer",
+          "isCorrect": true
+        },
+        {
+          "text": "Chronometer",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

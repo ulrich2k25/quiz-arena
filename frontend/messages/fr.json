@@ -118,6 +118,9 @@
     "local": "Mode local",
     "online": "Mode en ligne",
     "invalidSession": "Ta session n'est plus valide.",
-    "startUnavailable": "Le moteur de jeu n'est pas encore disponible."
+    "startUnavailable": "Le moteur de jeu n'est pas encore disponible.",
+    "interruptedTitle": "Partie interrompue",
+    "interruptedDescription": "Cette partie a été interrompue et ne peut plus être reprise. Tu peux créer un nouveau salon.",
+    "createNewRoom": "Créer un nouveau salon"
   }
 }

@@ -1,0 +1,627 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "movies-tv",
+  "questions": [
+    {
+      "text": "Wer führte bei dem Film „V wie Vendetta“ Regie?",
+      "difficulty": "MEDIUM",
+      "explanation": "Bei dem Film „V wie Vendetta“ führte James McTeigue Regie.",
+      "options": [
+        {
+          "text": "Ben Rock",
+          "isCorrect": false
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "James McTeigue",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q5890",
+        "answerEntity": "http://www.wikidata.org/entity/Q456008",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „E.T. – Der Außerirdische“ Regie?",
+      "difficulty": "EASY",
+      "explanation": "Bei dem Film „E.T. – Der Außerirdische“ führte Steven Spielberg Regie.",
+      "options": [
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": true
+        },
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q11621",
+        "answerEntity": "http://www.wikidata.org/entity/Q8877",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Achteinhalb“ Regie?",
+      "difficulty": "MEDIUM",
+      "explanation": "Bei dem Film „Achteinhalb“ führte Federico Fellini Regie.",
+      "options": [
+        {
+          "text": "Federico Fellini",
+          "isCorrect": true
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Julian Farino",
+          "isCorrect": false
+        },
+        {
+          "text": "Arnold Laven",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q12018",
+        "answerEntity": "http://www.wikidata.org/entity/Q7371",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Cleopatra“ Regie (1963)?",
+      "difficulty": "MEDIUM",
+      "explanation": "Bei dem Film „Cleopatra“ führte Joseph L. Mankiewicz Regie.",
+      "options": [
+        {
+          "text": "Fritz Lang",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": true
+        },
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4430",
+        "answerEntity": "http://www.wikidata.org/entity/Q51583",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Wanted“ Regie?",
+      "difficulty": "MEDIUM",
+      "explanation": "Bei dem Film „Wanted“ führte Timur Nuruachitowitsch Bekmambetow Regie.",
+      "options": [
+        {
+          "text": "Timur Nuruachitowitsch Bekmambetow",
+          "isCorrect": true
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": false
+        },
+        {
+          "text": "Ben Rock",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4444",
+        "answerEntity": "http://www.wikidata.org/entity/Q344854",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „101 Dalmatiner“ Regie (1996)?",
+      "difficulty": "MEDIUM",
+      "explanation": "Bei dem Film „101 Dalmatiner“ führte Stephen Herek Regie.",
+      "options": [
+        {
+          "text": "Ernesto Díaz Espinoza",
+          "isCorrect": false
+        },
+        {
+          "text": "Chris Morris",
+          "isCorrect": false
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": true
+        },
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q8594",
+        "answerEntity": "http://www.wikidata.org/entity/Q545669",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Hackers – Im Netz des FBI“ Regie (1995)?",
+      "difficulty": "MEDIUM",
+      "explanation": "Bei dem Film „Hackers – Im Netz des FBI“ führte Iain Softley Regie.",
+      "options": [
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": false
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": false
+        },
+        {
+          "text": "Carol Reed",
+          "isCorrect": false
+        },
+        {
+          "text": "Iain Softley",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q13908",
+        "answerEntity": "http://www.wikidata.org/entity/Q387412",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Tricks“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Tricks“ führte Ridley Scott Regie.",
+      "options": [
+        {
+          "text": "Arnold Laven",
+          "isCorrect": false
+        },
+        {
+          "text": "Ridley Scott",
+          "isCorrect": true
+        },
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        },
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4536",
+        "answerEntity": "http://www.wikidata.org/entity/Q56005",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Four Lions“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Four Lions“ führte Chris Morris Regie.",
+      "options": [
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Chris Morris",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q5590",
+        "answerEntity": "http://www.wikidata.org/entity/Q552780",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Swing Vote“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Swing Vote“ führte Joshua Michael Stern Regie.",
+      "options": [
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Joshua Michael Stern",
+          "isCorrect": true
+        },
+        {
+          "text": "Timur Nuruachitowitsch Bekmambetow",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q11928",
+        "answerEntity": "http://www.wikidata.org/entity/Q4137738",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Hingerissen von einem ungewöhnlichen Schicksal im azurblauen Meer im August“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Hingerissen von einem ungewöhnlichen Schicksal im azurblauen Meer im August“ führte Lina Wertmüller Regie.",
+      "options": [
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        },
+        {
+          "text": "Ralph Thomas",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeff Kanew",
+          "isCorrect": false
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1365",
+        "answerEntity": "http://www.wikidata.org/entity/Q53039",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Als Jim Dolan kam“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Als Jim Dolan kam“ führte Arnold Laven Regie.",
+      "options": [
+        {
+          "text": "Carol Reed",
+          "isCorrect": false
+        },
+        {
+          "text": "Arnold Laven",
+          "isCorrect": true
+        },
+        {
+          "text": "Joshua Michael Stern",
+          "isCorrect": false
+        },
+        {
+          "text": "Ernesto Díaz Espinoza",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q3187",
+        "answerEntity": "http://www.wikidata.org/entity/Q695676",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „A Gang Story – Eine Frage der Ehre“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „A Gang Story – Eine Frage der Ehre“ führte Olivier Marchal Regie.",
+      "options": [
+        {
+          "text": "Ondi Timoner",
+          "isCorrect": false
+        },
+        {
+          "text": "Olivier Marchal",
+          "isCorrect": true
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": false
+        },
+        {
+          "text": "Fritz Lang",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q593",
+        "answerEntity": "http://www.wikidata.org/entity/Q694259",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Gotcha! – Ein irrer Trip“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Gotcha! – Ein irrer Trip“ führte Jeff Kanew Regie.",
+      "options": [
+        {
+          "text": "Ben Burtt",
+          "isCorrect": false
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": false
+        },
+        {
+          "text": "Jeff Kanew",
+          "isCorrect": true
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q8328",
+        "answerEntity": "http://www.wikidata.org/entity/Q374480",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Blitzlichtgewitter“ Regie (2006)?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Blitzlichtgewitter“ führte Tom DiCillo Regie.",
+      "options": [
+        {
+          "text": "Joseph L. Mankiewicz",
+          "isCorrect": false
+        },
+        {
+          "text": "Ridley Scott",
+          "isCorrect": false
+        },
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": true
+        },
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4471",
+        "answerEntity": "http://www.wikidata.org/entity/Q784641",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Die Tochter meines besten Freundes“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Die Tochter meines besten Freundes“ führte Julian Farino Regie.",
+      "options": [
+        {
+          "text": "Arnold Laven",
+          "isCorrect": false
+        },
+        {
+          "text": "Julian Farino",
+          "isCorrect": true
+        },
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        },
+        {
+          "text": "Steven Spielberg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4739",
+        "answerEntity": "http://www.wikidata.org/entity/Q15500352",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Gefährlicher Urlaub“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Gefährlicher Urlaub“ führte Carol Reed Regie.",
+      "options": [
+        {
+          "text": "Federico Fellini",
+          "isCorrect": false
+        },
+        {
+          "text": "Fritz Lang",
+          "isCorrect": false
+        },
+        {
+          "text": "Carol Reed",
+          "isCorrect": true
+        },
+        {
+          "text": "Timur Nuruachitowitsch Bekmambetow",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q3092",
+        "answerEntity": "http://www.wikidata.org/entity/Q95143",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Das wandernde Bild“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Das wandernde Bild“ führte Fritz Lang Regie.",
+      "options": [
+        {
+          "text": "Tom DiCillo",
+          "isCorrect": false
+        },
+        {
+          "text": "Fritz Lang",
+          "isCorrect": true
+        },
+        {
+          "text": "Lina Wertmüller",
+          "isCorrect": false
+        },
+        {
+          "text": "Ray Cameron",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4744",
+        "answerEntity": "http://www.wikidata.org/entity/Q19504",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Bloodbath at the House of Death“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Bloodbath at the House of Death“ führte Ray Cameron Regie.",
+      "options": [
+        {
+          "text": "Ray Cameron",
+          "isCorrect": true
+        },
+        {
+          "text": "Ben Rock",
+          "isCorrect": false
+        },
+        {
+          "text": "Charles Gervais",
+          "isCorrect": false
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q4733",
+        "answerEntity": "http://www.wikidata.org/entity/Q16012937",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    },
+    {
+      "text": "Wer führte bei dem Film „Adisaya Manithan“ Regie?",
+      "difficulty": "HARD",
+      "explanation": "Bei dem Film „Adisaya Manithan“ führte Velu Prabhakaran Regie.",
+      "options": [
+        {
+          "text": "Velu Prabhakaran",
+          "isCorrect": true
+        },
+        {
+          "text": "James McTeigue",
+          "isCorrect": false
+        },
+        {
+          "text": "Olivier Marchal",
+          "isCorrect": false
+        },
+        {
+          "text": "Stephen Herek",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q3998",
+        "answerEntity": "http://www.wikidata.org/entity/Q16734684",
+        "property": "P57",
+        "retrievedAt": "2026-11-29T10:52:22.491154+00:00"
+      }
+    }
+  ]
+}

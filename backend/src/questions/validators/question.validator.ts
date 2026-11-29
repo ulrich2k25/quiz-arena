@@ -45,7 +45,12 @@ export function validateQuestion(
   }
 
   const normalizedOptions = question.options.map(
-    option => normalizeText(option.text),
+    option => option.text
+      .normalize('NFKC')
+      .toLowerCase()
+      .replace(/\u2212/g, '-')
+      .replace(/\s+/g, ' ')
+      .trim(),
   );
 
   if (normalizedOptions.some(option => option.length === 0)) {

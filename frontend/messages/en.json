@@ -118,6 +118,9 @@
     "local": "Local mode",
     "online": "Online mode",
     "invalidSession": "Your session is no longer valid.",
-    "startUnavailable": "The game engine is not available yet."
+    "startUnavailable": "The game engine is not available yet.",
+    "interruptedTitle": "Game interrupted",
+    "interruptedDescription": "This game was interrupted and cannot be resumed. You can create a new room.",
+    "createNewRoom": "Create a new room"
   }
 }

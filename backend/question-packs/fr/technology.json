@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "technology",
+  "questions": [
+    {
+      "text": "Quel périphérique permet principalement de saisir du texte ?",
+      "difficulty": "EASY",
+      "explanation": "Le clavier permet notamment de saisir des lettres et des chiffres.",
+      "options": [
+        {
+          "text": "Écran",
+          "isCorrect": false
+        },
+        {
+          "text": "Imprimante",
+          "isCorrect": false
+        },
+        {
+          "text": "Haut-parleur",
+          "isCorrect": false
+        },
+        {
+          "text": "Clavier",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel appareil permet de numériser un document papier ?",
+      "difficulty": "EASY",
+      "explanation": "Un scanner convertit un document physique en image numérique.",
+      "options": [
+        {
+          "text": "Scanner",
+          "isCorrect": true
+        },
+        {
+          "text": "Projecteur",
+          "isCorrect": false
+        },
+        {
+          "text": "Modem",
+          "isCorrect": false
+        },
+        {
+          "text": "Routeur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle extension désigne habituellement une image JPEG ?",
+      "difficulty": "EASY",
+      "explanation": "L'extension .jpg est couramment utilisée pour les images JPEG.",
+      "options": [
+        {
+          "text": ".txt",
+          "isCorrect": false
+        },
+        {
+          "text": ".mp3",
+          "isCorrect": false
+        },
+        {
+          "text": ".jpg",
+          "isCorrect": true
+        },
+        {
+          "text": ".exe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel composant fournit de l'énergie à un ordinateur portable débranché ?",
+      "difficulty": "EASY",
+      "explanation": "La batterie stocke l'énergie nécessaire au fonctionnement sans alimentation externe.",
+      "options": [
+        {
+          "text": "Écran",
+          "isCorrect": false
+        },
+        {
+          "text": "Batterie",
+          "isCorrect": true
+        },
+        {
+          "text": "Webcam",
+          "isCorrect": false
+        },
+        {
+          "text": "Clavier",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel périphérique permet d'enregistrer la voix ?",
+      "difficulty": "EASY",
+      "explanation": "Un microphone convertit les vibrations sonores en signal.",
+      "options": [
+        {
+          "text": "Microphone",
+          "isCorrect": true
+        },
+        {
+          "text": "Routeur",
+          "isCorrect": false
+        },
+        {
+          "text": "Écran",
+          "isCorrect": false
+        },
+        {
+          "text": "Imprimante",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel langage sert principalement à définir la présentation des pages web ?",
+      "difficulty": "MEDIUM",
+      "explanation": "CSS définit notamment les couleurs, les styles et la mise en page.",
+      "options": [
+        {
+          "text": "CSS",
+          "isCorrect": true
+        },
+        {
+          "text": "Python",
+          "isCorrect": false
+        },
+        {
+          "text": "SQL",
+          "isCorrect": false
+        },
+        {
+          "text": "HTML",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de bits composent une adresse IPv4 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Une adresse IPv4 contient exactement 32 bits.",
+      "options": [
+        {
+          "text": "128",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "32",
+          "isCorrect": true
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel système traduit les noms de domaine en adresses IP ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le DNS permet notamment de retrouver les adresses IP associées aux noms de domaine.",
+      "options": [
+        {
+          "text": "USB",
+          "isCorrect": false
+        },
+        {
+          "text": "DNS",
+          "isCorrect": true
+        },
+        {
+          "text": "HTML",
+          "isCorrect": false
+        },
+        {
+          "text": "SMTP",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle instruction SQL permet de lire des données dans une table ?",
+      "difficulty": "MEDIUM",
+      "explanation": "SELECT permet de consulter les données d'une base relationnelle.",
+      "options": [
+        {
+          "text": "DELETE",
+          "isCorrect": false
+        },
+        {
+          "text": "DROP",
+          "isCorrect": false
+        },
+        {
+          "text": "SELECT",
+          "isCorrect": true
+        },
+        {
+          "text": "UPDATE",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel composant conserve temporairement les données utilisées par les programmes en cours ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La mémoire vive stocke temporairement les données nécessaires aux programmes.",
+      "options": [
+        {
+          "text": "RAM",
+          "isCorrect": true
+        },
+        {
+          "text": "Alimentation",
+          "isCorrect": false
+        },
+        {
+          "text": "Écran",
+          "isCorrect": false
+        },
+        {
+          "text": "Ventilateur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle structure de données suit le principe FIFO ?",
+      "difficulty": "HARD",
+      "explanation": "FIFO signifie que le premier élément ajouté est le premier retiré.",
+      "options": [
+        {
+          "text": "Ensemble non ordonné",
+          "isCorrect": false
+        },
+        {
+          "text": "File d'attente",
+          "isCorrect": true
+        },
+        {
+          "text": "Arbre binaire",
+          "isCorrect": false
+        },
+        {
+          "text": "Pile",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle propriété ACID garantit qu'une transaction est entièrement exécutée ou annulée ?",
+      "difficulty": "HARD",
+      "explanation": "L'atomicité impose qu'une transaction soit traitée comme une opération indivisible.",
+      "options": [
+        {
+          "text": "Cohérence",
+          "isCorrect": false
+        },
+        {
+          "text": "Atomicité",
+          "isCorrect": true
+        },
+        {
+          "text": "Isolation",
+          "isCorrect": false
+        },
+        {
+          "text": "Durabilité",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel code HTTP indique qu'une ressource a été créée avec succès ?",
+      "difficulty": "HARD",
+      "explanation": "Le statut HTTP 201 Created indique la création réussie d'une ressource.",
+      "options": [
+        {
+          "text": "404",
+          "isCorrect": false
+        },
+        {
+          "text": "201",
+          "isCorrect": true
+        },
+        {
+          "text": "204",
+          "isCorrect": false
+        },
+        {
+          "text": "301",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle est la complexité temporelle maximale de la recherche binaire dans un tableau trié ?",
+      "difficulty": "HARD",
+      "explanation": "La recherche binaire divise approximativement par deux l'espace de recherche à chaque étape.",
+      "options": [
+        {
+          "text": "O(n²)",
+          "isCorrect": false
+        },
+        {
+          "text": "O(2ⁿ)",
+          "isCorrect": false
+        },
+        {
+          "text": "O(n)",
+          "isCorrect": false
+        },
+        {
+          "text": "O(log n)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel algorithme trouve les plus courts chemins depuis une source dans un graphe pondéré sans poids négatifs ?",
+      "difficulty": "HARD",
+      "explanation": "L'algorithme de Dijkstra calcule les plus courts chemins depuis un sommet source.",
+      "options": [
+        {
+          "text": "Heapsort",
+          "isCorrect": false
+        },
+        {
+          "text": "Dijkstra",
+          "isCorrect": true
+        },
+        {
+          "text": "Kruskal",
+          "isCorrect": false
+        },
+        {
+          "text": "Quicksort",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

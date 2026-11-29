@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "general-knowledge",
+  "questions": [
+    {
+      "text": "Welches Instrument zeigt die Richtung des magnetischen Nordpols an?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort lautet: Kompass.",
+      "options": [
+        {
+          "text": "Stoppuhr",
+          "isCorrect": false
+        },
+        {
+          "text": "Kompass",
+          "isCorrect": true
+        },
+        {
+          "text": "Thermometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Barometer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Stoff wird hauptsächlich zur Papierherstellung verwendet?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort lautet: Zellulose.",
+      "options": [
+        {
+          "text": "Zellulose",
+          "isCorrect": true
+        },
+        {
+          "text": "Stahl",
+          "isCorrect": false
+        },
+        {
+          "text": "Keratin",
+          "isCorrect": false
+        },
+        {
+          "text": "Silikon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Beruf umfasst die Herstellung und Reparatur von Uhren?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort lautet: Uhrmacher.",
+      "options": [
+        {
+          "text": "Tischler",
+          "isCorrect": false
+        },
+        {
+          "text": "Architekt",
+          "isCorrect": false
+        },
+        {
+          "text": "Optiker",
+          "isCorrect": false
+        },
+        {
+          "text": "Uhrmacher",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Gerät vergrößert sehr kleine Objekte zur Beobachtung?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort lautet: Mikroskop.",
+      "options": [
+        {
+          "text": "Teleskop",
+          "isCorrect": false
+        },
+        {
+          "text": "Radar",
+          "isCorrect": false
+        },
+        {
+          "text": "Mikroskop",
+          "isCorrect": true
+        },
+        {
+          "text": "Periskop",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Wissenschaft untersucht Wettererscheinungen?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort lautet: Meteorologie.",
+      "options": [
+        {
+          "text": "Archäologie",
+          "isCorrect": false
+        },
+        {
+          "text": "Anatomie",
+          "isCorrect": false
+        },
+        {
+          "text": "Geometrie",
+          "isCorrect": false
+        },
+        {
+          "text": "Meteorologie",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man die Wissenschaft und Kunst der Kartenherstellung?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Kartografie.",
+      "options": [
+        {
+          "text": "Kartografie",
+          "isCorrect": true
+        },
+        {
+          "text": "Typografie",
+          "isCorrect": false
+        },
+        {
+          "text": "Fotografie",
+          "isCorrect": false
+        },
+        {
+          "text": "Choreografie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Instrument misst die Windgeschwindigkeit?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Anemometer.",
+      "options": [
+        {
+          "text": "Hygrometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Höhenmesser",
+          "isCorrect": false
+        },
+        {
+          "text": "Anemometer",
+          "isCorrect": true
+        },
+        {
+          "text": "Barometer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man die Erforschung antiker Inschriften?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Epigrafik.",
+      "options": [
+        {
+          "text": "Akustik",
+          "isCorrect": false
+        },
+        {
+          "text": "Botanik",
+          "isCorrect": false
+        },
+        {
+          "text": "Geodäsie",
+          "isCorrect": false
+        },
+        {
+          "text": "Epigrafik",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches optische Instrument diente traditionell zur Messung der Gestirnshöhe in der Navigation?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Sextant.",
+      "options": [
+        {
+          "text": "Mikroskop",
+          "isCorrect": false
+        },
+        {
+          "text": "Spektrometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Sextant",
+          "isCorrect": true
+        },
+        {
+          "text": "Stethoskop",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Begriff bezeichnet die langfristige Aufbewahrung von Dokumenten in Archiven?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Archivierung.",
+      "options": [
+        {
+          "text": "Drucken",
+          "isCorrect": false
+        },
+        {
+          "text": "Übersetzung",
+          "isCorrect": false
+        },
+        {
+          "text": "Veröffentlichung",
+          "isCorrect": false
+        },
+        {
+          "text": "Archivierung",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

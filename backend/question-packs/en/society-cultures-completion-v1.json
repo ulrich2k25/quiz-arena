@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "society-cultures",
+  "questions": [
+    {
+      "text": "Which object is traditionally used to display the dates and months of the year?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Calendar.",
+      "options": [
+        {
+          "text": "Scale",
+          "isCorrect": false
+        },
+        {
+          "text": "Compass",
+          "isCorrect": false
+        },
+        {
+          "text": "Calendar",
+          "isCorrect": true
+        },
+        {
+          "text": "Dictionary",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "geography",
+  "questions": [
+    {
+      "text": "In which country is the Leaning Tower of Pisa located?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Italy.",
+      "options": [
+        {
+          "text": "Portugal",
+          "isCorrect": false
+        },
+        {
+          "text": "France",
+          "isCorrect": false
+        },
+        {
+          "text": "Italy",
+          "isCorrect": true
+        },
+        {
+          "text": "Greece",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "On which continent is Kenya located?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Africa.",
+      "options": [
+        {
+          "text": "South America",
+          "isCorrect": false
+        },
+        {
+          "text": "Africa",
+          "isCorrect": true
+        },
+        {
+          "text": "Asia",
+          "isCorrect": false
+        },
+        {
+          "text": "Europe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which ocean mainly separates Europe from North America?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Atlantic.",
+      "options": [
+        {
+          "text": "Arctic",
+          "isCorrect": false
+        },
+        {
+          "text": "Pacific",
+          "isCorrect": false
+        },
+        {
+          "text": "Indian",
+          "isCorrect": false
+        },
+        {
+          "text": "Atlantic",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "In which country is Barcelona located?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Spain.",
+      "options": [
+        {
+          "text": "Spain",
+          "isCorrect": true
+        },
+        {
+          "text": "Italy",
+          "isCorrect": false
+        },
+        {
+          "text": "Germany",
+          "isCorrect": false
+        },
+        {
+          "text": "Belgium",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "On which continent are the Andes located?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is South America.",
+      "options": [
+        {
+          "text": "Africa",
+          "isCorrect": false
+        },
+        {
+          "text": "South America",
+          "isCorrect": true
+        },
+        {
+          "text": "Australia",
+          "isCorrect": false
+        },
+        {
+          "text": "Europe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which river flows through Budapest?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Danube.",
+      "options": [
+        {
+          "text": "Thames",
+          "isCorrect": false
+        },
+        {
+          "text": "Rhine",
+          "isCorrect": false
+        },
+        {
+          "text": "Danube",
+          "isCorrect": true
+        },
+        {
+          "text": "Elbe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which strait separates Sakhalin Island from mainland Asia?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Strait of Tartary.",
+      "options": [
+        {
+          "text": "Bosporus",
+          "isCorrect": false
+        },
+        {
+          "text": "Strait of Tartary",
+          "isCorrect": true
+        },
+        {
+          "text": "Strait of Malacca",
+          "isCorrect": false
+        },
+        {
+          "text": "Bering Strait",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which country is most of the Atacama Desert located?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Chile.",
+      "options": [
+        {
+          "text": "Colombia",
+          "isCorrect": false
+        },
+        {
+          "text": "Chile",
+          "isCorrect": true
+        },
+        {
+          "text": "Mexico",
+          "isCorrect": false
+        },
+        {
+          "text": "Brazil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which lake lies between Peru and Bolivia?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Lake Titicaca.",
+      "options": [
+        {
+          "text": "Lake Baikal",
+          "isCorrect": false
+        },
+        {
+          "text": "Lake Victoria",
+          "isCorrect": false
+        },
+        {
+          "text": "Lake Titicaca",
+          "isCorrect": true
+        },
+        {
+          "text": "Lake Erie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which mountain range traditionally forms part of the Europe-Asia boundary?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Ural Mountains.",
+      "options": [
+        {
+          "text": "Alps",
+          "isCorrect": false
+        },
+        {
+          "text": "Atlas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pyrenees",
+          "isCorrect": false
+        },
+        {
+          "text": "Ural Mountains",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

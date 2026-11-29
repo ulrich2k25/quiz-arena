@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "society-cultures",
+  "questions": [
+    {
+      "text": "Quel objet utilise-t-on traditionnellement pour indiquer les dates et les mois de l'année ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Calendrier.",
+      "options": [
+        {
+          "text": "Balance",
+          "isCorrect": false
+        },
+        {
+          "text": "Boussole",
+          "isCorrect": false
+        },
+        {
+          "text": "Calendrier",
+          "isCorrect": true
+        },
+        {
+          "text": "Dictionnaire",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

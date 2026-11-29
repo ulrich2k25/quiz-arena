@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "sports",
+  "questions": [
+    {
+      "text": "How many players does a football team normally field at kickoff?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 11.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "11",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "How many points is a basketball free throw worth?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 1.",
+      "options": [
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many rings are in the Olympic symbol?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 5.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which sport uses a shuttlecock?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Badminton.",
+      "options": [
+        {
+          "text": "Golf",
+          "isCorrect": false
+        },
+        {
+          "text": "Badminton",
+          "isCorrect": true
+        },
+        {
+          "text": "Squash",
+          "isCorrect": false
+        },
+        {
+          "text": "Tennis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What surface is traditionally used at Wimbledon?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Grass.",
+      "options": [
+        {
+          "text": "Concrete",
+          "isCorrect": false
+        },
+        {
+          "text": "Sand",
+          "isCorrect": false
+        },
+        {
+          "text": "Clay",
+          "isCorrect": false
+        },
+        {
+          "text": "Grass",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "What is the official marathon distance in kilometres?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is 42.195.",
+      "options": [
+        {
+          "text": "41.5",
+          "isCorrect": false
+        },
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "42.195",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which country won the men's 2010 FIFA World Cup?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Spain.",
+      "options": [
+        {
+          "text": "Netherlands",
+          "isCorrect": false
+        },
+        {
+          "text": "Germany",
+          "isCorrect": false
+        },
+        {
+          "text": "Brazil",
+          "isCorrect": false
+        },
+        {
+          "text": "Spain",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "How many events are in a decathlon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is 10.",
+      "options": [
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which country hosted the 2000 Summer Olympics?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Australia.",
+      "options": [
+        {
+          "text": "Australia",
+          "isCorrect": true
+        },
+        {
+          "text": "Canada",
+          "isCorrect": false
+        },
+        {
+          "text": "Japan",
+          "isCorrect": false
+        },
+        {
+          "text": "Greece",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many players per team are on an indoor volleyball court?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is 6.",
+      "options": [
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which country won the first men's FIFA World Cup in 1930?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Uruguay.",
+      "options": [
+        {
+          "text": "Argentina",
+          "isCorrect": false
+        },
+        {
+          "text": "Italy",
+          "isCorrect": false
+        },
+        {
+          "text": "Uruguay",
+          "isCorrect": true
+        },
+        {
+          "text": "Brazil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year were the first modern Olympic Games held?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is 1896.",
+      "options": [
+        {
+          "text": "1900",
+          "isCorrect": false
+        },
+        {
+          "text": "1896",
+          "isCorrect": true
+        },
+        {
+          "text": "1888",
+          "isCorrect": false
+        },
+        {
+          "text": "1904",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which country hosted the 1994 Winter Olympics?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Norway.",
+      "options": [
+        {
+          "text": "Norway",
+          "isCorrect": true
+        },
+        {
+          "text": "Sweden",
+          "isCorrect": false
+        },
+        {
+          "text": "Austria",
+          "isCorrect": false
+        },
+        {
+          "text": "France",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which athlete won four gold medals at the 1936 Berlin Olympics?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Jesse Owens.",
+      "options": [
+        {
+          "text": "Carl Lewis",
+          "isCorrect": false
+        },
+        {
+          "text": "Emil Zátopek",
+          "isCorrect": false
+        },
+        {
+          "text": "Paavo Nurmi",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesse Owens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "How many metres is one lap of a standard outdoor athletics track in lane one?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is 400.",
+      "options": [
+        {
+          "text": "500",
+          "isCorrect": false
+        },
+        {
+          "text": "350",
+          "isCorrect": false
+        },
+        {
+          "text": "450",
+          "isCorrect": false
+        },
+        {
+          "text": "400",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

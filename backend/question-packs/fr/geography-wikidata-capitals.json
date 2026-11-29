@@ -1,0 +1,1495 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "geography",
+  "questions": [
+    {
+      "text": "Quelle est la capitale du pays suivant : Cameroun ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Cameroun est Yaoundé.",
+      "options": [
+        {
+          "text": "São Tomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Tachkent",
+          "isCorrect": false
+        },
+        {
+          "text": "Rabat",
+          "isCorrect": false
+        },
+        {
+          "text": "Yaoundé",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1009",
+        "capital": "http://www.wikidata.org/entity/Q3808",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Papouasie-Nouvelle-Guinée ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Papouasie-Nouvelle-Guinée est Port Moresby.",
+      "options": [
+        {
+          "text": "Pyongyang",
+          "isCorrect": false
+        },
+        {
+          "text": "Niamey",
+          "isCorrect": false
+        },
+        {
+          "text": "Achgabat",
+          "isCorrect": false
+        },
+        {
+          "text": "Port Moresby",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q691",
+        "capital": "http://www.wikidata.org/entity/Q36526",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Philippines ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Philippines est Manille.",
+      "options": [
+        {
+          "text": "Londres",
+          "isCorrect": false
+        },
+        {
+          "text": "Thimphou",
+          "isCorrect": false
+        },
+        {
+          "text": "Manille",
+          "isCorrect": true
+        },
+        {
+          "text": "Taipei",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q928",
+        "capital": "http://www.wikidata.org/entity/Q1461",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : États-Unis ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Washington D.C. est la capitale des États-Unis.",
+      "options": [
+        {
+          "text": "Beyrouth",
+          "isCorrect": false
+        },
+        {
+          "text": "Yaren",
+          "isCorrect": false
+        },
+        {
+          "text": "Washington D.C.",
+          "isCorrect": true
+        },
+        {
+          "text": "Berlin",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q30",
+        "capital": "http://www.wikidata.org/entity/Q61",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Islande ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Islande est Reykjavik.",
+      "options": [
+        {
+          "text": "Bruxelles",
+          "isCorrect": false
+        },
+        {
+          "text": "Ankara",
+          "isCorrect": false
+        },
+        {
+          "text": "Caracas",
+          "isCorrect": false
+        },
+        {
+          "text": "Reykjavik",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q189",
+        "capital": "http://www.wikidata.org/entity/Q1764",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Malawi ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Malawi est Lilongwe.",
+      "options": [
+        {
+          "text": "Dodoma",
+          "isCorrect": false
+        },
+        {
+          "text": "Taipei",
+          "isCorrect": false
+        },
+        {
+          "text": "Lilongwe",
+          "isCorrect": true
+        },
+        {
+          "text": "Jérusalem",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1020",
+        "capital": "http://www.wikidata.org/entity/Q3876",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Nouvelle-Zélande ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Nouvelle-Zélande est Wellington.",
+      "options": [
+        {
+          "text": "Victoria",
+          "isCorrect": false
+        },
+        {
+          "text": "Nukuʻalofa",
+          "isCorrect": false
+        },
+        {
+          "text": "Wellington",
+          "isCorrect": true
+        },
+        {
+          "text": "San Salvador",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q664",
+        "capital": "http://www.wikidata.org/entity/Q23661",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Finlande ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Finlande est Helsinki.",
+      "options": [
+        {
+          "text": "San José",
+          "isCorrect": false
+        },
+        {
+          "text": "Helsinki",
+          "isCorrect": true
+        },
+        {
+          "text": "Tokyo",
+          "isCorrect": false
+        },
+        {
+          "text": "Jakarta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q33",
+        "capital": "http://www.wikidata.org/entity/Q1757",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : République du Congo ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour République du Congo est Brazzaville.",
+      "options": [
+        {
+          "text": "Djouba",
+          "isCorrect": false
+        },
+        {
+          "text": "Canberra",
+          "isCorrect": false
+        },
+        {
+          "text": "Brazzaville",
+          "isCorrect": true
+        },
+        {
+          "text": "Panama",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q971",
+        "capital": "http://www.wikidata.org/entity/Q3844",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Bulgarie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Bulgarie est Sofia.",
+      "options": [
+        {
+          "text": "Zagreb",
+          "isCorrect": false
+        },
+        {
+          "text": "Bandar Seri Begawan",
+          "isCorrect": false
+        },
+        {
+          "text": "Jakarta",
+          "isCorrect": false
+        },
+        {
+          "text": "Sofia",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q219",
+        "capital": "http://www.wikidata.org/entity/Q472",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Thaïlande ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Thaïlande est Bangkok.",
+      "options": [
+        {
+          "text": "Dili",
+          "isCorrect": false
+        },
+        {
+          "text": "Georgetown",
+          "isCorrect": false
+        },
+        {
+          "text": "Gitega",
+          "isCorrect": false
+        },
+        {
+          "text": "Bangkok",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q869",
+        "capital": "http://www.wikidata.org/entity/Q1861",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Cap-Vert ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Cap-Vert est Praia.",
+      "options": [
+        {
+          "text": "Palikir",
+          "isCorrect": false
+        },
+        {
+          "text": "Erevan",
+          "isCorrect": false
+        },
+        {
+          "text": "Kingston",
+          "isCorrect": false
+        },
+        {
+          "text": "Praia",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1011",
+        "capital": "http://www.wikidata.org/entity/Q3751",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Sao Tomé-et-Principe ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Sao Tomé-et-Principe est São Tomé.",
+      "options": [
+        {
+          "text": "Bissau",
+          "isCorrect": false
+        },
+        {
+          "text": "Berne",
+          "isCorrect": false
+        },
+        {
+          "text": "Tarawa-Sud",
+          "isCorrect": false
+        },
+        {
+          "text": "São Tomé",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1039",
+        "capital": "http://www.wikidata.org/entity/Q3932",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : royaume de Danemark ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour royaume de Danemark est Copenhague.",
+      "options": [
+        {
+          "text": "Saint-Pétersbourg",
+          "isCorrect": false
+        },
+        {
+          "text": "Londres",
+          "isCorrect": false
+        },
+        {
+          "text": "Copenhague",
+          "isCorrect": true
+        },
+        {
+          "text": "Paramaribo",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q756617",
+        "capital": "http://www.wikidata.org/entity/Q1748",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Japon ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Japon est Tokyo.",
+      "options": [
+        {
+          "text": "Lomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Dakar",
+          "isCorrect": false
+        },
+        {
+          "text": "Tokyo",
+          "isCorrect": true
+        },
+        {
+          "text": "Castries",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q17",
+        "capital": "http://www.wikidata.org/entity/Q1490",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Maurice ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Maurice est Port-Louis.",
+      "options": [
+        {
+          "text": "Jakarta",
+          "isCorrect": false
+        },
+        {
+          "text": "Manille",
+          "isCorrect": false
+        },
+        {
+          "text": "Stockholm",
+          "isCorrect": false
+        },
+        {
+          "text": "Port-Louis",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1027",
+        "capital": "http://www.wikidata.org/entity/Q3929",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Cambodge ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Cambodge est Phnom Penh.",
+      "options": [
+        {
+          "text": "Dili",
+          "isCorrect": false
+        },
+        {
+          "text": "Asuncion",
+          "isCorrect": false
+        },
+        {
+          "text": "Phnom Penh",
+          "isCorrect": true
+        },
+        {
+          "text": "Kigali",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q424",
+        "capital": "http://www.wikidata.org/entity/Q1850",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Égypte ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Égypte est Le Caire.",
+      "options": [
+        {
+          "text": "Damas",
+          "isCorrect": false
+        },
+        {
+          "text": "Le Caire",
+          "isCorrect": true
+        },
+        {
+          "text": "Port-Louis",
+          "isCorrect": false
+        },
+        {
+          "text": "Jakarta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q79",
+        "capital": "http://www.wikidata.org/entity/Q85",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Bahamas ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Bahamas est Nassau.",
+      "options": [
+        {
+          "text": "Bratislava",
+          "isCorrect": false
+        },
+        {
+          "text": "San José",
+          "isCorrect": false
+        },
+        {
+          "text": "Libreville",
+          "isCorrect": false
+        },
+        {
+          "text": "Nassau",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q778",
+        "capital": "http://www.wikidata.org/entity/Q2467",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Seychelles ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Seychelles est Victoria.",
+      "options": [
+        {
+          "text": "Le Caire",
+          "isCorrect": false
+        },
+        {
+          "text": "Alger",
+          "isCorrect": false
+        },
+        {
+          "text": "Victoria",
+          "isCorrect": true
+        },
+        {
+          "text": "Kaboul",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1042",
+        "capital": "http://www.wikidata.org/entity/Q3940",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Corée du Sud ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Corée du Sud est Séoul.",
+      "options": [
+        {
+          "text": "Séoul",
+          "isCorrect": true
+        },
+        {
+          "text": "Pyongyang",
+          "isCorrect": false
+        },
+        {
+          "text": "Tripoli",
+          "isCorrect": false
+        },
+        {
+          "text": "Port-d'Espagne",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q884",
+        "capital": "http://www.wikidata.org/entity/Q8684",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Guinée équatoriale ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Ciudad de la Paz est la capitale de la Guinée équatoriale depuis le 2 janvier 2026.",
+      "options": [
+        {
+          "text": "Basseterre",
+          "isCorrect": false
+        },
+        {
+          "text": "Bruxelles",
+          "isCorrect": false
+        },
+        {
+          "text": "Belgrade",
+          "isCorrect": false
+        },
+        {
+          "text": "Ciudad de la Paz",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q983",
+        "capital": "http://www.wikidata.org/entity/Q1140136",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Syrie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Syrie est Damas.",
+      "options": [
+        {
+          "text": "Taipei",
+          "isCorrect": false
+        },
+        {
+          "text": "Vaduz",
+          "isCorrect": false
+        },
+        {
+          "text": "Washington D.C.",
+          "isCorrect": false
+        },
+        {
+          "text": "Damas",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q858",
+        "capital": "http://www.wikidata.org/entity/Q3766",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Gambie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Gambie est Banjul.",
+      "options": [
+        {
+          "text": "Santiago",
+          "isCorrect": false
+        },
+        {
+          "text": "Bucarest",
+          "isCorrect": false
+        },
+        {
+          "text": "Banjul",
+          "isCorrect": true
+        },
+        {
+          "text": "San Salvador",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1005",
+        "capital": "http://www.wikidata.org/entity/Q3726",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Bangladesh ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Bangladesh est Dacca.",
+      "options": [
+        {
+          "text": "Bamako",
+          "isCorrect": false
+        },
+        {
+          "text": "Bangui",
+          "isCorrect": false
+        },
+        {
+          "text": "Lima",
+          "isCorrect": false
+        },
+        {
+          "text": "Dacca",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q902",
+        "capital": "http://www.wikidata.org/entity/Q1354",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Nicaragua ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Nicaragua est Managua.",
+      "options": [
+        {
+          "text": "Managua",
+          "isCorrect": true
+        },
+        {
+          "text": "Buenos Aires",
+          "isCorrect": false
+        },
+        {
+          "text": "Kaboul",
+          "isCorrect": false
+        },
+        {
+          "text": "Port-d'Espagne",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q811",
+        "capital": "http://www.wikidata.org/entity/Q131546626",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Tadjikistan ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Tadjikistan est Douchanbé.",
+      "options": [
+        {
+          "text": "Douchanbé",
+          "isCorrect": true
+        },
+        {
+          "text": "Tbilissi",
+          "isCorrect": false
+        },
+        {
+          "text": "Maseru",
+          "isCorrect": false
+        },
+        {
+          "text": "Port-Louis",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q863",
+        "capital": "http://www.wikidata.org/entity/Q9365",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Togo ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Togo est Lomé.",
+      "options": [
+        {
+          "text": "Alger",
+          "isCorrect": false
+        },
+        {
+          "text": "Copenhague",
+          "isCorrect": false
+        },
+        {
+          "text": "N'Djaména",
+          "isCorrect": false
+        },
+        {
+          "text": "Lomé",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q945",
+        "capital": "http://www.wikidata.org/entity/Q3792",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : République centrafricaine ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour République centrafricaine est Bangui.",
+      "options": [
+        {
+          "text": "Dublin",
+          "isCorrect": false
+        },
+        {
+          "text": "N'Djaména",
+          "isCorrect": false
+        },
+        {
+          "text": "Wellington",
+          "isCorrect": false
+        },
+        {
+          "text": "Bangui",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q929",
+        "capital": "http://www.wikidata.org/entity/Q3832",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Qatar ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Qatar est Doha.",
+      "options": [
+        {
+          "text": "Doha",
+          "isCorrect": true
+        },
+        {
+          "text": "Séoul",
+          "isCorrect": false
+        },
+        {
+          "text": "Pékin",
+          "isCorrect": false
+        },
+        {
+          "text": "Ouagadougou",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q846",
+        "capital": "http://www.wikidata.org/entity/Q3861",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Îles Marshall ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Îles Marshall est Majuro.",
+      "options": [
+        {
+          "text": "Majuro",
+          "isCorrect": true
+        },
+        {
+          "text": "Hanoï",
+          "isCorrect": false
+        },
+        {
+          "text": "Bratislava",
+          "isCorrect": false
+        },
+        {
+          "text": "Séoul",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q709",
+        "capital": "http://www.wikidata.org/entity/Q12919",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Afghanistan ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Afghanistan est Kaboul.",
+      "options": [
+        {
+          "text": "Amsterdam",
+          "isCorrect": false
+        },
+        {
+          "text": "Nairobi",
+          "isCorrect": false
+        },
+        {
+          "text": "Kaboul",
+          "isCorrect": true
+        },
+        {
+          "text": "Manille",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q889",
+        "capital": "http://www.wikidata.org/entity/Q5838",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Monaco ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Monaco est Monaco.",
+      "options": [
+        {
+          "text": "Ciudad de la Paz",
+          "isCorrect": false
+        },
+        {
+          "text": "Doha",
+          "isCorrect": false
+        },
+        {
+          "text": "Moscou",
+          "isCorrect": false
+        },
+        {
+          "text": "Monaco",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q235",
+        "capital": "http://www.wikidata.org/entity/Q235",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Sainte-Lucie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Sainte-Lucie est Castries.",
+      "options": [
+        {
+          "text": "Oulan-Bator",
+          "isCorrect": false
+        },
+        {
+          "text": "Belgrade",
+          "isCorrect": false
+        },
+        {
+          "text": "Castries",
+          "isCorrect": true
+        },
+        {
+          "text": "Lilongwe",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q760",
+        "capital": "http://www.wikidata.org/entity/Q41699",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Tchad ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Tchad est N'Djaména.",
+      "options": [
+        {
+          "text": "Kiev",
+          "isCorrect": false
+        },
+        {
+          "text": "N'Djaména",
+          "isCorrect": true
+        },
+        {
+          "text": "Palikir",
+          "isCorrect": false
+        },
+        {
+          "text": "Riyad",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q657",
+        "capital": "http://www.wikidata.org/entity/Q3659",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Maroc ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Maroc est Rabat.",
+      "options": [
+        {
+          "text": "Lusaka",
+          "isCorrect": false
+        },
+        {
+          "text": "Luanda",
+          "isCorrect": false
+        },
+        {
+          "text": "Rabat",
+          "isCorrect": true
+        },
+        {
+          "text": "Yamoussoukro",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1028",
+        "capital": "http://www.wikidata.org/entity/Q3551",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Érythrée ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Érythrée est Asmara.",
+      "options": [
+        {
+          "text": "Asmara",
+          "isCorrect": true
+        },
+        {
+          "text": "Lomé",
+          "isCorrect": false
+        },
+        {
+          "text": "Doha",
+          "isCorrect": false
+        },
+        {
+          "text": "Harare",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q986",
+        "capital": "http://www.wikidata.org/entity/Q3642",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Vietnam ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Vietnam est Hanoï.",
+      "options": [
+        {
+          "text": "Islamabad",
+          "isCorrect": false
+        },
+        {
+          "text": "Hanoï",
+          "isCorrect": true
+        },
+        {
+          "text": "Alger",
+          "isCorrect": false
+        },
+        {
+          "text": "Dodoma",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q881",
+        "capital": "http://www.wikidata.org/entity/Q1858",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : États fédérés de Micronésie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour États fédérés de Micronésie est Palikir.",
+      "options": [
+        {
+          "text": "Palikir",
+          "isCorrect": true
+        },
+        {
+          "text": "Lima",
+          "isCorrect": false
+        },
+        {
+          "text": "Basseterre",
+          "isCorrect": false
+        },
+        {
+          "text": "Riyad",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q702",
+        "capital": "http://www.wikidata.org/entity/Q42751",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Grenade ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Grenade est Saint-Georges.",
+      "options": [
+        {
+          "text": "Addis-Abeba",
+          "isCorrect": false
+        },
+        {
+          "text": "Pristina",
+          "isCorrect": false
+        },
+        {
+          "text": "Saint-Georges",
+          "isCorrect": true
+        },
+        {
+          "text": "Banjul",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q769",
+        "capital": "http://www.wikidata.org/entity/Q41547",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Gabon ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Gabon est Libreville.",
+      "options": [
+        {
+          "text": "Riyad",
+          "isCorrect": false
+        },
+        {
+          "text": "Libreville",
+          "isCorrect": true
+        },
+        {
+          "text": "Koweït",
+          "isCorrect": false
+        },
+        {
+          "text": "Nicosie",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1000",
+        "capital": "http://www.wikidata.org/entity/Q3825",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Costa Rica ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Costa Rica est San José.",
+      "options": [
+        {
+          "text": "Islamabad",
+          "isCorrect": false
+        },
+        {
+          "text": "Bamako",
+          "isCorrect": false
+        },
+        {
+          "text": "San José",
+          "isCorrect": true
+        },
+        {
+          "text": "Douchanbé",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q800",
+        "capital": "http://www.wikidata.org/entity/Q3070",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Royaume des Pays-Bas ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Amsterdam est la capitale des Pays-Bas, tandis que le gouvernement siège à La Haye.",
+      "options": [
+        {
+          "text": "Oulan-Bator",
+          "isCorrect": false
+        },
+        {
+          "text": "Amsterdam",
+          "isCorrect": true
+        },
+        {
+          "text": "Dili",
+          "isCorrect": false
+        },
+        {
+          "text": "Luanda",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q29999",
+        "capital": "http://www.wikidata.org/entity/Q727",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Côte d'Ivoire ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Côte d'Ivoire est Yamoussoukro.",
+      "options": [
+        {
+          "text": "Ottawa",
+          "isCorrect": false
+        },
+        {
+          "text": "Dacca",
+          "isCorrect": false
+        },
+        {
+          "text": "Basseterre",
+          "isCorrect": false
+        },
+        {
+          "text": "Yamoussoukro",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1008",
+        "capital": "http://www.wikidata.org/entity/Q3768",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Andorre ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Andorre est Andorre-la-Vieille.",
+      "options": [
+        {
+          "text": "Andorre-la-Vieille",
+          "isCorrect": true
+        },
+        {
+          "text": "Erevan",
+          "isCorrect": false
+        },
+        {
+          "text": "Montevideo",
+          "isCorrect": false
+        },
+        {
+          "text": "Ljubljana",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q228",
+        "capital": "http://www.wikidata.org/entity/Q1863",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Madagascar ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Madagascar est Antananarivo.",
+      "options": [
+        {
+          "text": "Naypyidaw",
+          "isCorrect": false
+        },
+        {
+          "text": "Lisbonne",
+          "isCorrect": false
+        },
+        {
+          "text": "Antananarivo",
+          "isCorrect": true
+        },
+        {
+          "text": "Vaduz",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q1019",
+        "capital": "http://www.wikidata.org/entity/Q3915",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Arménie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Arménie est Erevan.",
+      "options": [
+        {
+          "text": "Mascate",
+          "isCorrect": false
+        },
+        {
+          "text": "Erevan",
+          "isCorrect": true
+        },
+        {
+          "text": "Thimphou",
+          "isCorrect": false
+        },
+        {
+          "text": "San José",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q399",
+        "capital": "http://www.wikidata.org/entity/Q1953",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    },
+    {
+      "text": "Quelle est la capitale du pays suivant : Colombie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La capitale indiquée pour Colombie est Bogota.",
+      "options": [
+        {
+          "text": "Malé",
+          "isCorrect": false
+        },
+        {
+          "text": "Yaren",
+          "isCorrect": false
+        },
+        {
+          "text": "Bogota",
+          "isCorrect": true
+        },
+        {
+          "text": "Ngerulmud",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "country": "http://www.wikidata.org/entity/Q739",
+        "capital": "http://www.wikidata.org/entity/Q2841",
+        "property": "P36",
+        "retrievedAt": "2026-11-29T10:24:00.241262+00:00"
+      }
+    }
+  ]
+}

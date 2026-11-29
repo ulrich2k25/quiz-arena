@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "music",
+  "questions": [
+    {
+      "text": "Combien de touches possède un piano moderne standard ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 88.",
+      "options": [
+        {
+          "text": "88",
+          "isCorrect": true
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel instrument possède généralement six cordes dans sa version classique ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Guitare.",
+      "options": [
+        {
+          "text": "Guitare",
+          "isCorrect": true
+        },
+        {
+          "text": "Harpe",
+          "isCorrect": false
+        },
+        {
+          "text": "Violoncelle",
+          "isCorrect": false
+        },
+        {
+          "text": "Violon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de cordes possède normalement un violon ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 4.",
+      "options": [
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel instrument appartient à la famille des cuivres ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Trompette.",
+      "options": [
+        {
+          "text": "Violon",
+          "isCorrect": false
+        },
+        {
+          "text": "Trompette",
+          "isCorrect": true
+        },
+        {
+          "text": "Clarinette",
+          "isCorrect": false
+        },
+        {
+          "text": "Flûte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne la vitesse d'exécution musicale ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Tempo.",
+      "options": [
+        {
+          "text": "Tempo",
+          "isCorrect": true
+        },
+        {
+          "text": "Harmonie",
+          "isCorrect": false
+        },
+        {
+          "text": "Mélodie",
+          "isCorrect": false
+        },
+        {
+          "text": "Timbre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qui a composé Les Quatre Saisons ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Antonio Vivaldi.",
+      "options": [
+        {
+          "text": "Johannes Brahms",
+          "isCorrect": false
+        },
+        {
+          "text": "Antonio Vivaldi",
+          "isCorrect": true
+        },
+        {
+          "text": "Johann Sebastian Bach",
+          "isCorrect": false
+        },
+        {
+          "text": "Franz Schubert",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel pays est associé à la naissance du reggae ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Jamaïque.",
+      "options": [
+        {
+          "text": "Cuba",
+          "isCorrect": false
+        },
+        {
+          "text": "Brésil",
+          "isCorrect": false
+        },
+        {
+          "text": "Jamaïque",
+          "isCorrect": true
+        },
+        {
+          "text": "Canada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qui a composé la Neuvième Symphonie contenant l'Ode à la joie ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Ludwig van Beethoven.",
+      "options": [
+        {
+          "text": "Joseph Haydn",
+          "isCorrect": false
+        },
+        {
+          "text": "Frédéric Chopin",
+          "isCorrect": false
+        },
+        {
+          "text": "Richard Wagner",
+          "isCorrect": false
+        },
+        {
+          "text": "Ludwig van Beethoven",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle indication musicale signifie doux ou peu sonore ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Piano.",
+      "options": [
+        {
+          "text": "Presto",
+          "isCorrect": false
+        },
+        {
+          "text": "Allegro",
+          "isCorrect": false
+        },
+        {
+          "text": "Forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Piano",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel instrument a été inventé par Adolphe Sax ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Saxophone.",
+      "options": [
+        {
+          "text": "Hautbois",
+          "isCorrect": false
+        },
+        {
+          "text": "Saxophone",
+          "isCorrect": true
+        },
+        {
+          "text": "Basson",
+          "isCorrect": false
+        },
+        {
+          "text": "Accordéon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qui a composé Le Sacre du printemps ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Igor Stravinsky.",
+      "options": [
+        {
+          "text": "Claude Debussy",
+          "isCorrect": false
+        },
+        {
+          "text": "Maurice Ravel",
+          "isCorrect": false
+        },
+        {
+          "text": "Igor Stravinsky",
+          "isCorrect": true
+        },
+        {
+          "text": "Sergei Rachmaninoff",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Qui a composé l'opéra La Flûte enchantée ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Wolfgang Amadeus Mozart.",
+      "options": [
+        {
+          "text": "Richard Wagner",
+          "isCorrect": false
+        },
+        {
+          "text": "Wolfgang Amadeus Mozart",
+          "isCorrect": true
+        },
+        {
+          "text": "Giuseppe Verdi",
+          "isCorrect": false
+        },
+        {
+          "text": "Giacomo Puccini",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de demi-tons contient une octave dans le tempérament égal à douze sons ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : 12.",
+      "options": [
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel compositeur a écrit les Variations Goldberg ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Johann Sebastian Bach.",
+      "options": [
+        {
+          "text": "Johann Sebastian Bach",
+          "isCorrect": true
+        },
+        {
+          "text": "Robert Schumann",
+          "isCorrect": false
+        },
+        {
+          "text": "Anton Bruckner",
+          "isCorrect": false
+        },
+        {
+          "text": "Franz Liszt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme indique une augmentation progressive du volume sonore ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Crescendo.",
+      "options": [
+        {
+          "text": "Legato",
+          "isCorrect": false
+        },
+        {
+          "text": "Diminuendo",
+          "isCorrect": false
+        },
+        {
+          "text": "Crescendo",
+          "isCorrect": true
+        },
+        {
+          "text": "Staccato",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -15,7 +15,23 @@ export interface QuestionSelectionInput {
   difficulty?: 'EASY' | 'MEDIUM' | 'HARD' | null;
   categoryIds?: string[];
   excludeIds?: string[];
+  preferExcludeIds?: string[];
   allowPartial?: boolean;
+}
+
+type Difficulty = 'EASY' | 'MEDIUM' | 'HARD';
+
+interface QuestionCandidate {
+  id: string;
+  categoryId: string;
+  difficulty: Difficulty;
+}
+
+interface QuestionBucket {
+  categoryId: string;
+  difficulty: Difficulty;
+  fresh: QuestionCandidate[];
+  previouslySelected: QuestionCandidate[];
 }
 
 @Injectable()
@@ -23,6 +39,19 @@ export class QuestionSelectionService {
   constructor(
     private readonly prisma: PrismaService,
   ) {}
+
+  private shuffle<T>(items: T[]): T[] {
+    const result = [...items];
+
+    for (let i = result.length - 1; i > 0; i--) {
+      const j = randomInt(i + 1);
+
+      [result[i], result[j]] =
+        [result[j], result[i]];
+    }
+
+    return result;
+  }
 
   async select(input: QuestionSelectionInput) {
     if (
@@ -63,6 +92,8 @@ export class QuestionSelectionService {
 
       select: {
         id: true,
+        categoryId: true,
+        difficulty: true,
       },
     });
 
@@ -77,17 +108,135 @@ export class QuestionSelectionService {
       });
     }
 
-    const shuffled = [...candidates];
+    const previousIds = new Set(
+      input.preferExcludeIds ?? [],
+    );
 
-    for (let i = shuffled.length - 1; i > 0; i--) {
-      const j = randomInt(i + 1);
+    const buckets = new Map<string, QuestionBucket>();
 
-      [shuffled[i], shuffled[j]] =
-        [shuffled[j], shuffled[i]];
+    for (const candidate of candidates) {
+      const key =
+        `${candidate.categoryId}:${candidate.difficulty}`;
+
+      let bucket = buckets.get(key);
+
+      if (!bucket) {
+        bucket = {
+          categoryId: candidate.categoryId,
+          difficulty: candidate.difficulty,
+          fresh: [],
+          previouslySelected: [],
+        };
+
+        buckets.set(key, bucket);
+      }
+
+      if (previousIds.has(candidate.id)) {
+        bucket.previouslySelected.push(candidate);
+      } else {
+        bucket.fresh.push(candidate);
+      }
     }
 
-    return shuffled
-      .slice(0, input.count)
-      .map(question => question.id);
+    for (const bucket of buckets.values()) {
+      bucket.fresh = this.shuffle(bucket.fresh);
+
+      bucket.previouslySelected = this.shuffle(
+        bucket.previouslySelected,
+      );
+    }
+
+    const selected: string[] = [];
+
+    const categoryCounts = new Map<string, number>();
+    const difficultyCounts = new Map<string, number>();
+    const bucketCounts = new Map<string, number>();
+
+    const increment = (
+      counts: Map<string, number>,
+      key: string,
+    ) => {
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+    };
+
+    while (selected.length < input.count) {
+      const available = [...buckets.values()].filter(
+        bucket =>
+          bucket.fresh.length > 0 ||
+          bucket.previouslySelected.length > 0,
+      );
+
+      if (!available.length) {
+        break;
+      }
+
+      const freshAvailable = available.filter(
+        bucket => bucket.fresh.length > 0,
+      );
+
+      const useFresh = freshAvailable.length > 0;
+
+      const eligible = this.shuffle(
+        useFresh ? freshAvailable : available,
+      );
+
+      eligible.sort((a, b) => {
+        const categoryDifference =
+          (categoryCounts.get(a.categoryId) ?? 0) -
+          (categoryCounts.get(b.categoryId) ?? 0);
+
+        if (categoryDifference !== 0) {
+          return categoryDifference;
+        }
+
+        const difficultyDifference =
+          (difficultyCounts.get(a.difficulty) ?? 0) -
+          (difficultyCounts.get(b.difficulty) ?? 0);
+
+        if (difficultyDifference !== 0) {
+          return difficultyDifference;
+        }
+
+        return (
+          (bucketCounts.get(
+            `${a.categoryId}:${a.difficulty}`,
+          ) ?? 0) -
+          (bucketCounts.get(
+            `${b.categoryId}:${b.difficulty}`,
+          ) ?? 0)
+        );
+      });
+
+      const bucket = eligible[0];
+
+      const candidate = useFresh
+        ? bucket.fresh.pop()
+        : bucket.previouslySelected.pop();
+
+      if (!candidate) {
+        throw new Error(
+          'QUESTION_SELECTION_INCONSISTENT',
+        );
+      }
+
+      selected.push(candidate.id);
+
+      increment(
+        categoryCounts,
+        candidate.categoryId,
+      );
+
+      increment(
+        difficultyCounts,
+        candidate.difficulty,
+      );
+
+      increment(
+        bucketCounts,
+        `${candidate.categoryId}:${candidate.difficulty}`,
+      );
+    }
+
+    return this.shuffle(selected);
   }
 }

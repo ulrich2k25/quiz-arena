@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "music",
+  "questions": [
+    {
+      "text": "How many keys does a standard modern piano have?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 88.",
+      "options": [
+        {
+          "text": "88",
+          "isCorrect": true
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which instrument typically has six strings in its classical version?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Guitar.",
+      "options": [
+        {
+          "text": "Guitar",
+          "isCorrect": true
+        },
+        {
+          "text": "Harp",
+          "isCorrect": false
+        },
+        {
+          "text": "Cello",
+          "isCorrect": false
+        },
+        {
+          "text": "Violin",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many strings does a standard violin have?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 4.",
+      "options": [
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which instrument belongs to the brass family?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Trumpet.",
+      "options": [
+        {
+          "text": "Violin",
+          "isCorrect": false
+        },
+        {
+          "text": "Trumpet",
+          "isCorrect": true
+        },
+        {
+          "text": "Clarinet",
+          "isCorrect": false
+        },
+        {
+          "text": "Flute",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which term describes the speed of musical performance?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Tempo.",
+      "options": [
+        {
+          "text": "Tempo",
+          "isCorrect": true
+        },
+        {
+          "text": "Harmony",
+          "isCorrect": false
+        },
+        {
+          "text": "Melody",
+          "isCorrect": false
+        },
+        {
+          "text": "Timbre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who composed The Four Seasons?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Antonio Vivaldi.",
+      "options": [
+        {
+          "text": "Johannes Brahms",
+          "isCorrect": false
+        },
+        {
+          "text": "Antonio Vivaldi",
+          "isCorrect": true
+        },
+        {
+          "text": "Johann Sebastian Bach",
+          "isCorrect": false
+        },
+        {
+          "text": "Franz Schubert",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which country is associated with the origins of reggae?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Jamaica.",
+      "options": [
+        {
+          "text": "Cuba",
+          "isCorrect": false
+        },
+        {
+          "text": "Brazil",
+          "isCorrect": false
+        },
+        {
+          "text": "Jamaica",
+          "isCorrect": true
+        },
+        {
+          "text": "Canada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who composed the Ninth Symphony containing Ode to Joy?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Ludwig van Beethoven.",
+      "options": [
+        {
+          "text": "Joseph Haydn",
+          "isCorrect": false
+        },
+        {
+          "text": "Frédéric Chopin",
+          "isCorrect": false
+        },
+        {
+          "text": "Richard Wagner",
+          "isCorrect": false
+        },
+        {
+          "text": "Ludwig van Beethoven",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which musical marking means soft or quiet?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Piano.",
+      "options": [
+        {
+          "text": "Presto",
+          "isCorrect": false
+        },
+        {
+          "text": "Allegro",
+          "isCorrect": false
+        },
+        {
+          "text": "Forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Piano",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which instrument was invented by Adolphe Sax?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Saxophone.",
+      "options": [
+        {
+          "text": "Oboe",
+          "isCorrect": false
+        },
+        {
+          "text": "Saxophone",
+          "isCorrect": true
+        },
+        {
+          "text": "Bassoon",
+          "isCorrect": false
+        },
+        {
+          "text": "Accordion",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who composed The Rite of Spring?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Igor Stravinsky.",
+      "options": [
+        {
+          "text": "Claude Debussy",
+          "isCorrect": false
+        },
+        {
+          "text": "Maurice Ravel",
+          "isCorrect": false
+        },
+        {
+          "text": "Igor Stravinsky",
+          "isCorrect": true
+        },
+        {
+          "text": "Sergei Rachmaninoff",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who composed the opera The Magic Flute?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Wolfgang Amadeus Mozart.",
+      "options": [
+        {
+          "text": "Richard Wagner",
+          "isCorrect": false
+        },
+        {
+          "text": "Wolfgang Amadeus Mozart",
+          "isCorrect": true
+        },
+        {
+          "text": "Giuseppe Verdi",
+          "isCorrect": false
+        },
+        {
+          "text": "Giacomo Puccini",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many semitones are in an octave in twelve-tone equal temperament?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is 12.",
+      "options": [
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who composed the Goldberg Variations?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Johann Sebastian Bach.",
+      "options": [
+        {
+          "text": "Johann Sebastian Bach",
+          "isCorrect": true
+        },
+        {
+          "text": "Robert Schumann",
+          "isCorrect": false
+        },
+        {
+          "text": "Anton Bruckner",
+          "isCorrect": false
+        },
+        {
+          "text": "Franz Liszt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which musical term indicates a gradual increase in loudness?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Crescendo.",
+      "options": [
+        {
+          "text": "Legato",
+          "isCorrect": false
+        },
+        {
+          "text": "Diminuendo",
+          "isCorrect": false
+        },
+        {
+          "text": "Crescendo",
+          "isCorrect": true
+        },
+        {
+          "text": "Staccato",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

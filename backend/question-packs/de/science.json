@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "science",
+  "questions": [
+    {
+      "text": "Welcher Planet ist der Sonne am nächsten?",
+      "difficulty": "EASY",
+      "explanation": "Merkur ist der innerste Planet des Sonnensystems.",
+      "options": [
+        {
+          "text": "Merkur",
+          "isCorrect": true
+        },
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Venus",
+          "isCorrect": false
+        },
+        {
+          "text": "Jupiter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Organ pumpt Blut durch den menschlichen Körper?",
+      "difficulty": "EASY",
+      "explanation": "Das Herz sorgt für den Blutkreislauf im Körper.",
+      "options": [
+        {
+          "text": "Lunge",
+          "isCorrect": false
+        },
+        {
+          "text": "Herz",
+          "isCorrect": true
+        },
+        {
+          "text": "Magen",
+          "isCorrect": false
+        },
+        {
+          "text": "Leber",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Gas nehmen Pflanzen zur Fotosynthese auf?",
+      "difficulty": "EASY",
+      "explanation": "Die Fotosynthese nutzt Kohlenstoffdioxid, Wasser und Lichtenergie.",
+      "options": [
+        {
+          "text": "Kohlenstoffdioxid",
+          "isCorrect": true
+        },
+        {
+          "text": "Argon",
+          "isCorrect": false
+        },
+        {
+          "text": "Helium",
+          "isCorrect": false
+        },
+        {
+          "text": "Wasserstoff",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt der natürliche Satellit der Erde?",
+      "difficulty": "EASY",
+      "explanation": "Der Mond ist der natürliche Satellit der Erde.",
+      "options": [
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Venus",
+          "isCorrect": false
+        },
+        {
+          "text": "Mond",
+          "isCorrect": true
+        },
+        {
+          "text": "Sonne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Kraft zieht Gegenstände zum Boden?",
+      "difficulty": "EASY",
+      "explanation": "Die Erdgravitation zieht Gegenstände zum Erdmittelpunkt.",
+      "options": [
+        {
+          "text": "Gravitation",
+          "isCorrect": true
+        },
+        {
+          "text": "Reibung",
+          "isCorrect": false
+        },
+        {
+          "text": "Oberflächenspannung",
+          "isCorrect": false
+        },
+        {
+          "text": "Magnetismus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie lautet das chemische Symbol für Kalium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Symbol K leitet sich vom Namen Kalium ab.",
+      "options": [
+        {
+          "text": "P",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": true
+        },
+        {
+          "text": "Po",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Einheit misst den elektrischen Widerstand?",
+      "difficulty": "MEDIUM",
+      "explanation": "Der elektrische Widerstand wird in Ohm gemessen, Symbol Ω.",
+      "options": [
+        {
+          "text": "Ohm",
+          "isCorrect": true
+        },
+        {
+          "text": "Watt",
+          "isCorrect": false
+        },
+        {
+          "text": "Ampere",
+          "isCorrect": false
+        },
+        {
+          "text": "Volt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Organell produziert bei der aeroben Zellatmung hauptsächlich ATP?",
+      "difficulty": "MEDIUM",
+      "explanation": "Mitochondrien erzeugen ATP vor allem durch oxidative Phosphorylierung.",
+      "options": [
+        {
+          "text": "Mitochondrium",
+          "isCorrect": true
+        },
+        {
+          "text": "Lysosom",
+          "isCorrect": false
+        },
+        {
+          "text": "Golgi-Apparat",
+          "isCorrect": false
+        },
+        {
+          "text": "Ribosom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches chemische Element besitzt die Ordnungszahl 6?",
+      "difficulty": "MEDIUM",
+      "explanation": "Ein Kohlenstoffatom besitzt sechs Protonen im Atomkern.",
+      "options": [
+        {
+          "text": "Sauerstoff",
+          "isCorrect": false
+        },
+        {
+          "text": "Stickstoff",
+          "isCorrect": false
+        },
+        {
+          "text": "Kohlenstoff",
+          "isCorrect": true
+        },
+        {
+          "text": "Bor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Teil des Auges reguliert die Pupillengröße?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die Muskeln der Iris regulieren den Pupillendurchmesser.",
+      "options": [
+        {
+          "text": "Augenlinse",
+          "isCorrect": false
+        },
+        {
+          "text": "Netzhaut",
+          "isCorrect": false
+        },
+        {
+          "text": "Hornhaut",
+          "isCorrect": false
+        },
+        {
+          "text": "Iris",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Teilchen vermittelt die elektromagnetische Wechselwirkung?",
+      "difficulty": "HARD",
+      "explanation": "Das Photon ist das Eichboson der elektromagnetischen Wechselwirkung.",
+      "options": [
+        {
+          "text": "Photon",
+          "isCorrect": true
+        },
+        {
+          "text": "Neutron",
+          "isCorrect": false
+        },
+        {
+          "text": "Gluon",
+          "isCorrect": false
+        },
+        {
+          "text": "Z-Boson",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Enzym synthetisiert bei der Transkription RNA anhand einer DNA-Matrize?",
+      "difficulty": "HARD",
+      "explanation": "Die RNA-Polymerase katalysiert die RNA-Synthese während der Transkription.",
+      "options": [
+        {
+          "text": "RNA-Polymerase",
+          "isCorrect": true
+        },
+        {
+          "text": "Pepsin",
+          "isCorrect": false
+        },
+        {
+          "text": "DNA-Ligase",
+          "isCorrect": false
+        },
+        {
+          "text": "Amylase",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Gesetz verknüpft das Emissionsmaximum eines schwarzen Körpers mit seiner Temperatur?",
+      "difficulty": "HARD",
+      "explanation": "Die Wellenlänge des spektralen Maximums ist umgekehrt proportional zur absoluten Temperatur.",
+      "options": [
+        {
+          "text": "Wiensches Verschiebungsgesetz",
+          "isCorrect": true
+        },
+        {
+          "text": "Hookesches Gesetz",
+          "isCorrect": false
+        },
+        {
+          "text": "Coulombsches Gesetz",
+          "isCorrect": false
+        },
+        {
+          "text": "Faradaysches Gesetz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Aminosäure wird im Standard-Genetischen Code durch UGG codiert?",
+      "difficulty": "HARD",
+      "explanation": "UGG codiert Tryptophan im genetischen Standardcode.",
+      "options": [
+        {
+          "text": "Tryptophan",
+          "isCorrect": true
+        },
+        {
+          "text": "Alanin",
+          "isCorrect": false
+        },
+        {
+          "text": "Glycin",
+          "isCorrect": false
+        },
+        {
+          "text": "Lysin",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche SI-Einheit misst die katalytische Aktivität?",
+      "difficulty": "HARD",
+      "explanation": "Ein Katal entspricht einem Mol Stoffumsatz pro Sekunde.",
+      "options": [
+        {
+          "text": "Tesla",
+          "isCorrect": false
+        },
+        {
+          "text": "Katal",
+          "isCorrect": true
+        },
+        {
+          "text": "Becquerel",
+          "isCorrect": false
+        },
+        {
+          "text": "Weber",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

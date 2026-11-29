@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "music",
+  "questions": [
+    {
+      "text": "Wie viele Tasten hat ein modernes Standardklavier?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 88.",
+      "options": [
+        {
+          "text": "88",
+          "isCorrect": true
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Instrument hat in seiner klassischen Ausführung normalerweise sechs Saiten?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Gitarre.",
+      "options": [
+        {
+          "text": "Gitarre",
+          "isCorrect": true
+        },
+        {
+          "text": "Harfe",
+          "isCorrect": false
+        },
+        {
+          "text": "Violoncello",
+          "isCorrect": false
+        },
+        {
+          "text": "Violine",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Saiten hat eine gewöhnliche Violine?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 4.",
+      "options": [
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Instrument gehört zu den Blechblasinstrumenten?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Trompete.",
+      "options": [
+        {
+          "text": "Violine",
+          "isCorrect": false
+        },
+        {
+          "text": "Trompete",
+          "isCorrect": true
+        },
+        {
+          "text": "Klarinette",
+          "isCorrect": false
+        },
+        {
+          "text": "Flöte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Begriff bezeichnet die Geschwindigkeit eines Musikstücks?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Tempo.",
+      "options": [
+        {
+          "text": "Tempo",
+          "isCorrect": true
+        },
+        {
+          "text": "Harmonie",
+          "isCorrect": false
+        },
+        {
+          "text": "Melodie",
+          "isCorrect": false
+        },
+        {
+          "text": "Klangfarbe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wer komponierte Die vier Jahreszeiten?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Antonio Vivaldi.",
+      "options": [
+        {
+          "text": "Johannes Brahms",
+          "isCorrect": false
+        },
+        {
+          "text": "Antonio Vivaldi",
+          "isCorrect": true
+        },
+        {
+          "text": "Johann Sebastian Bach",
+          "isCorrect": false
+        },
+        {
+          "text": "Franz Schubert",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In welchem Land entstand Reggae?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Jamaika.",
+      "options": [
+        {
+          "text": "Cuba",
+          "isCorrect": false
+        },
+        {
+          "text": "Brasilien",
+          "isCorrect": false
+        },
+        {
+          "text": "Jamaika",
+          "isCorrect": true
+        },
+        {
+          "text": "Kanada",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wer komponierte die Neunte Sinfonie mit der Ode an die Freude?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Ludwig van Beethoven.",
+      "options": [
+        {
+          "text": "Joseph Haydn",
+          "isCorrect": false
+        },
+        {
+          "text": "Frédéric Chopin",
+          "isCorrect": false
+        },
+        {
+          "text": "Richard Wagner",
+          "isCorrect": false
+        },
+        {
+          "text": "Ludwig van Beethoven",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welche musikalische Bezeichnung bedeutet leise?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Piano.",
+      "options": [
+        {
+          "text": "Presto",
+          "isCorrect": false
+        },
+        {
+          "text": "Allegro",
+          "isCorrect": false
+        },
+        {
+          "text": "Forte",
+          "isCorrect": false
+        },
+        {
+          "text": "Piano",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Instrument wurde von Adolphe Sax erfunden?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Saxofon.",
+      "options": [
+        {
+          "text": "Oboe",
+          "isCorrect": false
+        },
+        {
+          "text": "Saxofon",
+          "isCorrect": true
+        },
+        {
+          "text": "Fagott",
+          "isCorrect": false
+        },
+        {
+          "text": "Akkordeon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wer komponierte Le Sacre du printemps?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Igor Stravinsky.",
+      "options": [
+        {
+          "text": "Claude Debussy",
+          "isCorrect": false
+        },
+        {
+          "text": "Maurice Ravel",
+          "isCorrect": false
+        },
+        {
+          "text": "Igor Stravinsky",
+          "isCorrect": true
+        },
+        {
+          "text": "Sergei Rachmaninoff",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wer komponierte die Oper Die Zauberflöte?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Wolfgang Amadeus Mozart.",
+      "options": [
+        {
+          "text": "Richard Wagner",
+          "isCorrect": false
+        },
+        {
+          "text": "Wolfgang Amadeus Mozart",
+          "isCorrect": true
+        },
+        {
+          "text": "Giuseppe Verdi",
+          "isCorrect": false
+        },
+        {
+          "text": "Giacomo Puccini",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Halbtöne umfasst eine Oktave in der zwölfstufigen gleichstufigen Stimmung?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 12.",
+      "options": [
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wer komponierte die Goldberg-Variationen?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Johann Sebastian Bach.",
+      "options": [
+        {
+          "text": "Johann Sebastian Bach",
+          "isCorrect": true
+        },
+        {
+          "text": "Robert Schumann",
+          "isCorrect": false
+        },
+        {
+          "text": "Anton Bruckner",
+          "isCorrect": false
+        },
+        {
+          "text": "Franz Liszt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher musikalische Begriff bezeichnet eine allmähliche Zunahme der Lautstärke?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Crescendo.",
+      "options": [
+        {
+          "text": "Legato",
+          "isCorrect": false
+        },
+        {
+          "text": "Diminuendo",
+          "isCorrect": false
+        },
+        {
+          "text": "Crescendo",
+          "isCorrect": true
+        },
+        {
+          "text": "Staccato",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

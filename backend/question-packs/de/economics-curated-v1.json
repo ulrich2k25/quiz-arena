@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "economics",
+  "questions": [
+    {
+      "text": "Wie nennt man einen anhaltenden allgemeinen Preisanstieg?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Inflation.",
+      "options": [
+        {
+          "text": "Deflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Export",
+          "isCorrect": false
+        },
+        {
+          "text": "Privatisierung",
+          "isCorrect": false
+        },
+        {
+          "text": "Inflation",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man den Verkauf von Waren ins Ausland?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Export.",
+      "options": [
+        {
+          "text": "Export",
+          "isCorrect": true
+        },
+        {
+          "text": "Sparen",
+          "isCorrect": false
+        },
+        {
+          "text": "Konsum",
+          "isCorrect": false
+        },
+        {
+          "text": "Import",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Währung wird in Japan verwendet?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Yen.",
+      "options": [
+        {
+          "text": "Dollar",
+          "isCorrect": false
+        },
+        {
+          "text": "Won",
+          "isCorrect": false
+        },
+        {
+          "text": "Yen",
+          "isCorrect": true
+        },
+        {
+          "text": "Rupie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man Geld, das für später zurückgelegt wird?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Ersparnisse.",
+      "options": [
+        {
+          "text": "Ausgabe",
+          "isCorrect": false
+        },
+        {
+          "text": "Ersparnisse",
+          "isCorrect": true
+        },
+        {
+          "text": "Schulden",
+          "isCorrect": false
+        },
+        {
+          "text": "Steuer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Dokument enthält geplante Einnahmen und Ausgaben?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Budget.",
+      "options": [
+        {
+          "text": "Budget",
+          "isCorrect": true
+        },
+        {
+          "text": "Patent",
+          "isCorrect": false
+        },
+        {
+          "text": "Reisepass",
+          "isCorrect": false
+        },
+        {
+          "text": "Diplom",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Was misst das Bruttoinlandsprodukt hauptsächlich?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Wirtschaftsleistung.",
+      "options": [
+        {
+          "text": "Wirtschaftsleistung",
+          "isCorrect": true
+        },
+        {
+          "text": "Fläche",
+          "isCorrect": false
+        },
+        {
+          "text": "Bevölkerung",
+          "isCorrect": false
+        },
+        {
+          "text": "Lebenserwartung",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man einen Markt mit nur einem Anbieter?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Monopol.",
+      "options": [
+        {
+          "text": "Monopson",
+          "isCorrect": false
+        },
+        {
+          "text": "Vollkommener Wettbewerb",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopol",
+          "isCorrect": true
+        },
+        {
+          "text": "Oligopol",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Institution betreibt die Geldpolitik im Euroraum?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: EZB.",
+      "options": [
+        {
+          "text": "WTO",
+          "isCorrect": false
+        },
+        {
+          "text": "EZB",
+          "isCorrect": true
+        },
+        {
+          "text": "UNESCO",
+          "isCorrect": false
+        },
+        {
+          "text": "UNO",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man einen anhaltenden allgemeinen Preisrückgang?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Deflation.",
+      "options": [
+        {
+          "text": "Inflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Wachstum",
+          "isCorrect": false
+        },
+        {
+          "text": "Deflation",
+          "isCorrect": true
+        },
+        {
+          "text": "Urbanisierung",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man einen Eigentumsanteil an einer Aktiengesellschaft?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Aktie.",
+      "options": [
+        {
+          "text": "Aktie",
+          "isCorrect": true
+        },
+        {
+          "text": "Rechnung",
+          "isCorrect": false
+        },
+        {
+          "text": "Anleihe",
+          "isCorrect": false
+        },
+        {
+          "text": "Gehalt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man den Wert der besten entgangenen Alternative?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Opportunitätskosten.",
+      "options": [
+        {
+          "text": "Versunkene Kosten",
+          "isCorrect": false
+        },
+        {
+          "text": "Opportunitätskosten",
+          "isCorrect": true
+        },
+        {
+          "text": "Durchschnittskosten",
+          "isCorrect": false
+        },
+        {
+          "text": "Fixkosten",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Ökonom wird mit der klassischen Theorie komparativer Vorteile verbunden?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: David Ricardo.",
+      "options": [
+        {
+          "text": "John Maynard Keynes",
+          "isCorrect": false
+        },
+        {
+          "text": "David Ricardo",
+          "isCorrect": true
+        },
+        {
+          "text": "Milton Friedman",
+          "isCorrect": false
+        },
+        {
+          "text": "Alfred Marshall",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Indikator misst häufig die Einkommensungleichheit?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Gini-Koeffizient.",
+      "options": [
+        {
+          "text": "Wechselkurs",
+          "isCorrect": false
+        },
+        {
+          "text": "Gini-Koeffizient",
+          "isCorrect": true
+        },
+        {
+          "text": "Preisindex",
+          "isCorrect": false
+        },
+        {
+          "text": "Leitzins",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man das gleichzeitige Auftreten hoher Inflation und wirtschaftlicher Stagnation?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Stagflation.",
+      "options": [
+        {
+          "text": "Expansion",
+          "isCorrect": false
+        },
+        {
+          "text": "Disinflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Deflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Stagflation",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man einen Markt mit nur einem Nachfrager?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Monopson.",
+      "options": [
+        {
+          "text": "Duopol",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopson",
+          "isCorrect": true
+        },
+        {
+          "text": "Oligopol",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopol",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

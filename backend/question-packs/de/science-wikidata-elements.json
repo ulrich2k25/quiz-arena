@@ -1,0 +1,7027 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "science",
+  "questions": [
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Wasserstoff?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Wasserstoff hat das Symbol H und die Ordnungszahl 1.",
+      "options": [
+        {
+          "text": "Be",
+          "isCorrect": false
+        },
+        {
+          "text": "Ra",
+          "isCorrect": false
+        },
+        {
+          "text": "H",
+          "isCorrect": true
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q556",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Wasserstoff?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Wasserstoff hat das Symbol H und die Ordnungszahl 1.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q556",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Helium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Helium hat das Symbol He und die Ordnungszahl 2.",
+      "options": [
+        {
+          "text": "Eu",
+          "isCorrect": false
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ca",
+          "isCorrect": false
+        },
+        {
+          "text": "He",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q560",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Helium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Helium hat das Symbol He und die Ordnungszahl 2.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": true
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q560",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Lithium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Lithium hat das Symbol Li und die Ordnungszahl 3.",
+      "options": [
+        {
+          "text": "W",
+          "isCorrect": false
+        },
+        {
+          "text": "Hg",
+          "isCorrect": false
+        },
+        {
+          "text": "Tl",
+          "isCorrect": false
+        },
+        {
+          "text": "Li",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q568",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Lithium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Lithium hat das Symbol Li und die Ordnungszahl 3.",
+      "options": [
+        {
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q568",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Beryllium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Beryllium hat das Symbol Be und die Ordnungszahl 4.",
+      "options": [
+        {
+          "text": "Mt",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": false
+        },
+        {
+          "text": "W",
+          "isCorrect": false
+        },
+        {
+          "text": "Be",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q569",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Beryllium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Beryllium hat das Symbol Be und die Ordnungszahl 4.",
+      "options": [
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q569",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Bor?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Bor hat das Symbol B und die Ordnungszahl 5.",
+      "options": [
+        {
+          "text": "La",
+          "isCorrect": false
+        },
+        {
+          "text": "B",
+          "isCorrect": true
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        },
+        {
+          "text": "Sm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q618",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Bor?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Bor hat das Symbol B und die Ordnungszahl 5.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q618",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Kohlenstoff?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Kohlenstoff hat das Symbol C und die Ordnungszahl 6.",
+      "options": [
+        {
+          "text": "C",
+          "isCorrect": true
+        },
+        {
+          "text": "Am",
+          "isCorrect": false
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Te",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q623",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Stickstoff?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Stickstoff hat das Symbol N und die Ordnungszahl 7.",
+      "options": [
+        {
+          "text": "Ra",
+          "isCorrect": false
+        },
+        {
+          "text": "He",
+          "isCorrect": false
+        },
+        {
+          "text": "Am",
+          "isCorrect": false
+        },
+        {
+          "text": "N",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q627",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Stickstoff?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Stickstoff hat das Symbol N und die Ordnungszahl 7.",
+      "options": [
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q627",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Sauerstoff?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Sauerstoff hat das Symbol O und die Ordnungszahl 8.",
+      "options": [
+        {
+          "text": "Fr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ra",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": true
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q629",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Sauerstoff?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Sauerstoff hat das Symbol O und die Ordnungszahl 8.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": true
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q629",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Fluor?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Fluor hat das Symbol F und die Ordnungszahl 9.",
+      "options": [
+        {
+          "text": "Cs",
+          "isCorrect": false
+        },
+        {
+          "text": "Fl",
+          "isCorrect": false
+        },
+        {
+          "text": "F",
+          "isCorrect": true
+        },
+        {
+          "text": "Mt",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q650",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Fluor?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Fluor hat das Symbol F und die Ordnungszahl 9.",
+      "options": [
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": true
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q650",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Neon?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Neon hat das Symbol Ne und die Ordnungszahl 10.",
+      "options": [
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": false
+        },
+        {
+          "text": "Ne",
+          "isCorrect": true
+        },
+        {
+          "text": "Nd",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q654",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Neon?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Neon hat das Symbol Ne und die Ordnungszahl 10.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": true
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q654",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Natrium?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Natrium hat das Symbol Na und die Ordnungszahl 11.",
+      "options": [
+        {
+          "text": "Na",
+          "isCorrect": true
+        },
+        {
+          "text": "Fm",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q658",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Natrium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Natrium hat das Symbol Na und die Ordnungszahl 11.",
+      "options": [
+        {
+          "text": "11",
+          "isCorrect": true
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q658",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Magnesium?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Magnesium hat das Symbol Mg und die Ordnungszahl 12.",
+      "options": [
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Mg",
+          "isCorrect": true
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q660",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Magnesium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Magnesium hat das Symbol Mg und die Ordnungszahl 12.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": true
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q660",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Aluminium?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Aluminium hat das Symbol Al und die Ordnungszahl 13.",
+      "options": [
+        {
+          "text": "Al",
+          "isCorrect": true
+        },
+        {
+          "text": "Rh",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q663",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Aluminium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Aluminium hat das Symbol Al und die Ordnungszahl 13.",
+      "options": [
+        {
+          "text": "13",
+          "isCorrect": true
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "18",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q663",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Silicium?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Silicium hat das Symbol Si und die Ordnungszahl 14.",
+      "options": [
+        {
+          "text": "Pu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        },
+        {
+          "text": "Si",
+          "isCorrect": true
+        },
+        {
+          "text": "Po",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q670",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Silicium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Silicium hat das Symbol Si und die Ordnungszahl 14.",
+      "options": [
+        {
+          "text": "18",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": true
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "19",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q670",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Phosphor?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Phosphor hat das Symbol P und die Ordnungszahl 15.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "P",
+          "isCorrect": true
+        },
+        {
+          "text": "Br",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q674",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Phosphor?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Phosphor hat das Symbol P und die Ordnungszahl 15.",
+      "options": [
+        {
+          "text": "15",
+          "isCorrect": true
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q674",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Schwefel?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Schwefel hat das Symbol S und die Ordnungszahl 16.",
+      "options": [
+        {
+          "text": "H",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        },
+        {
+          "text": "S",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q682",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Schwefel?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Schwefel hat das Symbol S und die Ordnungszahl 16.",
+      "options": [
+        {
+          "text": "18",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q682",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Chlor?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Chlor hat das Symbol Cl und die Ordnungszahl 17.",
+      "options": [
+        {
+          "text": "Am",
+          "isCorrect": false
+        },
+        {
+          "text": "Cl",
+          "isCorrect": true
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q688",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Chlor?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Chlor hat das Symbol Cl und die Ordnungszahl 17.",
+      "options": [
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q688",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Argon?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Argon hat das Symbol Ar und die Ordnungszahl 18.",
+      "options": [
+        {
+          "text": "Es",
+          "isCorrect": false
+        },
+        {
+          "text": "S",
+          "isCorrect": false
+        },
+        {
+          "text": "Ar",
+          "isCorrect": true
+        },
+        {
+          "text": "Ga",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q696",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Argon?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Argon hat das Symbol Ar und die Ordnungszahl 18.",
+      "options": [
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "18",
+          "isCorrect": true
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q696",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Kalium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Kalium hat das Symbol K und die Ordnungszahl 19.",
+      "options": [
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "19",
+          "isCorrect": true
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q703",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Calcium?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Calcium hat das Symbol Ca und die Ordnungszahl 20.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "Ca",
+          "isCorrect": true
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q706",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Calcium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Calcium hat das Symbol Ca und die Ordnungszahl 20.",
+      "options": [
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "19",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q706",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Scandium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Scandium hat das Symbol Sc und die Ordnungszahl 21.",
+      "options": [
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Si",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Sc",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q713",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Scandium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Scandium hat das Symbol Sc und die Ordnungszahl 21.",
+      "options": [
+        {
+          "text": "21",
+          "isCorrect": true
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "26",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q713",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Titan?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Titan hat das Symbol Ti und die Ordnungszahl 22.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ru",
+          "isCorrect": false
+        },
+        {
+          "text": "U",
+          "isCorrect": false
+        },
+        {
+          "text": "Ti",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q716",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Titan?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Titan hat das Symbol Ti und die Ordnungszahl 22.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "18",
+          "isCorrect": false
+        },
+        {
+          "text": "22",
+          "isCorrect": true
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q716",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Vanadium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Vanadium hat das Symbol V und die Ordnungszahl 23.",
+      "options": [
+        {
+          "text": "Tb",
+          "isCorrect": false
+        },
+        {
+          "text": "Zn",
+          "isCorrect": false
+        },
+        {
+          "text": "V",
+          "isCorrect": true
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q722",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Vanadium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Vanadium hat das Symbol V und die Ordnungszahl 23.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "23",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q722",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Chrom?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Chrom hat das Symbol Cr und die Ordnungszahl 24.",
+      "options": [
+        {
+          "text": "Ba",
+          "isCorrect": false
+        },
+        {
+          "text": "Rn",
+          "isCorrect": false
+        },
+        {
+          "text": "Cr",
+          "isCorrect": true
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q725",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Chrom?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Chrom hat das Symbol Cr und die Ordnungszahl 24.",
+      "options": [
+        {
+          "text": "29",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": true
+        },
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q725",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Mangan?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Mangan hat das Symbol Mn und die Ordnungszahl 25.",
+      "options": [
+        {
+          "text": "Es",
+          "isCorrect": false
+        },
+        {
+          "text": "Lu",
+          "isCorrect": false
+        },
+        {
+          "text": "Tb",
+          "isCorrect": false
+        },
+        {
+          "text": "Mn",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q731",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Mangan?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Mangan hat das Symbol Mn und die Ordnungszahl 25.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": true
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q731",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Eisen?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Eisen hat das Symbol Fe und die Ordnungszahl 26.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": false
+        },
+        {
+          "text": "Ts",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q677",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Eisen?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Eisen hat das Symbol Fe und die Ordnungszahl 26.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "26",
+          "isCorrect": true
+        },
+        {
+          "text": "29",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q677",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Cobalt?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Cobalt hat das Symbol Co und die Ordnungszahl 27.",
+      "options": [
+        {
+          "text": "Co",
+          "isCorrect": true
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Md",
+          "isCorrect": false
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q740",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Cobalt?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Cobalt hat das Symbol Co und die Ordnungszahl 27.",
+      "options": [
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        },
+        {
+          "text": "27",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q740",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Nickel?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Nickel hat das Symbol Ni und die Ordnungszahl 28.",
+      "options": [
+        {
+          "text": "Ni",
+          "isCorrect": true
+        },
+        {
+          "text": "Nd",
+          "isCorrect": false
+        },
+        {
+          "text": "Sr",
+          "isCorrect": false
+        },
+        {
+          "text": "Sg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q744",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Nickel?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Nickel hat das Symbol Ni und die Ordnungszahl 28.",
+      "options": [
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q744",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Kupfer?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Kupfer hat das Symbol Cu und die Ordnungszahl 29.",
+      "options": [
+        {
+          "text": "Cd",
+          "isCorrect": false
+        },
+        {
+          "text": "Cu",
+          "isCorrect": true
+        },
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "Sn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q753",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Kupfer?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Kupfer hat das Symbol Cu und die Ordnungszahl 29.",
+      "options": [
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "29",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q753",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Zink?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Zink hat das Symbol Zn und die Ordnungszahl 30.",
+      "options": [
+        {
+          "text": "Zn",
+          "isCorrect": true
+        },
+        {
+          "text": "Cn",
+          "isCorrect": false
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        },
+        {
+          "text": "Cr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q758",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Zink?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Zink hat das Symbol Zn und die Ordnungszahl 30.",
+      "options": [
+        {
+          "text": "30",
+          "isCorrect": true
+        },
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q758",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Gallium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Gallium hat das Symbol Ga und die Ordnungszahl 31.",
+      "options": [
+        {
+          "text": "Gd",
+          "isCorrect": false
+        },
+        {
+          "text": "Ga",
+          "isCorrect": true
+        },
+        {
+          "text": "Ca",
+          "isCorrect": false
+        },
+        {
+          "text": "Es",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q861",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Gallium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Gallium hat das Symbol Ga und die Ordnungszahl 31.",
+      "options": [
+        {
+          "text": "26",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "31",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q861",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Germanium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Germanium hat das Symbol Ge und die Ordnungszahl 32.",
+      "options": [
+        {
+          "text": "Ge",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Be",
+          "isCorrect": false
+        },
+        {
+          "text": "Fm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q867",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Germanium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Germanium hat das Symbol Ge und die Ordnungszahl 32.",
+      "options": [
+        {
+          "text": "32",
+          "isCorrect": true
+        },
+        {
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q867",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Arsen?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Arsen hat das Symbol As und die Ordnungszahl 33.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "V",
+          "isCorrect": false
+        },
+        {
+          "text": "As",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q871",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Arsen?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Arsen hat das Symbol As und die Ordnungszahl 33.",
+      "options": [
+        {
+          "text": "37",
+          "isCorrect": false
+        },
+        {
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "text": "33",
+          "isCorrect": true
+        },
+        {
+          "text": "38",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q871",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Selen?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Selen hat das Symbol Se und die Ordnungszahl 34.",
+      "options": [
+        {
+          "text": "Se",
+          "isCorrect": true
+        },
+        {
+          "text": "Tl",
+          "isCorrect": false
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q876",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Selen?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Selen hat das Symbol Se und die Ordnungszahl 34.",
+      "options": [
+        {
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q876",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Brom?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Brom hat das Symbol Br und die Ordnungszahl 35.",
+      "options": [
+        {
+          "text": "Br",
+          "isCorrect": true
+        },
+        {
+          "text": "Er",
+          "isCorrect": false
+        },
+        {
+          "text": "As",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q879",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Brom?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Brom hat das Symbol Br und die Ordnungszahl 35.",
+      "options": [
+        {
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        },
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q879",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Krypton?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Krypton hat das Symbol Kr und die Ordnungszahl 36.",
+      "options": [
+        {
+          "text": "N",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": true
+        },
+        {
+          "text": "Sr",
+          "isCorrect": false
+        },
+        {
+          "text": "Re",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q888",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Krypton?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Krypton hat das Symbol Kr und die Ordnungszahl 36.",
+      "options": [
+        {
+          "text": "36",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        },
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q888",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Rubidium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Rubidium hat das Symbol Rb und die Ordnungszahl 37.",
+      "options": [
+        {
+          "text": "Pb",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu",
+          "isCorrect": false
+        },
+        {
+          "text": "Rb",
+          "isCorrect": true
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q895",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Rubidium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Rubidium hat das Symbol Rb und die Ordnungszahl 37.",
+      "options": [
+        {
+          "text": "38",
+          "isCorrect": false
+        },
+        {
+          "text": "32",
+          "isCorrect": false
+        },
+        {
+          "text": "37",
+          "isCorrect": true
+        },
+        {
+          "text": "42",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q895",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Strontium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Strontium hat das Symbol Sr und die Ordnungszahl 38.",
+      "options": [
+        {
+          "text": "At",
+          "isCorrect": false
+        },
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "Sr",
+          "isCorrect": true
+        },
+        {
+          "text": "Na",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q938",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Strontium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Strontium hat das Symbol Sr und die Ordnungszahl 38.",
+      "options": [
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        },
+        {
+          "text": "38",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q938",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Yttrium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Yttrium hat das Symbol Y und die Ordnungszahl 39.",
+      "options": [
+        {
+          "text": "Y",
+          "isCorrect": true
+        },
+        {
+          "text": "Ni",
+          "isCorrect": false
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q941",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Yttrium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Yttrium hat das Symbol Y und die Ordnungszahl 39.",
+      "options": [
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        },
+        {
+          "text": "39",
+          "isCorrect": true
+        },
+        {
+          "text": "38",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q941",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Zirconium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Zirconium hat das Symbol Zr und die Ordnungszahl 40.",
+      "options": [
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Zr",
+          "isCorrect": true
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Db",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1038",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Zirconium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Zirconium hat das Symbol Zr und die Ordnungszahl 40.",
+      "options": [
+        {
+          "text": "39",
+          "isCorrect": false
+        },
+        {
+          "text": "40",
+          "isCorrect": true
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1038",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Niob?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Niob hat das Symbol Nb und die Ordnungszahl 41.",
+      "options": [
+        {
+          "text": "H",
+          "isCorrect": false
+        },
+        {
+          "text": "Cd",
+          "isCorrect": false
+        },
+        {
+          "text": "Nb",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1046",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Niob?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Niob hat das Symbol Nb und die Ordnungszahl 41.",
+      "options": [
+        {
+          "text": "44",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "41",
+          "isCorrect": true
+        },
+        {
+          "text": "46",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1046",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Molybdän?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Molybdän hat das Symbol Mo und die Ordnungszahl 42.",
+      "options": [
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Mo",
+          "isCorrect": true
+        },
+        {
+          "text": "Te",
+          "isCorrect": false
+        },
+        {
+          "text": "U",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1053",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Molybdän?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Molybdän hat das Symbol Mo und die Ordnungszahl 42.",
+      "options": [
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        },
+        {
+          "text": "42",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1053",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Technetium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Technetium hat das Symbol Tc und die Ordnungszahl 43.",
+      "options": [
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "P",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        },
+        {
+          "text": "Tc",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1054",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Technetium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Technetium hat das Symbol Tc und die Ordnungszahl 43.",
+      "options": [
+        {
+          "text": "43",
+          "isCorrect": true
+        },
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "44",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1054",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Ruthenium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Ruthenium hat das Symbol Ru und die Ordnungszahl 44.",
+      "options": [
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Ru",
+          "isCorrect": true
+        },
+        {
+          "text": "Hs",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1086",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Ruthenium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Ruthenium hat das Symbol Ru und die Ordnungszahl 44.",
+      "options": [
+        {
+          "text": "47",
+          "isCorrect": false
+        },
+        {
+          "text": "44",
+          "isCorrect": true
+        },
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "42",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1086",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Rhodium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Rhodium hat das Symbol Rh und die Ordnungszahl 45.",
+      "options": [
+        {
+          "text": "Bh",
+          "isCorrect": false
+        },
+        {
+          "text": "Rh",
+          "isCorrect": true
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1087",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Rhodium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Rhodium hat das Symbol Rh und die Ordnungszahl 45.",
+      "options": [
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": true
+        },
+        {
+          "text": "46",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1087",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Palladium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Palladium hat das Symbol Pd und die Ordnungszahl 46.",
+      "options": [
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "Pd",
+          "isCorrect": true
+        },
+        {
+          "text": "At",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1089",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Palladium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Palladium hat das Symbol Pd und die Ordnungszahl 46.",
+      "options": [
+        {
+          "text": "46",
+          "isCorrect": true
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        },
+        {
+          "text": "48",
+          "isCorrect": false
+        },
+        {
+          "text": "47",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1089",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Silber?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Silber hat das Symbol Ag und die Ordnungszahl 47.",
+      "options": [
+        {
+          "text": "Ag",
+          "isCorrect": true
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Tc",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1090",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Silber?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Silber hat das Symbol Ag und die Ordnungszahl 47.",
+      "options": [
+        {
+          "text": "51",
+          "isCorrect": false
+        },
+        {
+          "text": "47",
+          "isCorrect": true
+        },
+        {
+          "text": "48",
+          "isCorrect": false
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1090",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Cadmium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Cadmium hat das Symbol Cd und die Ordnungszahl 48.",
+      "options": [
+        {
+          "text": "Es",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": false
+        },
+        {
+          "text": "Cd",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1091",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Cadmium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Cadmium hat das Symbol Cd und die Ordnungszahl 48.",
+      "options": [
+        {
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        },
+        {
+          "text": "48",
+          "isCorrect": true
+        },
+        {
+          "text": "52",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1091",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Indium?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Indium hat das Symbol In und die Ordnungszahl 49.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Yb",
+          "isCorrect": false
+        },
+        {
+          "text": "In",
+          "isCorrect": true
+        },
+        {
+          "text": "At",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1094",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Indium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Indium hat das Symbol In und die Ordnungszahl 49.",
+      "options": [
+        {
+          "text": "47",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": true
+        },
+        {
+          "text": "50",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1094",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Zinn?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Zinn hat das Symbol Sn und die Ordnungszahl 50.",
+      "options": [
+        {
+          "text": "Gd",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": false
+        },
+        {
+          "text": "Y",
+          "isCorrect": false
+        },
+        {
+          "text": "Sn",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1096",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Zinn?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Zinn hat das Symbol Sn und die Ordnungszahl 50.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "52",
+          "isCorrect": false
+        },
+        {
+          "text": "50",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1096",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Antimon?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Antimon hat das Symbol Sb und die Ordnungszahl 51.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": true
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "Pr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ne",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1099",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Antimon?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Antimon hat das Symbol Sb und die Ordnungszahl 51.",
+      "options": [
+        {
+          "text": "49",
+          "isCorrect": false
+        },
+        {
+          "text": "53",
+          "isCorrect": false
+        },
+        {
+          "text": "51",
+          "isCorrect": true
+        },
+        {
+          "text": "46",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1099",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Tellur?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Tellur hat das Symbol Te und die Ordnungszahl 52.",
+      "options": [
+        {
+          "text": "Nd",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "Te",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1100",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Tellur?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Tellur hat das Symbol Te und die Ordnungszahl 52.",
+      "options": [
+        {
+          "text": "52",
+          "isCorrect": true
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        },
+        {
+          "text": "55",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1100",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Iod?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Iod hat das Symbol I und die Ordnungszahl 53.",
+      "options": [
+        {
+          "text": "Ne",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": true
+        },
+        {
+          "text": "Ag",
+          "isCorrect": false
+        },
+        {
+          "text": "Hf",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1103",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Iod?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Iod hat das Symbol I und die Ordnungszahl 53.",
+      "options": [
+        {
+          "text": "53",
+          "isCorrect": true
+        },
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1103",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Xenon?",
+      "difficulty": "MEDIUM",
+      "explanation": "Das Element Xenon hat das Symbol Xe und die Ordnungszahl 54.",
+      "options": [
+        {
+          "text": "Xe",
+          "isCorrect": true
+        },
+        {
+          "text": "Tl",
+          "isCorrect": false
+        },
+        {
+          "text": "Li",
+          "isCorrect": false
+        },
+        {
+          "text": "Zr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1106",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Xenon?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Xenon hat das Symbol Xe und die Ordnungszahl 54.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": true
+        },
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1106",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Caesium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Caesium hat das Symbol Cs und die Ordnungszahl 55.",
+      "options": [
+        {
+          "text": "Cs",
+          "isCorrect": true
+        },
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        },
+        {
+          "text": "Ar",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1108",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Caesium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Caesium hat das Symbol Cs und die Ordnungszahl 55.",
+      "options": [
+        {
+          "text": "55",
+          "isCorrect": true
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        },
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1108",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Barium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Barium hat das Symbol Ba und die Ordnungszahl 56.",
+      "options": [
+        {
+          "text": "Ba",
+          "isCorrect": true
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1112",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Barium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Barium hat das Symbol Ba und die Ordnungszahl 56.",
+      "options": [
+        {
+          "text": "56",
+          "isCorrect": true
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        },
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1112",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Lanthan?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Lanthan hat das Symbol La und die Ordnungszahl 57.",
+      "options": [
+        {
+          "text": "Nb",
+          "isCorrect": false
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": true
+        },
+        {
+          "text": "Pr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1801",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Lanthan?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Lanthan hat das Symbol La und die Ordnungszahl 57.",
+      "options": [
+        {
+          "text": "52",
+          "isCorrect": false
+        },
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "57",
+          "isCorrect": true
+        },
+        {
+          "text": "55",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1801",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Cer?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Cer hat das Symbol Ce und die Ordnungszahl 58.",
+      "options": [
+        {
+          "text": "Ce",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Zr",
+          "isCorrect": false
+        },
+        {
+          "text": "Es",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1385",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Cer?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Cer hat das Symbol Ce und die Ordnungszahl 58.",
+      "options": [
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "53",
+          "isCorrect": false
+        },
+        {
+          "text": "58",
+          "isCorrect": true
+        },
+        {
+          "text": "60",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1385",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Praseodym?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Praseodym hat das Symbol Pr und die Ordnungszahl 59.",
+      "options": [
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Pr",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Rb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1386",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Praseodym?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Praseodym hat das Symbol Pr und die Ordnungszahl 59.",
+      "options": [
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "59",
+          "isCorrect": true
+        },
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "55",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1386",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Neodym?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Neodym hat das Symbol Nd und die Ordnungszahl 60.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Nd",
+          "isCorrect": true
+        },
+        {
+          "text": "Pb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1388",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Neodym?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Neodym hat das Symbol Nd und die Ordnungszahl 60.",
+      "options": [
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "60",
+          "isCorrect": true
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1388",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Promethium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Promethium hat das Symbol Pm und die Ordnungszahl 61.",
+      "options": [
+        {
+          "text": "S",
+          "isCorrect": false
+        },
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni",
+          "isCorrect": false
+        },
+        {
+          "text": "Pm",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1809",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Promethium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Promethium hat das Symbol Pm und die Ordnungszahl 61.",
+      "options": [
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "61",
+          "isCorrect": true
+        },
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1809",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Samarium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Samarium hat das Symbol Sm und die Ordnungszahl 62.",
+      "options": [
+        {
+          "text": "Cr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        },
+        {
+          "text": "Sm",
+          "isCorrect": true
+        },
+        {
+          "text": "N",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1819",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Samarium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Samarium hat das Symbol Sm und die Ordnungszahl 62.",
+      "options": [
+        {
+          "text": "62",
+          "isCorrect": true
+        },
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "60",
+          "isCorrect": false
+        },
+        {
+          "text": "57",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1819",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Europium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Europium hat das Symbol Eu und die Ordnungszahl 63.",
+      "options": [
+        {
+          "text": "Ru",
+          "isCorrect": false
+        },
+        {
+          "text": "Rh",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu",
+          "isCorrect": true
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1396",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Europium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Europium hat das Symbol Eu und die Ordnungszahl 63.",
+      "options": [
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "63",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1396",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Gadolinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Gadolinium hat das Symbol Gd und die Ordnungszahl 64.",
+      "options": [
+        {
+          "text": "W",
+          "isCorrect": false
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "Gd",
+          "isCorrect": true
+        },
+        {
+          "text": "Cr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1832",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Gadolinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Gadolinium hat das Symbol Gd und die Ordnungszahl 64.",
+      "options": [
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": true
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1832",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Terbium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Terbium hat das Symbol Tb und die Ordnungszahl 65.",
+      "options": [
+        {
+          "text": "Li",
+          "isCorrect": false
+        },
+        {
+          "text": "Ds",
+          "isCorrect": false
+        },
+        {
+          "text": "Tb",
+          "isCorrect": true
+        },
+        {
+          "text": "Db",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1838",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Terbium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Terbium hat das Symbol Tb und die Ordnungszahl 65.",
+      "options": [
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": false
+        },
+        {
+          "text": "65",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1838",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Dysprosium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Dysprosium hat das Symbol Dy und die Ordnungszahl 66.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": false
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        },
+        {
+          "text": "Dy",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1843",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Dysprosium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Dysprosium hat das Symbol Dy und die Ordnungszahl 66.",
+      "options": [
+        {
+          "text": "63",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": true
+        },
+        {
+          "text": "62",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1843",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Holmium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Holmium hat das Symbol Ho und die Ordnungszahl 67.",
+      "options": [
+        {
+          "text": "Ho",
+          "isCorrect": true
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Br",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1846",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Holmium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Holmium hat das Symbol Ho und die Ordnungszahl 67.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": true
+        },
+        {
+          "text": "65",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1846",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Erbium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Erbium hat das Symbol Er und die Ordnungszahl 68.",
+      "options": [
+        {
+          "text": "Er",
+          "isCorrect": true
+        },
+        {
+          "text": "Db",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1849",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Erbium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Erbium hat das Symbol Er und die Ordnungszahl 68.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1849",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Thulium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Thulium hat das Symbol Tm und die Ordnungszahl 69.",
+      "options": [
+        {
+          "text": "Tm",
+          "isCorrect": true
+        },
+        {
+          "text": "V",
+          "isCorrect": false
+        },
+        {
+          "text": "B",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1853",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Thulium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Thulium hat das Symbol Tm und die Ordnungszahl 69.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "69",
+          "isCorrect": true
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1853",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Ytterbium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Ytterbium hat das Symbol Yb und die Ordnungszahl 70.",
+      "options": [
+        {
+          "text": "Yb",
+          "isCorrect": true
+        },
+        {
+          "text": "Bh",
+          "isCorrect": false
+        },
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Nb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1855",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Ytterbium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Ytterbium hat das Symbol Yb und die Ordnungszahl 70.",
+      "options": [
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": true
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1855",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Lutetium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Lutetium hat das Symbol Lu und die Ordnungszahl 71.",
+      "options": [
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Xe",
+          "isCorrect": false
+        },
+        {
+          "text": "Pd",
+          "isCorrect": false
+        },
+        {
+          "text": "Lu",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1857",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Lutetium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Lutetium hat das Symbol Lu und die Ordnungszahl 71.",
+      "options": [
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "71",
+          "isCorrect": true
+        },
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1857",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Hafnium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Hafnium hat das Symbol Hf und die Ordnungszahl 72.",
+      "options": [
+        {
+          "text": "Hf",
+          "isCorrect": true
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Sg",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1119",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Hafnium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Hafnium hat das Symbol Hf und die Ordnungszahl 72.",
+      "options": [
+        {
+          "text": "69",
+          "isCorrect": false
+        },
+        {
+          "text": "76",
+          "isCorrect": false
+        },
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1119",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Tantal?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Tantal hat das Symbol Ta und die Ordnungszahl 73.",
+      "options": [
+        {
+          "text": "Tb",
+          "isCorrect": false
+        },
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1123",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Tantal?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Tantal hat das Symbol Ta und die Ordnungszahl 73.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "73",
+          "isCorrect": true
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1123",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Wolfram?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Wolfram hat das Symbol W und die Ordnungszahl 74.",
+      "options": [
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        },
+        {
+          "text": "W",
+          "isCorrect": true
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q743",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Wolfram?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Wolfram hat das Symbol W und die Ordnungszahl 74.",
+      "options": [
+        {
+          "text": "75",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q743",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Rhenium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Rhenium hat das Symbol Re und die Ordnungszahl 75.",
+      "options": [
+        {
+          "text": "In",
+          "isCorrect": false
+        },
+        {
+          "text": "Re",
+          "isCorrect": true
+        },
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "Bh",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q737",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Rhenium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Rhenium hat das Symbol Re und die Ordnungszahl 75.",
+      "options": [
+        {
+          "text": "76",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "78",
+          "isCorrect": false
+        },
+        {
+          "text": "75",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q737",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Osmium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Osmium hat das Symbol Os und die Ordnungszahl 76.",
+      "options": [
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os",
+          "isCorrect": true
+        },
+        {
+          "text": "Tc",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q751",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Osmium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Osmium hat das Symbol Os und die Ordnungszahl 76.",
+      "options": [
+        {
+          "text": "76",
+          "isCorrect": true
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": false
+        },
+        {
+          "text": "75",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q751",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Iridium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Iridium hat das Symbol Ir und die Ordnungszahl 77.",
+      "options": [
+        {
+          "text": "Ir",
+          "isCorrect": true
+        },
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "He",
+          "isCorrect": false
+        },
+        {
+          "text": "In",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q877",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Iridium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Iridium hat das Symbol Ir und die Ordnungszahl 77.",
+      "options": [
+        {
+          "text": "76",
+          "isCorrect": false
+        },
+        {
+          "text": "82",
+          "isCorrect": false
+        },
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "77",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q877",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Platin?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Platin hat das Symbol Pt und die Ordnungszahl 78.",
+      "options": [
+        {
+          "text": "S",
+          "isCorrect": false
+        },
+        {
+          "text": "Og",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": true
+        },
+        {
+          "text": "Tm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q880",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Platin?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Platin hat das Symbol Pt und die Ordnungszahl 78.",
+      "options": [
+        {
+          "text": "78",
+          "isCorrect": true
+        },
+        {
+          "text": "75",
+          "isCorrect": false
+        },
+        {
+          "text": "81",
+          "isCorrect": false
+        },
+        {
+          "text": "82",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q880",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Gold?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Gold hat das Symbol Au und die Ordnungszahl 79.",
+      "options": [
+        {
+          "text": "Au",
+          "isCorrect": true
+        },
+        {
+          "text": "Nb",
+          "isCorrect": false
+        },
+        {
+          "text": "Ar",
+          "isCorrect": false
+        },
+        {
+          "text": "Cs",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q897",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Gold?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Gold hat das Symbol Au und die Ordnungszahl 79.",
+      "options": [
+        {
+          "text": "75",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "79",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q897",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Quecksilber?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Quecksilber hat das Symbol Hg und die Ordnungszahl 80.",
+      "options": [
+        {
+          "text": "Hg",
+          "isCorrect": true
+        },
+        {
+          "text": "Og",
+          "isCorrect": false
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Fr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q925",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Quecksilber?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Quecksilber hat das Symbol Hg und die Ordnungszahl 80.",
+      "options": [
+        {
+          "text": "80",
+          "isCorrect": true
+        },
+        {
+          "text": "83",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q925",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Thallium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Thallium hat das Symbol Tl und die Ordnungszahl 81.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Tl",
+          "isCorrect": true
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        },
+        {
+          "text": "Pb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q932",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Thallium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Thallium hat das Symbol Tl und die Ordnungszahl 81.",
+      "options": [
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "81",
+          "isCorrect": true
+        },
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "83",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q932",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Blei?",
+      "difficulty": "EASY",
+      "explanation": "Das Element Blei hat das Symbol Pb und die Ordnungszahl 82.",
+      "options": [
+        {
+          "text": "Xe",
+          "isCorrect": false
+        },
+        {
+          "text": "Pb",
+          "isCorrect": true
+        },
+        {
+          "text": "Ts",
+          "isCorrect": false
+        },
+        {
+          "text": "Hf",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q708",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Blei?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Blei hat das Symbol Pb und die Ordnungszahl 82.",
+      "options": [
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "79",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        },
+        {
+          "text": "82",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q708",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Bismut?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Bismut hat das Symbol Bi und die Ordnungszahl 83.",
+      "options": [
+        {
+          "text": "P",
+          "isCorrect": false
+        },
+        {
+          "text": "B",
+          "isCorrect": false
+        },
+        {
+          "text": "Bi",
+          "isCorrect": true
+        },
+        {
+          "text": "Br",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q942",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Bismut?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Bismut hat das Symbol Bi und die Ordnungszahl 83.",
+      "options": [
+        {
+          "text": "83",
+          "isCorrect": true
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "79",
+          "isCorrect": false
+        },
+        {
+          "text": "80",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q942",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Polonium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Polonium hat das Symbol Po und die Ordnungszahl 84.",
+      "options": [
+        {
+          "text": "Po",
+          "isCorrect": true
+        },
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Fl",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q979",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Polonium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Polonium hat das Symbol Po und die Ordnungszahl 84.",
+      "options": [
+        {
+          "text": "81",
+          "isCorrect": false
+        },
+        {
+          "text": "83",
+          "isCorrect": false
+        },
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q979",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Astat?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Astat hat das Symbol At und die Ordnungszahl 85.",
+      "options": [
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "At",
+          "isCorrect": true
+        },
+        {
+          "text": "Eu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ho",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q999",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Astat?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Astat hat das Symbol At und die Ordnungszahl 85.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": true
+        },
+        {
+          "text": "88",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q999",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Radon?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Radon hat das Symbol Rn und die Ordnungszahl 86.",
+      "options": [
+        {
+          "text": "Rn",
+          "isCorrect": true
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Y",
+          "isCorrect": false
+        },
+        {
+          "text": "Hf",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1133",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Radon?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Radon hat das Symbol Rn und die Ordnungszahl 86.",
+      "options": [
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "81",
+          "isCorrect": false
+        },
+        {
+          "text": "90",
+          "isCorrect": false
+        },
+        {
+          "text": "86",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1133",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Francium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Francium hat das Symbol Fr und die Ordnungszahl 87.",
+      "options": [
+        {
+          "text": "Fr",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": false
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q671",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Francium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Francium hat das Symbol Fr und die Ordnungszahl 87.",
+      "options": [
+        {
+          "text": "87",
+          "isCorrect": true
+        },
+        {
+          "text": "90",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "92",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q671",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Radium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Radium hat das Symbol Ra und die Ordnungszahl 88.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ra",
+          "isCorrect": true
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "U",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1128",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Radium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Radium hat das Symbol Ra und die Ordnungszahl 88.",
+      "options": [
+        {
+          "text": "88",
+          "isCorrect": true
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        },
+        {
+          "text": "92",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1128",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Actinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Actinium hat das Symbol Ac und die Ordnungszahl 89.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ac",
+          "isCorrect": true
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1121",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Actinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Actinium hat das Symbol Ac und die Ordnungszahl 89.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": true
+        },
+        {
+          "text": "88",
+          "isCorrect": false
+        },
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1121",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Thorium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Thorium hat das Symbol Th und die Ordnungszahl 90.",
+      "options": [
+        {
+          "text": "Cd",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": true
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        },
+        {
+          "text": "Nd",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1115",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Thorium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Thorium hat das Symbol Th und die Ordnungszahl 90.",
+      "options": [
+        {
+          "text": "91",
+          "isCorrect": false
+        },
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "90",
+          "isCorrect": true
+        },
+        {
+          "text": "89",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1115",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Protactinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Protactinium hat das Symbol Pa und die Ordnungszahl 91.",
+      "options": [
+        {
+          "text": "Pm",
+          "isCorrect": false
+        },
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "Pa",
+          "isCorrect": true
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1109",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Protactinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Protactinium hat das Symbol Pa und die Ordnungszahl 91.",
+      "options": [
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "94",
+          "isCorrect": false
+        },
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "91",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1109",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Uran?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Uran hat das Symbol U und die Ordnungszahl 92.",
+      "options": [
+        {
+          "text": "U",
+          "isCorrect": true
+        },
+        {
+          "text": "Md",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Sb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1098",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Uran?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Uran hat das Symbol U und die Ordnungszahl 92.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "92",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1098",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Neptunium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Neptunium hat das Symbol Np und die Ordnungszahl 93.",
+      "options": [
+        {
+          "text": "Np",
+          "isCorrect": true
+        },
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Li",
+          "isCorrect": false
+        },
+        {
+          "text": "Pa",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1105",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Neptunium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Neptunium hat das Symbol Np und die Ordnungszahl 93.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "94",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "93",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1105",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Plutonium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Plutonium hat das Symbol Pu und die Ordnungszahl 94.",
+      "options": [
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Pu",
+          "isCorrect": true
+        },
+        {
+          "text": "Cf",
+          "isCorrect": false
+        },
+        {
+          "text": "Dy",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1102",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Plutonium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Plutonium hat das Symbol Pu und die Ordnungszahl 94.",
+      "options": [
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "95",
+          "isCorrect": false
+        },
+        {
+          "text": "94",
+          "isCorrect": true
+        },
+        {
+          "text": "98",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1102",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Americium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Americium hat das Symbol Am und die Ordnungszahl 95.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": false
+        },
+        {
+          "text": "Am",
+          "isCorrect": true
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1872",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Americium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Americium hat das Symbol Am und die Ordnungszahl 95.",
+      "options": [
+        {
+          "text": "90",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "95",
+          "isCorrect": true
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1872",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Curium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Curium hat das Symbol Cm und die Ordnungszahl 96.",
+      "options": [
+        {
+          "text": "Cm",
+          "isCorrect": true
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ho",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1876",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Curium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Curium hat das Symbol Cm und die Ordnungszahl 96.",
+      "options": [
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "98",
+          "isCorrect": false
+        },
+        {
+          "text": "96",
+          "isCorrect": true
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1876",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Berkelium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Berkelium hat das Symbol Bk und die Ordnungszahl 97.",
+      "options": [
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Bk",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ru",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1882",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Berkelium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Berkelium hat das Symbol Bk und die Ordnungszahl 97.",
+      "options": [
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": true
+        },
+        {
+          "text": "95",
+          "isCorrect": false
+        },
+        {
+          "text": "98",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1882",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Californium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Californium hat das Symbol Cf und die Ordnungszahl 98.",
+      "options": [
+        {
+          "text": "Cf",
+          "isCorrect": true
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "Sm",
+          "isCorrect": false
+        },
+        {
+          "text": "Cn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1888",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Californium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Californium hat das Symbol Cf und die Ordnungszahl 98.",
+      "options": [
+        {
+          "text": "95",
+          "isCorrect": false
+        },
+        {
+          "text": "98",
+          "isCorrect": true
+        },
+        {
+          "text": "99",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1888",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Einsteinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Einsteinium hat das Symbol Es und die Ordnungszahl 99.",
+      "options": [
+        {
+          "text": "Ds",
+          "isCorrect": false
+        },
+        {
+          "text": "Xe",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        },
+        {
+          "text": "Es",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1892",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Einsteinium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Einsteinium hat das Symbol Es und die Ordnungszahl 99.",
+      "options": [
+        {
+          "text": "102",
+          "isCorrect": false
+        },
+        {
+          "text": "99",
+          "isCorrect": true
+        },
+        {
+          "text": "96",
+          "isCorrect": false
+        },
+        {
+          "text": "103",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1892",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Fermium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Fermium hat das Symbol Fm und die Ordnungszahl 100.",
+      "options": [
+        {
+          "text": "Fm",
+          "isCorrect": true
+        },
+        {
+          "text": "Ac",
+          "isCorrect": false
+        },
+        {
+          "text": "Pm",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1896",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Fermium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Fermium hat das Symbol Fm und die Ordnungszahl 100.",
+      "options": [
+        {
+          "text": "98",
+          "isCorrect": false
+        },
+        {
+          "text": "100",
+          "isCorrect": true
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "103",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1896",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Mendelevium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Mendelevium hat das Symbol Md und die Ordnungszahl 101.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "Md",
+          "isCorrect": true
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1898",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Mendelevium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Mendelevium hat das Symbol Md und die Ordnungszahl 101.",
+      "options": [
+        {
+          "text": "101",
+          "isCorrect": true
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1898",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Nobelium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Nobelium hat das Symbol No und die Ordnungszahl 102.",
+      "options": [
+        {
+          "text": "La",
+          "isCorrect": false
+        },
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "Ts",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1901",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Nobelium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Nobelium hat das Symbol No und die Ordnungszahl 102.",
+      "options": [
+        {
+          "text": "101",
+          "isCorrect": false
+        },
+        {
+          "text": "102",
+          "isCorrect": true
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1901",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Lawrencium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Lawrencium hat das Symbol Lr und die Ordnungszahl 103.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Gd",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1905",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Lawrencium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Lawrencium hat das Symbol Lr und die Ordnungszahl 103.",
+      "options": [
+        {
+          "text": "103",
+          "isCorrect": true
+        },
+        {
+          "text": "104",
+          "isCorrect": false
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        },
+        {
+          "text": "99",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1905",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Rutherfordium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Rutherfordium hat das Symbol Rf und die Ordnungszahl 104.",
+      "options": [
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "Rf",
+          "isCorrect": true
+        },
+        {
+          "text": "Sr",
+          "isCorrect": false
+        },
+        {
+          "text": "Na",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1226",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Rutherfordium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Rutherfordium hat das Symbol Rf und die Ordnungszahl 104.",
+      "options": [
+        {
+          "text": "101",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "104",
+          "isCorrect": true
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1226",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Dubnium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Dubnium hat das Symbol Db und die Ordnungszahl 105.",
+      "options": [
+        {
+          "text": "Al",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni",
+          "isCorrect": false
+        },
+        {
+          "text": "Db",
+          "isCorrect": true
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1232",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Dubnium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Dubnium hat das Symbol Db und die Ordnungszahl 105.",
+      "options": [
+        {
+          "text": "109",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "105",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1232",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Seaborgium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Seaborgium hat das Symbol Sg und die Ordnungszahl 106.",
+      "options": [
+        {
+          "text": "H",
+          "isCorrect": false
+        },
+        {
+          "text": "Mt",
+          "isCorrect": false
+        },
+        {
+          "text": "Sg",
+          "isCorrect": true
+        },
+        {
+          "text": "Cd",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1234",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Seaborgium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Seaborgium hat das Symbol Sg und die Ordnungszahl 106.",
+      "options": [
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "110",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        },
+        {
+          "text": "106",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1234",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Bohrium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Bohrium hat das Symbol Bh und die Ordnungszahl 107.",
+      "options": [
+        {
+          "text": "U",
+          "isCorrect": false
+        },
+        {
+          "text": "Bh",
+          "isCorrect": true
+        },
+        {
+          "text": "Rb",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1249",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Bohrium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Bohrium hat das Symbol Bh und die Ordnungszahl 107.",
+      "options": [
+        {
+          "text": "102",
+          "isCorrect": false
+        },
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1249",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Hassium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Hassium hat das Symbol Hs und die Ordnungszahl 108.",
+      "options": [
+        {
+          "text": "U",
+          "isCorrect": false
+        },
+        {
+          "text": "Ho",
+          "isCorrect": false
+        },
+        {
+          "text": "Hs",
+          "isCorrect": true
+        },
+        {
+          "text": "Er",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1252",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Hassium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Hassium hat das Symbol Hs und die Ordnungszahl 108.",
+      "options": [
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": true
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1252",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Meitnerium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Meitnerium hat das Symbol Mt und die Ordnungszahl 109.",
+      "options": [
+        {
+          "text": "Po",
+          "isCorrect": false
+        },
+        {
+          "text": "Dy",
+          "isCorrect": false
+        },
+        {
+          "text": "Mt",
+          "isCorrect": true
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1258",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Meitnerium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Meitnerium hat das Symbol Mt und die Ordnungszahl 109.",
+      "options": [
+        {
+          "text": "104",
+          "isCorrect": false
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "109",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1258",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Darmstadtium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Darmstadtium hat das Symbol Ds und die Ordnungszahl 110.",
+      "options": [
+        {
+          "text": "Ds",
+          "isCorrect": true
+        },
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Y",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1266",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Darmstadtium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Darmstadtium hat das Symbol Ds und die Ordnungszahl 110.",
+      "options": [
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "110",
+          "isCorrect": true
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1266",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Roentgenium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Roentgenium hat das Symbol Rg und die Ordnungszahl 111.",
+      "options": [
+        {
+          "text": "Ho",
+          "isCorrect": false
+        },
+        {
+          "text": "Og",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1272",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Roentgenium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Roentgenium hat das Symbol Rg und die Ordnungszahl 111.",
+      "options": [
+        {
+          "text": "111",
+          "isCorrect": true
+        },
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": false
+        },
+        {
+          "text": "113",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1272",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Copernicium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Copernicium hat das Symbol Cn und die Ordnungszahl 112.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Cn",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1278",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Copernicium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Copernicium hat das Symbol Cn und die Ordnungszahl 112.",
+      "options": [
+        {
+          "text": "112",
+          "isCorrect": true
+        },
+        {
+          "text": "116",
+          "isCorrect": false
+        },
+        {
+          "text": "115",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1278",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Nihonium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Nihonium hat das Symbol Nh und die Ordnungszahl 113.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": true
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1301",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Nihonium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Nihonium hat das Symbol Nh und die Ordnungszahl 113.",
+      "options": [
+        {
+          "text": "117",
+          "isCorrect": false
+        },
+        {
+          "text": "113",
+          "isCorrect": true
+        },
+        {
+          "text": "112",
+          "isCorrect": false
+        },
+        {
+          "text": "109",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1301",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Flerovium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Flerovium hat das Symbol Fl und die Ordnungszahl 114.",
+      "options": [
+        {
+          "text": "Tc",
+          "isCorrect": false
+        },
+        {
+          "text": "Si",
+          "isCorrect": false
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Fl",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1302",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Flerovium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Flerovium hat das Symbol Fl und die Ordnungszahl 114.",
+      "options": [
+        {
+          "text": "118",
+          "isCorrect": false
+        },
+        {
+          "text": "113",
+          "isCorrect": false
+        },
+        {
+          "text": "112",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1302",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Moscovium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Moscovium hat das Symbol Mc und die Ordnungszahl 115.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "Bh",
+          "isCorrect": false
+        },
+        {
+          "text": "Mc",
+          "isCorrect": true
+        },
+        {
+          "text": "Lu",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1303",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Moscovium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Moscovium hat das Symbol Mc und die Ordnungszahl 115.",
+      "options": [
+        {
+          "text": "112",
+          "isCorrect": false
+        },
+        {
+          "text": "115",
+          "isCorrect": true
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "117",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1303",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Livermorium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Livermorium hat das Symbol Lv und die Ordnungszahl 116.",
+      "options": [
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": true
+        },
+        {
+          "text": "Na",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1304",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Livermorium?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Livermorium hat das Symbol Lv und die Ordnungszahl 116.",
+      "options": [
+        {
+          "text": "115",
+          "isCorrect": false
+        },
+        {
+          "text": "116",
+          "isCorrect": true
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1304",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Tenness?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Tenness hat das Symbol Ts und die Ordnungszahl 117.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": false
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "Ts",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1306",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Tenness?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Tenness hat das Symbol Ts und die Ordnungszahl 117.",
+      "options": [
+        {
+          "text": "117",
+          "isCorrect": true
+        },
+        {
+          "text": "109",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": false
+        },
+        {
+          "text": "110",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1306",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welches chemische Symbol hat dieses Element: Oganesson?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Oganesson hat das Symbol Og und die Ordnungszahl 118.",
+      "options": [
+        {
+          "text": "At",
+          "isCorrect": false
+        },
+        {
+          "text": "Og",
+          "isCorrect": true
+        },
+        {
+          "text": "Pr",
+          "isCorrect": false
+        },
+        {
+          "text": "Zn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1307",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "Welche Ordnungszahl hat dieses Element: Oganesson?",
+      "difficulty": "HARD",
+      "explanation": "Das Element Oganesson hat das Symbol Og und die Ordnungszahl 118.",
+      "options": [
+        {
+          "text": "110",
+          "isCorrect": false
+        },
+        {
+          "text": "116",
+          "isCorrect": false
+        },
+        {
+          "text": "118",
+          "isCorrect": true
+        },
+        {
+          "text": "109",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1307",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    }
+  ]
+}

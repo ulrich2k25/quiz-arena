@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "mathematics",
+  "questions": [
+    {
+      "text": "Welchen Umfang hat ein Quadrat mit einer Seitenlänge von 9 cm?",
+      "difficulty": "EASY",
+      "explanation": "Der Umfang des Quadrats beträgt 4 × 9 = 36 cm.",
+      "options": [
+        {
+          "text": "27 cm",
+          "isCorrect": false
+        },
+        {
+          "text": "36 cm",
+          "isCorrect": true
+        },
+        {
+          "text": "18 cm",
+          "isCorrect": false
+        },
+        {
+          "text": "81 cm",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

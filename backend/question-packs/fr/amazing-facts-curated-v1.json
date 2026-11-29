@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "amazing-facts",
+  "questions": [
+    {
+      "text": "Quelle forme possède chacune des six faces d'un cube ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Carré.",
+      "options": [
+        {
+          "text": "Carré",
+          "isCorrect": true
+        },
+        {
+          "text": "Pentagone",
+          "isCorrect": false
+        },
+        {
+          "text": "Cercle",
+          "isCorrect": false
+        },
+        {
+          "text": "Triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de minutes compte une journée de 24 heures ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 1440.",
+      "options": [
+        {
+          "text": "1200",
+          "isCorrect": false
+        },
+        {
+          "text": "1440",
+          "isCorrect": true
+        },
+        {
+          "text": "2400",
+          "isCorrect": false
+        },
+        {
+          "text": "1400",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel chiffre romain représente le nombre 50 ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : L.",
+      "options": [
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "X",
+          "isCorrect": false
+        },
+        {
+          "text": "D",
+          "isCorrect": false
+        },
+        {
+          "text": "L",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel métal est liquide à une température de 20 degrés Celsius ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Mercure.",
+      "options": [
+        {
+          "text": "Or",
+          "isCorrect": false
+        },
+        {
+          "text": "Cuivre",
+          "isCorrect": false
+        },
+        {
+          "text": "Fer",
+          "isCorrect": false
+        },
+        {
+          "text": "Mercure",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de secondes compte une heure ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 3600.",
+      "options": [
+        {
+          "text": "600",
+          "isCorrect": false
+        },
+        {
+          "text": "1800",
+          "isCorrect": false
+        },
+        {
+          "text": "6000",
+          "isCorrect": false
+        },
+        {
+          "text": "3600",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Sur quelle planète la période de rotation sidérale dépasse-t-elle la période orbitale ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Vénus.",
+      "options": [
+        {
+          "text": "Vénus",
+          "isCorrect": true
+        },
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Neptune",
+          "isCorrect": false
+        },
+        {
+          "text": "Jupiter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel matériau est une forme cristalline du carbone ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Diamant.",
+      "options": [
+        {
+          "text": "Sel",
+          "isCorrect": false
+        },
+        {
+          "text": "Diamant",
+          "isCorrect": true
+        },
+        {
+          "text": "Gypse",
+          "isCorrect": false
+        },
+        {
+          "text": "Quartz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien d'os contient généralement le squelette humain adulte ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : 206.",
+      "options": [
+        {
+          "text": "226",
+          "isCorrect": false
+        },
+        {
+          "text": "206",
+          "isCorrect": true
+        },
+        {
+          "text": "186",
+          "isCorrect": false
+        },
+        {
+          "text": "246",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle planète possède la Grande Tache rouge ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Jupiter.",
+      "options": [
+        {
+          "text": "Jupiter",
+          "isCorrect": true
+        },
+        {
+          "text": "Mercure",
+          "isCorrect": false
+        },
+        {
+          "text": "Uranus",
+          "isCorrect": false
+        },
+        {
+          "text": "Saturne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle unité correspond exactement à 1000 mètres ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Kilomètre.",
+      "options": [
+        {
+          "text": "Mile",
+          "isCorrect": false
+        },
+        {
+          "text": "Hectomètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Kilomètre",
+          "isCorrect": true
+        },
+        {
+          "text": "Décamètre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne la lumière produite par un organisme vivant ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Bioluminescence.",
+      "options": [
+        {
+          "text": "Bioluminescence",
+          "isCorrect": true
+        },
+        {
+          "text": "Diffraction",
+          "isCorrect": false
+        },
+        {
+          "text": "Photosynthèse",
+          "isCorrect": false
+        },
+        {
+          "text": "Réfraction",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel est le nom du point de l'orbite terrestre le plus proche du Soleil ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Périhélie.",
+      "options": [
+        {
+          "text": "Nadir",
+          "isCorrect": false
+        },
+        {
+          "text": "Aphélie",
+          "isCorrect": false
+        },
+        {
+          "text": "Périhélie",
+          "isCorrect": true
+        },
+        {
+          "text": "Zénith",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel nom désigne une année contenant 366 jours ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Année bissextile.",
+      "options": [
+        {
+          "text": "Année commune",
+          "isCorrect": false
+        },
+        {
+          "text": "Décennie",
+          "isCorrect": false
+        },
+        {
+          "text": "Année bissextile",
+          "isCorrect": true
+        },
+        {
+          "text": "Année lunaire",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel phénomène explique principalement la couleur bleue du ciel par temps clair ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Diffusion de Rayleigh.",
+      "options": [
+        {
+          "text": "Effet Doppler",
+          "isCorrect": false
+        },
+        {
+          "text": "Diffusion de Rayleigh",
+          "isCorrect": true
+        },
+        {
+          "text": "Effet photoélectrique",
+          "isCorrect": false
+        },
+        {
+          "text": "Induction magnétique",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel instrument mesure la pression atmosphérique ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Baromètre.",
+      "options": [
+        {
+          "text": "Anémomètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Hygromètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Baromètre",
+          "isCorrect": true
+        },
+        {
+          "text": "Chronomètre",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "logic",
+  "questions": [
+    {
+      "text": "Three machines make three items in three minutes. How many minutes do six identical machines need to make six items at the same rate?",
+      "difficulty": "HARD",
+      "explanation": "Each machine makes one item in three minutes, so six machines make six items in three minutes.",
+      "options": [
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "A book and a pen cost 11 euros together. The book costs 10 euros more than the pen. How much does the pen cost?",
+      "difficulty": "HARD",
+      "explanation": "If the pen costs x, the book costs x + 10. Therefore 2x + 10 = 11, so x = 0.50 euros.",
+      "options": [
+        {
+          "text": "€1.50",
+          "isCorrect": false
+        },
+        {
+          "text": "€0.50",
+          "isCorrect": true
+        },
+        {
+          "text": "€5",
+          "isCorrect": false
+        },
+        {
+          "text": "€1",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

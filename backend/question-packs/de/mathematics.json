@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "mathematics",
+  "questions": [
+    {
+      "text": "Wie viel ist 7 × 8?",
+      "difficulty": "EASY",
+      "explanation": "Das Produkt aus 7 und 8 ist 56.",
+      "options": [
+        {
+          "text": "48",
+          "isCorrect": false
+        },
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "56",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie viel ist 144 ÷ 12?",
+      "difficulty": "EASY",
+      "explanation": "Zwölf mal zwölf ergibt 144.",
+      "options": [
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": true
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Was ist das Doppelte von 37?",
+      "difficulty": "EASY",
+      "explanation": "37 multipliziert mit 2 ergibt 74.",
+      "options": [
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": true
+        },
+        {
+          "text": "77",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Seiten hat ein Sechseck?",
+      "difficulty": "EASY",
+      "explanation": "Ein Sechseck ist ein Polygon mit sechs Seiten.",
+      "options": [
+        {
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viel sind 50 % von 80?",
+      "difficulty": "EASY",
+      "explanation": "Fünfzig Prozent entsprechen der Hälfte.",
+      "options": [
+        {
+          "text": "40",
+          "isCorrect": true
+        },
+        {
+          "text": "60",
+          "isCorrect": false
+        },
+        {
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Was ist die positive Quadratwurzel aus 225?",
+      "difficulty": "MEDIUM",
+      "explanation": "15 × 15 ergibt 225.",
+      "options": [
+        {
+          "text": "15",
+          "isCorrect": true
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Fläche hat ein Dreieck mit Grundseite 12 cm und Höhe 7 cm?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die Dreiecksfläche ist Grundseite mal Höhe geteilt durch zwei.",
+      "options": [
+        {
+          "text": "19 cm²",
+          "isCorrect": false
+        },
+        {
+          "text": "38 cm²",
+          "isCorrect": false
+        },
+        {
+          "text": "84 cm²",
+          "isCorrect": false
+        },
+        {
+          "text": "42 cm²",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welcher Wert für x erfüllt 3x + 7 = 22?",
+      "difficulty": "MEDIUM",
+      "explanation": "Subtrahiert man 7 und teilt durch 3, erhält man x = 5.",
+      "options": [
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Was ist das kleinste gemeinsame Vielfache von 12 und 18?",
+      "difficulty": "MEDIUM",
+      "explanation": "36 ist die kleinste positive ganze Zahl, die durch 12 und 18 teilbar ist.",
+      "options": [
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Was ist das arithmetische Mittel von 8, 12 und 19?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die Summe ist 39. Geteilt durch 3 ergibt sie 13.",
+      "options": [
+        {
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": true
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welchen Wert hat die Determinante der Matrix [[3,2],[5,4]]?",
+      "difficulty": "HARD",
+      "explanation": "Die Determinante ist 3 × 4 minus 2 × 5, also 2.",
+      "options": [
+        {
+          "text": "-2",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": true
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Was ist die Ableitung von f(x) = x³ + 2x?",
+      "difficulty": "HARD",
+      "explanation": "Die Ableitung von x³ ist 3x² und die von 2x ist 2.",
+      "options": [
+        {
+          "text": "x² + 2",
+          "isCorrect": false
+        },
+        {
+          "text": "3x²",
+          "isCorrect": false
+        },
+        {
+          "text": "3x² + 2",
+          "isCorrect": true
+        },
+        {
+          "text": "3x + 2",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Teilmengen besitzt eine Menge mit sechs Elementen?",
+      "difficulty": "HARD",
+      "explanation": "Jedes Element kann enthalten sein oder fehlen. Somit gibt es 2⁶ Teilmengen.",
+      "options": [
+        {
+          "text": "32",
+          "isCorrect": false
+        },
+        {
+          "text": "720",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": true
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie groß ist die Summe der ersten zehn positiven ganzen Zahlen?",
+      "difficulty": "HARD",
+      "explanation": "Die Formel n(n+1)/2 ergibt 10 × 11 ÷ 2 = 55.",
+      "options": [
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "55",
+          "isCorrect": true
+        },
+        {
+          "text": "65",
+          "isCorrect": false
+        },
+        {
+          "text": "50",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele verschiedene Permutationen gibt es für vier unterschiedliche Elemente?",
+      "difficulty": "HARD",
+      "explanation": "Die Anzahl der Permutationen ist 4! = 4 × 3 × 2 × 1.",
+      "options": [
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": true
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

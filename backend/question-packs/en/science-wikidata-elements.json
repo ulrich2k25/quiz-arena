@@ -1,0 +1,7027 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "science",
+  "questions": [
+    {
+      "text": "What is the chemical symbol of this element: hydrogen?",
+      "difficulty": "EASY",
+      "explanation": "The element hydrogen has the symbol H and atomic number 1.",
+      "options": [
+        {
+          "text": "Be",
+          "isCorrect": false
+        },
+        {
+          "text": "Ra",
+          "isCorrect": false
+        },
+        {
+          "text": "H",
+          "isCorrect": true
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q556",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: hydrogen?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element hydrogen has the symbol H and atomic number 1.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q556",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: helium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element helium has the symbol He and atomic number 2.",
+      "options": [
+        {
+          "text": "Eu",
+          "isCorrect": false
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ca",
+          "isCorrect": false
+        },
+        {
+          "text": "He",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q560",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: helium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element helium has the symbol He and atomic number 2.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": true
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q560",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: lithium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element lithium has the symbol Li and atomic number 3.",
+      "options": [
+        {
+          "text": "W",
+          "isCorrect": false
+        },
+        {
+          "text": "Hg",
+          "isCorrect": false
+        },
+        {
+          "text": "Tl",
+          "isCorrect": false
+        },
+        {
+          "text": "Li",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q568",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: lithium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element lithium has the symbol Li and atomic number 3.",
+      "options": [
+        {
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q568",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: beryllium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element beryllium has the symbol Be and atomic number 4.",
+      "options": [
+        {
+          "text": "Mt",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": false
+        },
+        {
+          "text": "W",
+          "isCorrect": false
+        },
+        {
+          "text": "Be",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q569",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: beryllium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element beryllium has the symbol Be and atomic number 4.",
+      "options": [
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q569",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: boron?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element boron has the symbol B and atomic number 5.",
+      "options": [
+        {
+          "text": "La",
+          "isCorrect": false
+        },
+        {
+          "text": "B",
+          "isCorrect": true
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        },
+        {
+          "text": "Sm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q618",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: boron?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element boron has the symbol B and atomic number 5.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q618",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: carbon?",
+      "difficulty": "EASY",
+      "explanation": "The element carbon has the symbol C and atomic number 6.",
+      "options": [
+        {
+          "text": "C",
+          "isCorrect": true
+        },
+        {
+          "text": "Am",
+          "isCorrect": false
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Te",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q623",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: nitrogen?",
+      "difficulty": "EASY",
+      "explanation": "The element nitrogen has the symbol N and atomic number 7.",
+      "options": [
+        {
+          "text": "Ra",
+          "isCorrect": false
+        },
+        {
+          "text": "He",
+          "isCorrect": false
+        },
+        {
+          "text": "Am",
+          "isCorrect": false
+        },
+        {
+          "text": "N",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q627",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: nitrogen?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element nitrogen has the symbol N and atomic number 7.",
+      "options": [
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q627",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: oxygen?",
+      "difficulty": "EASY",
+      "explanation": "The element oxygen has the symbol O and atomic number 8.",
+      "options": [
+        {
+          "text": "Fr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ra",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": true
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q629",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: oxygen?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element oxygen has the symbol O and atomic number 8.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": true
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q629",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: fluorine?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element fluorine has the symbol F and atomic number 9.",
+      "options": [
+        {
+          "text": "Cs",
+          "isCorrect": false
+        },
+        {
+          "text": "Fl",
+          "isCorrect": false
+        },
+        {
+          "text": "F",
+          "isCorrect": true
+        },
+        {
+          "text": "Mt",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q650",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: fluorine?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element fluorine has the symbol F and atomic number 9.",
+      "options": [
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": true
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q650",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: neon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element neon has the symbol Ne and atomic number 10.",
+      "options": [
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": false
+        },
+        {
+          "text": "Ne",
+          "isCorrect": true
+        },
+        {
+          "text": "Nd",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q654",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: neon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element neon has the symbol Ne and atomic number 10.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": true
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q654",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: sodium?",
+      "difficulty": "EASY",
+      "explanation": "The element sodium has the symbol Na and atomic number 11.",
+      "options": [
+        {
+          "text": "Na",
+          "isCorrect": true
+        },
+        {
+          "text": "Fm",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q658",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: sodium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element sodium has the symbol Na and atomic number 11.",
+      "options": [
+        {
+          "text": "11",
+          "isCorrect": true
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q658",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: magnesium?",
+      "difficulty": "EASY",
+      "explanation": "The element magnesium has the symbol Mg and atomic number 12.",
+      "options": [
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Mg",
+          "isCorrect": true
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q660",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: magnesium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element magnesium has the symbol Mg and atomic number 12.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": true
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q660",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: aluminium?",
+      "difficulty": "EASY",
+      "explanation": "The element aluminium has the symbol Al and atomic number 13.",
+      "options": [
+        {
+          "text": "Al",
+          "isCorrect": true
+        },
+        {
+          "text": "Rh",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q663",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: aluminium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element aluminium has the symbol Al and atomic number 13.",
+      "options": [
+        {
+          "text": "13",
+          "isCorrect": true
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "18",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q663",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: silicon?",
+      "difficulty": "EASY",
+      "explanation": "The element silicon has the symbol Si and atomic number 14.",
+      "options": [
+        {
+          "text": "Pu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        },
+        {
+          "text": "Si",
+          "isCorrect": true
+        },
+        {
+          "text": "Po",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q670",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: silicon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element silicon has the symbol Si and atomic number 14.",
+      "options": [
+        {
+          "text": "18",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": true
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "19",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q670",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: phosphorus?",
+      "difficulty": "EASY",
+      "explanation": "The element phosphorus has the symbol P and atomic number 15.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "P",
+          "isCorrect": true
+        },
+        {
+          "text": "Br",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q674",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: phosphorus?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element phosphorus has the symbol P and atomic number 15.",
+      "options": [
+        {
+          "text": "15",
+          "isCorrect": true
+        },
+        {
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q674",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: sulfur?",
+      "difficulty": "EASY",
+      "explanation": "The element sulfur has the symbol S and atomic number 16.",
+      "options": [
+        {
+          "text": "H",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        },
+        {
+          "text": "S",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q682",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: sulfur?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element sulfur has the symbol S and atomic number 16.",
+      "options": [
+        {
+          "text": "18",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q682",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: chlorine?",
+      "difficulty": "EASY",
+      "explanation": "The element chlorine has the symbol Cl and atomic number 17.",
+      "options": [
+        {
+          "text": "Am",
+          "isCorrect": false
+        },
+        {
+          "text": "Cl",
+          "isCorrect": true
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q688",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: chlorine?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element chlorine has the symbol Cl and atomic number 17.",
+      "options": [
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q688",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: argon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element argon has the symbol Ar and atomic number 18.",
+      "options": [
+        {
+          "text": "Es",
+          "isCorrect": false
+        },
+        {
+          "text": "S",
+          "isCorrect": false
+        },
+        {
+          "text": "Ar",
+          "isCorrect": true
+        },
+        {
+          "text": "Ga",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q696",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: argon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element argon has the symbol Ar and atomic number 18.",
+      "options": [
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "18",
+          "isCorrect": true
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q696",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: potassium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element potassium has the symbol K and atomic number 19.",
+      "options": [
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "19",
+          "isCorrect": true
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q703",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: calcium?",
+      "difficulty": "EASY",
+      "explanation": "The element calcium has the symbol Ca and atomic number 20.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "Ca",
+          "isCorrect": true
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q706",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: calcium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element calcium has the symbol Ca and atomic number 20.",
+      "options": [
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "19",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q706",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: scandium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element scandium has the symbol Sc and atomic number 21.",
+      "options": [
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Si",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Sc",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q713",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: scandium?",
+      "difficulty": "HARD",
+      "explanation": "The element scandium has the symbol Sc and atomic number 21.",
+      "options": [
+        {
+          "text": "21",
+          "isCorrect": true
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "26",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q713",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: titanium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element titanium has the symbol Ti and atomic number 22.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ru",
+          "isCorrect": false
+        },
+        {
+          "text": "U",
+          "isCorrect": false
+        },
+        {
+          "text": "Ti",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q716",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: titanium?",
+      "difficulty": "HARD",
+      "explanation": "The element titanium has the symbol Ti and atomic number 22.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "18",
+          "isCorrect": false
+        },
+        {
+          "text": "22",
+          "isCorrect": true
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q716",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: vanadium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element vanadium has the symbol V and atomic number 23.",
+      "options": [
+        {
+          "text": "Tb",
+          "isCorrect": false
+        },
+        {
+          "text": "Zn",
+          "isCorrect": false
+        },
+        {
+          "text": "V",
+          "isCorrect": true
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q722",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: vanadium?",
+      "difficulty": "HARD",
+      "explanation": "The element vanadium has the symbol V and atomic number 23.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "23",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q722",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: chromium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element chromium has the symbol Cr and atomic number 24.",
+      "options": [
+        {
+          "text": "Ba",
+          "isCorrect": false
+        },
+        {
+          "text": "Rn",
+          "isCorrect": false
+        },
+        {
+          "text": "Cr",
+          "isCorrect": true
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q725",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: chromium?",
+      "difficulty": "HARD",
+      "explanation": "The element chromium has the symbol Cr and atomic number 24.",
+      "options": [
+        {
+          "text": "29",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": true
+        },
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q725",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: manganese?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element manganese has the symbol Mn and atomic number 25.",
+      "options": [
+        {
+          "text": "Es",
+          "isCorrect": false
+        },
+        {
+          "text": "Lu",
+          "isCorrect": false
+        },
+        {
+          "text": "Tb",
+          "isCorrect": false
+        },
+        {
+          "text": "Mn",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q731",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: manganese?",
+      "difficulty": "HARD",
+      "explanation": "The element manganese has the symbol Mn and atomic number 25.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": true
+        },
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q731",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: iron?",
+      "difficulty": "EASY",
+      "explanation": "The element iron has the symbol Fe and atomic number 26.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": false
+        },
+        {
+          "text": "Ts",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q677",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: iron?",
+      "difficulty": "HARD",
+      "explanation": "The element iron has the symbol Fe and atomic number 26.",
+      "options": [
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "26",
+          "isCorrect": true
+        },
+        {
+          "text": "29",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q677",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: cobalt?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element cobalt has the symbol Co and atomic number 27.",
+      "options": [
+        {
+          "text": "Co",
+          "isCorrect": true
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Md",
+          "isCorrect": false
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q740",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: cobalt?",
+      "difficulty": "HARD",
+      "explanation": "The element cobalt has the symbol Co and atomic number 27.",
+      "options": [
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "22",
+          "isCorrect": false
+        },
+        {
+          "text": "27",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q740",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: nickel?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element nickel has the symbol Ni and atomic number 28.",
+      "options": [
+        {
+          "text": "Ni",
+          "isCorrect": true
+        },
+        {
+          "text": "Nd",
+          "isCorrect": false
+        },
+        {
+          "text": "Sr",
+          "isCorrect": false
+        },
+        {
+          "text": "Sg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q744",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: nickel?",
+      "difficulty": "HARD",
+      "explanation": "The element nickel has the symbol Ni and atomic number 28.",
+      "options": [
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q744",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: copper?",
+      "difficulty": "EASY",
+      "explanation": "The element copper has the symbol Cu and atomic number 29.",
+      "options": [
+        {
+          "text": "Cd",
+          "isCorrect": false
+        },
+        {
+          "text": "Cu",
+          "isCorrect": true
+        },
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "Sn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q753",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: copper?",
+      "difficulty": "HARD",
+      "explanation": "The element copper has the symbol Cu and atomic number 29.",
+      "options": [
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "29",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q753",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: zinc?",
+      "difficulty": "EASY",
+      "explanation": "The element zinc has the symbol Zn and atomic number 30.",
+      "options": [
+        {
+          "text": "Zn",
+          "isCorrect": true
+        },
+        {
+          "text": "Cn",
+          "isCorrect": false
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        },
+        {
+          "text": "Cr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q758",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: zinc?",
+      "difficulty": "HARD",
+      "explanation": "The element zinc has the symbol Zn and atomic number 30.",
+      "options": [
+        {
+          "text": "30",
+          "isCorrect": true
+        },
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q758",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: gallium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element gallium has the symbol Ga and atomic number 31.",
+      "options": [
+        {
+          "text": "Gd",
+          "isCorrect": false
+        },
+        {
+          "text": "Ga",
+          "isCorrect": true
+        },
+        {
+          "text": "Ca",
+          "isCorrect": false
+        },
+        {
+          "text": "Es",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q861",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: gallium?",
+      "difficulty": "HARD",
+      "explanation": "The element gallium has the symbol Ga and atomic number 31.",
+      "options": [
+        {
+          "text": "26",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "31",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q861",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: germanium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element germanium has the symbol Ge and atomic number 32.",
+      "options": [
+        {
+          "text": "Ge",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Be",
+          "isCorrect": false
+        },
+        {
+          "text": "Fm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q867",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: germanium?",
+      "difficulty": "HARD",
+      "explanation": "The element germanium has the symbol Ge and atomic number 32.",
+      "options": [
+        {
+          "text": "32",
+          "isCorrect": true
+        },
+        {
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q867",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: arsenic?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element arsenic has the symbol As and atomic number 33.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "V",
+          "isCorrect": false
+        },
+        {
+          "text": "As",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q871",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: arsenic?",
+      "difficulty": "HARD",
+      "explanation": "The element arsenic has the symbol As and atomic number 33.",
+      "options": [
+        {
+          "text": "37",
+          "isCorrect": false
+        },
+        {
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "text": "33",
+          "isCorrect": true
+        },
+        {
+          "text": "38",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q871",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: selenium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element selenium has the symbol Se and atomic number 34.",
+      "options": [
+        {
+          "text": "Se",
+          "isCorrect": true
+        },
+        {
+          "text": "Tl",
+          "isCorrect": false
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q876",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: selenium?",
+      "difficulty": "HARD",
+      "explanation": "The element selenium has the symbol Se and atomic number 34.",
+      "options": [
+        {
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q876",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: bromine?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element bromine has the symbol Br and atomic number 35.",
+      "options": [
+        {
+          "text": "Br",
+          "isCorrect": true
+        },
+        {
+          "text": "Er",
+          "isCorrect": false
+        },
+        {
+          "text": "As",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q879",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: bromine?",
+      "difficulty": "HARD",
+      "explanation": "The element bromine has the symbol Br and atomic number 35.",
+      "options": [
+        {
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        },
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q879",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: krypton?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element krypton has the symbol Kr and atomic number 36.",
+      "options": [
+        {
+          "text": "N",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": true
+        },
+        {
+          "text": "Sr",
+          "isCorrect": false
+        },
+        {
+          "text": "Re",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q888",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: krypton?",
+      "difficulty": "HARD",
+      "explanation": "The element krypton has the symbol Kr and atomic number 36.",
+      "options": [
+        {
+          "text": "36",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        },
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q888",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: rubidium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element rubidium has the symbol Rb and atomic number 37.",
+      "options": [
+        {
+          "text": "Pb",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu",
+          "isCorrect": false
+        },
+        {
+          "text": "Rb",
+          "isCorrect": true
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q895",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: rubidium?",
+      "difficulty": "HARD",
+      "explanation": "The element rubidium has the symbol Rb and atomic number 37.",
+      "options": [
+        {
+          "text": "38",
+          "isCorrect": false
+        },
+        {
+          "text": "32",
+          "isCorrect": false
+        },
+        {
+          "text": "37",
+          "isCorrect": true
+        },
+        {
+          "text": "42",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q895",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: strontium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element strontium has the symbol Sr and atomic number 38.",
+      "options": [
+        {
+          "text": "At",
+          "isCorrect": false
+        },
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "Sr",
+          "isCorrect": true
+        },
+        {
+          "text": "Na",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q938",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: strontium?",
+      "difficulty": "HARD",
+      "explanation": "The element strontium has the symbol Sr and atomic number 38.",
+      "options": [
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        },
+        {
+          "text": "38",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q938",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: yttrium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element yttrium has the symbol Y and atomic number 39.",
+      "options": [
+        {
+          "text": "Y",
+          "isCorrect": true
+        },
+        {
+          "text": "Ni",
+          "isCorrect": false
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q941",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: yttrium?",
+      "difficulty": "HARD",
+      "explanation": "The element yttrium has the symbol Y and atomic number 39.",
+      "options": [
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        },
+        {
+          "text": "39",
+          "isCorrect": true
+        },
+        {
+          "text": "38",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q941",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: zirconium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element zirconium has the symbol Zr and atomic number 40.",
+      "options": [
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Zr",
+          "isCorrect": true
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Db",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1038",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: zirconium?",
+      "difficulty": "HARD",
+      "explanation": "The element zirconium has the symbol Zr and atomic number 40.",
+      "options": [
+        {
+          "text": "39",
+          "isCorrect": false
+        },
+        {
+          "text": "40",
+          "isCorrect": true
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1038",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: niobium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element niobium has the symbol Nb and atomic number 41.",
+      "options": [
+        {
+          "text": "H",
+          "isCorrect": false
+        },
+        {
+          "text": "Cd",
+          "isCorrect": false
+        },
+        {
+          "text": "Nb",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1046",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: niobium?",
+      "difficulty": "HARD",
+      "explanation": "The element niobium has the symbol Nb and atomic number 41.",
+      "options": [
+        {
+          "text": "44",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "41",
+          "isCorrect": true
+        },
+        {
+          "text": "46",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1046",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: molybdenum?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element molybdenum has the symbol Mo and atomic number 42.",
+      "options": [
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Mo",
+          "isCorrect": true
+        },
+        {
+          "text": "Te",
+          "isCorrect": false
+        },
+        {
+          "text": "U",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1053",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: molybdenum?",
+      "difficulty": "HARD",
+      "explanation": "The element molybdenum has the symbol Mo and atomic number 42.",
+      "options": [
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        },
+        {
+          "text": "42",
+          "isCorrect": true
+        },
+        {
+          "text": "39",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1053",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: technetium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element technetium has the symbol Tc and atomic number 43.",
+      "options": [
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "P",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        },
+        {
+          "text": "Tc",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1054",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: technetium?",
+      "difficulty": "HARD",
+      "explanation": "The element technetium has the symbol Tc and atomic number 43.",
+      "options": [
+        {
+          "text": "43",
+          "isCorrect": true
+        },
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "44",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1054",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: ruthenium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element ruthenium has the symbol Ru and atomic number 44.",
+      "options": [
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Ru",
+          "isCorrect": true
+        },
+        {
+          "text": "Hs",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1086",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: ruthenium?",
+      "difficulty": "HARD",
+      "explanation": "The element ruthenium has the symbol Ru and atomic number 44.",
+      "options": [
+        {
+          "text": "47",
+          "isCorrect": false
+        },
+        {
+          "text": "44",
+          "isCorrect": true
+        },
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "42",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1086",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: rhodium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element rhodium has the symbol Rh and atomic number 45.",
+      "options": [
+        {
+          "text": "Bh",
+          "isCorrect": false
+        },
+        {
+          "text": "Rh",
+          "isCorrect": true
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1087",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: rhodium?",
+      "difficulty": "HARD",
+      "explanation": "The element rhodium has the symbol Rh and atomic number 45.",
+      "options": [
+        {
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": true
+        },
+        {
+          "text": "46",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1087",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: palladium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element palladium has the symbol Pd and atomic number 46.",
+      "options": [
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "Pd",
+          "isCorrect": true
+        },
+        {
+          "text": "At",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1089",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: palladium?",
+      "difficulty": "HARD",
+      "explanation": "The element palladium has the symbol Pd and atomic number 46.",
+      "options": [
+        {
+          "text": "46",
+          "isCorrect": true
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        },
+        {
+          "text": "48",
+          "isCorrect": false
+        },
+        {
+          "text": "47",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1089",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: silver?",
+      "difficulty": "EASY",
+      "explanation": "The element silver has the symbol Ag and atomic number 47.",
+      "options": [
+        {
+          "text": "Ag",
+          "isCorrect": true
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Tc",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1090",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: silver?",
+      "difficulty": "HARD",
+      "explanation": "The element silver has the symbol Ag and atomic number 47.",
+      "options": [
+        {
+          "text": "51",
+          "isCorrect": false
+        },
+        {
+          "text": "47",
+          "isCorrect": true
+        },
+        {
+          "text": "48",
+          "isCorrect": false
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1090",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: cadmium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element cadmium has the symbol Cd and atomic number 48.",
+      "options": [
+        {
+          "text": "Es",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": false
+        },
+        {
+          "text": "Cd",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1091",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: cadmium?",
+      "difficulty": "HARD",
+      "explanation": "The element cadmium has the symbol Cd and atomic number 48.",
+      "options": [
+        {
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "text": "43",
+          "isCorrect": false
+        },
+        {
+          "text": "48",
+          "isCorrect": true
+        },
+        {
+          "text": "52",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1091",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: indium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element indium has the symbol In and atomic number 49.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Yb",
+          "isCorrect": false
+        },
+        {
+          "text": "In",
+          "isCorrect": true
+        },
+        {
+          "text": "At",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1094",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: indium?",
+      "difficulty": "HARD",
+      "explanation": "The element indium has the symbol In and atomic number 49.",
+      "options": [
+        {
+          "text": "47",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": true
+        },
+        {
+          "text": "50",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1094",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: tin?",
+      "difficulty": "EASY",
+      "explanation": "The element tin has the symbol Sn and atomic number 50.",
+      "options": [
+        {
+          "text": "Gd",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": false
+        },
+        {
+          "text": "Y",
+          "isCorrect": false
+        },
+        {
+          "text": "Sn",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1096",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: tin?",
+      "difficulty": "HARD",
+      "explanation": "The element tin has the symbol Sn and atomic number 50.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "52",
+          "isCorrect": false
+        },
+        {
+          "text": "50",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1096",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: antimony?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element antimony has the symbol Sb and atomic number 51.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": true
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "Pr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ne",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1099",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: antimony?",
+      "difficulty": "HARD",
+      "explanation": "The element antimony has the symbol Sb and atomic number 51.",
+      "options": [
+        {
+          "text": "49",
+          "isCorrect": false
+        },
+        {
+          "text": "53",
+          "isCorrect": false
+        },
+        {
+          "text": "51",
+          "isCorrect": true
+        },
+        {
+          "text": "46",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1099",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: tellurium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element tellurium has the symbol Te and atomic number 52.",
+      "options": [
+        {
+          "text": "Nd",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "Te",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1100",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: tellurium?",
+      "difficulty": "HARD",
+      "explanation": "The element tellurium has the symbol Te and atomic number 52.",
+      "options": [
+        {
+          "text": "52",
+          "isCorrect": true
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        },
+        {
+          "text": "55",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1100",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: iodine?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element iodine has the symbol I and atomic number 53.",
+      "options": [
+        {
+          "text": "Ne",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": true
+        },
+        {
+          "text": "Ag",
+          "isCorrect": false
+        },
+        {
+          "text": "Hf",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1103",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: iodine?",
+      "difficulty": "HARD",
+      "explanation": "The element iodine has the symbol I and atomic number 53.",
+      "options": [
+        {
+          "text": "53",
+          "isCorrect": true
+        },
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1103",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: xenon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The element xenon has the symbol Xe and atomic number 54.",
+      "options": [
+        {
+          "text": "Xe",
+          "isCorrect": true
+        },
+        {
+          "text": "Tl",
+          "isCorrect": false
+        },
+        {
+          "text": "Li",
+          "isCorrect": false
+        },
+        {
+          "text": "Zr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1106",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: xenon?",
+      "difficulty": "HARD",
+      "explanation": "The element xenon has the symbol Xe and atomic number 54.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": true
+        },
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "49",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1106",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: caesium?",
+      "difficulty": "HARD",
+      "explanation": "The element caesium has the symbol Cs and atomic number 55.",
+      "options": [
+        {
+          "text": "Cs",
+          "isCorrect": true
+        },
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        },
+        {
+          "text": "Ar",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1108",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: caesium?",
+      "difficulty": "HARD",
+      "explanation": "The element caesium has the symbol Cs and atomic number 55.",
+      "options": [
+        {
+          "text": "55",
+          "isCorrect": true
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        },
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1108",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: barium?",
+      "difficulty": "HARD",
+      "explanation": "The element barium has the symbol Ba and atomic number 56.",
+      "options": [
+        {
+          "text": "Ba",
+          "isCorrect": true
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1112",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: barium?",
+      "difficulty": "HARD",
+      "explanation": "The element barium has the symbol Ba and atomic number 56.",
+      "options": [
+        {
+          "text": "56",
+          "isCorrect": true
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        },
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "51",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1112",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: lanthanum?",
+      "difficulty": "HARD",
+      "explanation": "The element lanthanum has the symbol La and atomic number 57.",
+      "options": [
+        {
+          "text": "Nb",
+          "isCorrect": false
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": true
+        },
+        {
+          "text": "Pr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1801",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: lanthanum?",
+      "difficulty": "HARD",
+      "explanation": "The element lanthanum has the symbol La and atomic number 57.",
+      "options": [
+        {
+          "text": "52",
+          "isCorrect": false
+        },
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "57",
+          "isCorrect": true
+        },
+        {
+          "text": "55",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1801",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: cerium?",
+      "difficulty": "HARD",
+      "explanation": "The element cerium has the symbol Ce and atomic number 58.",
+      "options": [
+        {
+          "text": "Ce",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Zr",
+          "isCorrect": false
+        },
+        {
+          "text": "Es",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1385",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: cerium?",
+      "difficulty": "HARD",
+      "explanation": "The element cerium has the symbol Ce and atomic number 58.",
+      "options": [
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "53",
+          "isCorrect": false
+        },
+        {
+          "text": "58",
+          "isCorrect": true
+        },
+        {
+          "text": "60",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1385",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: praseodymium?",
+      "difficulty": "HARD",
+      "explanation": "The element praseodymium has the symbol Pr and atomic number 59.",
+      "options": [
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Pr",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Rb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1386",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: praseodymium?",
+      "difficulty": "HARD",
+      "explanation": "The element praseodymium has the symbol Pr and atomic number 59.",
+      "options": [
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "59",
+          "isCorrect": true
+        },
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "55",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1386",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: neodymium?",
+      "difficulty": "HARD",
+      "explanation": "The element neodymium has the symbol Nd and atomic number 60.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Nd",
+          "isCorrect": true
+        },
+        {
+          "text": "Pb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1388",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: neodymium?",
+      "difficulty": "HARD",
+      "explanation": "The element neodymium has the symbol Nd and atomic number 60.",
+      "options": [
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "60",
+          "isCorrect": true
+        },
+        {
+          "text": "58",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1388",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: promethium?",
+      "difficulty": "HARD",
+      "explanation": "The element promethium has the symbol Pm and atomic number 61.",
+      "options": [
+        {
+          "text": "S",
+          "isCorrect": false
+        },
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni",
+          "isCorrect": false
+        },
+        {
+          "text": "Pm",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1809",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: promethium?",
+      "difficulty": "HARD",
+      "explanation": "The element promethium has the symbol Pm and atomic number 61.",
+      "options": [
+        {
+          "text": "56",
+          "isCorrect": false
+        },
+        {
+          "text": "61",
+          "isCorrect": true
+        },
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1809",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: samarium?",
+      "difficulty": "HARD",
+      "explanation": "The element samarium has the symbol Sm and atomic number 62.",
+      "options": [
+        {
+          "text": "Cr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        },
+        {
+          "text": "Sm",
+          "isCorrect": true
+        },
+        {
+          "text": "N",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1819",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: samarium?",
+      "difficulty": "HARD",
+      "explanation": "The element samarium has the symbol Sm and atomic number 62.",
+      "options": [
+        {
+          "text": "62",
+          "isCorrect": true
+        },
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "60",
+          "isCorrect": false
+        },
+        {
+          "text": "57",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1819",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: europium?",
+      "difficulty": "HARD",
+      "explanation": "The element europium has the symbol Eu and atomic number 63.",
+      "options": [
+        {
+          "text": "Ru",
+          "isCorrect": false
+        },
+        {
+          "text": "Rh",
+          "isCorrect": false
+        },
+        {
+          "text": "Eu",
+          "isCorrect": true
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1396",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: europium?",
+      "difficulty": "HARD",
+      "explanation": "The element europium has the symbol Eu and atomic number 63.",
+      "options": [
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "63",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1396",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: gadolinium?",
+      "difficulty": "HARD",
+      "explanation": "The element gadolinium has the symbol Gd and atomic number 64.",
+      "options": [
+        {
+          "text": "W",
+          "isCorrect": false
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "Gd",
+          "isCorrect": true
+        },
+        {
+          "text": "Cr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1832",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: gadolinium?",
+      "difficulty": "HARD",
+      "explanation": "The element gadolinium has the symbol Gd and atomic number 64.",
+      "options": [
+        {
+          "text": "59",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": true
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1832",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: terbium?",
+      "difficulty": "HARD",
+      "explanation": "The element terbium has the symbol Tb and atomic number 65.",
+      "options": [
+        {
+          "text": "Li",
+          "isCorrect": false
+        },
+        {
+          "text": "Ds",
+          "isCorrect": false
+        },
+        {
+          "text": "Tb",
+          "isCorrect": true
+        },
+        {
+          "text": "Db",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1838",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: terbium?",
+      "difficulty": "HARD",
+      "explanation": "The element terbium has the symbol Tb and atomic number 65.",
+      "options": [
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": false
+        },
+        {
+          "text": "65",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1838",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: dysprosium?",
+      "difficulty": "HARD",
+      "explanation": "The element dysprosium has the symbol Dy and atomic number 66.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": false
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        },
+        {
+          "text": "Dy",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1843",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: dysprosium?",
+      "difficulty": "HARD",
+      "explanation": "The element dysprosium has the symbol Dy and atomic number 66.",
+      "options": [
+        {
+          "text": "63",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": true
+        },
+        {
+          "text": "62",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1843",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: holmium?",
+      "difficulty": "HARD",
+      "explanation": "The element holmium has the symbol Ho and atomic number 67.",
+      "options": [
+        {
+          "text": "Ho",
+          "isCorrect": true
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        },
+        {
+          "text": "Br",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1846",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: holmium?",
+      "difficulty": "HARD",
+      "explanation": "The element holmium has the symbol Ho and atomic number 67.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": true
+        },
+        {
+          "text": "65",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1846",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: erbium?",
+      "difficulty": "HARD",
+      "explanation": "The element erbium has the symbol Er and atomic number 68.",
+      "options": [
+        {
+          "text": "Er",
+          "isCorrect": true
+        },
+        {
+          "text": "Db",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1849",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: erbium?",
+      "difficulty": "HARD",
+      "explanation": "The element erbium has the symbol Er and atomic number 68.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1849",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: thulium?",
+      "difficulty": "HARD",
+      "explanation": "The element thulium has the symbol Tm and atomic number 69.",
+      "options": [
+        {
+          "text": "Tm",
+          "isCorrect": true
+        },
+        {
+          "text": "V",
+          "isCorrect": false
+        },
+        {
+          "text": "B",
+          "isCorrect": false
+        },
+        {
+          "text": "Fe",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1853",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: thulium?",
+      "difficulty": "HARD",
+      "explanation": "The element thulium has the symbol Tm and atomic number 69.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "69",
+          "isCorrect": true
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "68",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1853",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: ytterbium?",
+      "difficulty": "HARD",
+      "explanation": "The element ytterbium has the symbol Yb and atomic number 70.",
+      "options": [
+        {
+          "text": "Yb",
+          "isCorrect": true
+        },
+        {
+          "text": "Bh",
+          "isCorrect": false
+        },
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Nb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1855",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: ytterbium?",
+      "difficulty": "HARD",
+      "explanation": "The element ytterbium has the symbol Yb and atomic number 70.",
+      "options": [
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": true
+        },
+        {
+          "text": "66",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1855",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: lutetium?",
+      "difficulty": "HARD",
+      "explanation": "The element lutetium has the symbol Lu and atomic number 71.",
+      "options": [
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Xe",
+          "isCorrect": false
+        },
+        {
+          "text": "Pd",
+          "isCorrect": false
+        },
+        {
+          "text": "Lu",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1857",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: lutetium?",
+      "difficulty": "HARD",
+      "explanation": "The element lutetium has the symbol Lu and atomic number 71.",
+      "options": [
+        {
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "text": "71",
+          "isCorrect": true
+        },
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "67",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1857",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: hafnium?",
+      "difficulty": "HARD",
+      "explanation": "The element hafnium has the symbol Hf and atomic number 72.",
+      "options": [
+        {
+          "text": "Hf",
+          "isCorrect": true
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Sg",
+          "isCorrect": false
+        },
+        {
+          "text": "La",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1119",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: hafnium?",
+      "difficulty": "HARD",
+      "explanation": "The element hafnium has the symbol Hf and atomic number 72.",
+      "options": [
+        {
+          "text": "69",
+          "isCorrect": false
+        },
+        {
+          "text": "76",
+          "isCorrect": false
+        },
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1119",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: tantalum?",
+      "difficulty": "HARD",
+      "explanation": "The element tantalum has the symbol Ta and atomic number 73.",
+      "options": [
+        {
+          "text": "Tb",
+          "isCorrect": false
+        },
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Ta",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1123",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: tantalum?",
+      "difficulty": "HARD",
+      "explanation": "The element tantalum has the symbol Ta and atomic number 73.",
+      "options": [
+        {
+          "text": "71",
+          "isCorrect": false
+        },
+        {
+          "text": "73",
+          "isCorrect": true
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1123",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: tungsten?",
+      "difficulty": "HARD",
+      "explanation": "The element tungsten has the symbol W and atomic number 74.",
+      "options": [
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Ir",
+          "isCorrect": false
+        },
+        {
+          "text": "W",
+          "isCorrect": true
+        },
+        {
+          "text": "Os",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q743",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: tungsten?",
+      "difficulty": "HARD",
+      "explanation": "The element tungsten has the symbol W and atomic number 74.",
+      "options": [
+        {
+          "text": "75",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "70",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q743",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: rhenium?",
+      "difficulty": "HARD",
+      "explanation": "The element rhenium has the symbol Re and atomic number 75.",
+      "options": [
+        {
+          "text": "In",
+          "isCorrect": false
+        },
+        {
+          "text": "Re",
+          "isCorrect": true
+        },
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "Bh",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q737",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: rhenium?",
+      "difficulty": "HARD",
+      "explanation": "The element rhenium has the symbol Re and atomic number 75.",
+      "options": [
+        {
+          "text": "76",
+          "isCorrect": false
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "78",
+          "isCorrect": false
+        },
+        {
+          "text": "75",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q737",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: osmium?",
+      "difficulty": "HARD",
+      "explanation": "The element osmium has the symbol Os and atomic number 76.",
+      "options": [
+        {
+          "text": "Cm",
+          "isCorrect": false
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "Os",
+          "isCorrect": true
+        },
+        {
+          "text": "Tc",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q751",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: osmium?",
+      "difficulty": "HARD",
+      "explanation": "The element osmium has the symbol Os and atomic number 76.",
+      "options": [
+        {
+          "text": "76",
+          "isCorrect": true
+        },
+        {
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": false
+        },
+        {
+          "text": "75",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q751",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: iridium?",
+      "difficulty": "HARD",
+      "explanation": "The element iridium has the symbol Ir and atomic number 77.",
+      "options": [
+        {
+          "text": "Ir",
+          "isCorrect": true
+        },
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "He",
+          "isCorrect": false
+        },
+        {
+          "text": "In",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q877",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: iridium?",
+      "difficulty": "HARD",
+      "explanation": "The element iridium has the symbol Ir and atomic number 77.",
+      "options": [
+        {
+          "text": "76",
+          "isCorrect": false
+        },
+        {
+          "text": "82",
+          "isCorrect": false
+        },
+        {
+          "text": "73",
+          "isCorrect": false
+        },
+        {
+          "text": "77",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q877",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: platinum?",
+      "difficulty": "HARD",
+      "explanation": "The element platinum has the symbol Pt and atomic number 78.",
+      "options": [
+        {
+          "text": "S",
+          "isCorrect": false
+        },
+        {
+          "text": "Og",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": true
+        },
+        {
+          "text": "Tm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q880",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: platinum?",
+      "difficulty": "HARD",
+      "explanation": "The element platinum has the symbol Pt and atomic number 78.",
+      "options": [
+        {
+          "text": "78",
+          "isCorrect": true
+        },
+        {
+          "text": "75",
+          "isCorrect": false
+        },
+        {
+          "text": "81",
+          "isCorrect": false
+        },
+        {
+          "text": "82",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q880",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: gold?",
+      "difficulty": "EASY",
+      "explanation": "The element gold has the symbol Au and atomic number 79.",
+      "options": [
+        {
+          "text": "Au",
+          "isCorrect": true
+        },
+        {
+          "text": "Nb",
+          "isCorrect": false
+        },
+        {
+          "text": "Ar",
+          "isCorrect": false
+        },
+        {
+          "text": "Cs",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q897",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: gold?",
+      "difficulty": "HARD",
+      "explanation": "The element gold has the symbol Au and atomic number 79.",
+      "options": [
+        {
+          "text": "75",
+          "isCorrect": false
+        },
+        {
+          "text": "74",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "79",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q897",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: mercury?",
+      "difficulty": "EASY",
+      "explanation": "The element mercury has the symbol Hg and atomic number 80.",
+      "options": [
+        {
+          "text": "Hg",
+          "isCorrect": true
+        },
+        {
+          "text": "Og",
+          "isCorrect": false
+        },
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Fr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q925",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: mercury?",
+      "difficulty": "HARD",
+      "explanation": "The element mercury has the symbol Hg and atomic number 80.",
+      "options": [
+        {
+          "text": "80",
+          "isCorrect": true
+        },
+        {
+          "text": "83",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q925",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: thallium?",
+      "difficulty": "HARD",
+      "explanation": "The element thallium has the symbol Tl and atomic number 81.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Tl",
+          "isCorrect": true
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        },
+        {
+          "text": "Pb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q932",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: thallium?",
+      "difficulty": "HARD",
+      "explanation": "The element thallium has the symbol Tl and atomic number 81.",
+      "options": [
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "81",
+          "isCorrect": true
+        },
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "83",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q932",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: lead?",
+      "difficulty": "EASY",
+      "explanation": "The element lead has the symbol Pb and atomic number 82.",
+      "options": [
+        {
+          "text": "Xe",
+          "isCorrect": false
+        },
+        {
+          "text": "Pb",
+          "isCorrect": true
+        },
+        {
+          "text": "Ts",
+          "isCorrect": false
+        },
+        {
+          "text": "Hf",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q708",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: lead?",
+      "difficulty": "HARD",
+      "explanation": "The element lead has the symbol Pb and atomic number 82.",
+      "options": [
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "79",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        },
+        {
+          "text": "82",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q708",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: bismuth?",
+      "difficulty": "HARD",
+      "explanation": "The element bismuth has the symbol Bi and atomic number 83.",
+      "options": [
+        {
+          "text": "P",
+          "isCorrect": false
+        },
+        {
+          "text": "B",
+          "isCorrect": false
+        },
+        {
+          "text": "Bi",
+          "isCorrect": true
+        },
+        {
+          "text": "Br",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q942",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: bismuth?",
+      "difficulty": "HARD",
+      "explanation": "The element bismuth has the symbol Bi and atomic number 83.",
+      "options": [
+        {
+          "text": "83",
+          "isCorrect": true
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "79",
+          "isCorrect": false
+        },
+        {
+          "text": "80",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q942",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: polonium?",
+      "difficulty": "HARD",
+      "explanation": "The element polonium has the symbol Po and atomic number 84.",
+      "options": [
+        {
+          "text": "Po",
+          "isCorrect": true
+        },
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Fl",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q979",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: polonium?",
+      "difficulty": "HARD",
+      "explanation": "The element polonium has the symbol Po and atomic number 84.",
+      "options": [
+        {
+          "text": "81",
+          "isCorrect": false
+        },
+        {
+          "text": "83",
+          "isCorrect": false
+        },
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q979",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: astatine?",
+      "difficulty": "HARD",
+      "explanation": "The element astatine has the symbol At and atomic number 85.",
+      "options": [
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "At",
+          "isCorrect": true
+        },
+        {
+          "text": "Eu",
+          "isCorrect": false
+        },
+        {
+          "text": "Ho",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q999",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: astatine?",
+      "difficulty": "HARD",
+      "explanation": "The element astatine has the symbol At and atomic number 85.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": true
+        },
+        {
+          "text": "88",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q999",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: radon?",
+      "difficulty": "HARD",
+      "explanation": "The element radon has the symbol Rn and atomic number 86.",
+      "options": [
+        {
+          "text": "Rn",
+          "isCorrect": true
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Y",
+          "isCorrect": false
+        },
+        {
+          "text": "Hf",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1133",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: radon?",
+      "difficulty": "HARD",
+      "explanation": "The element radon has the symbol Rn and atomic number 86.",
+      "options": [
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "81",
+          "isCorrect": false
+        },
+        {
+          "text": "90",
+          "isCorrect": false
+        },
+        {
+          "text": "86",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1133",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: francium?",
+      "difficulty": "HARD",
+      "explanation": "The element francium has the symbol Fr and atomic number 87.",
+      "options": [
+        {
+          "text": "Fr",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": false
+        },
+        {
+          "text": "Cm",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q671",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: francium?",
+      "difficulty": "HARD",
+      "explanation": "The element francium has the symbol Fr and atomic number 87.",
+      "options": [
+        {
+          "text": "87",
+          "isCorrect": true
+        },
+        {
+          "text": "90",
+          "isCorrect": false
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "92",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q671",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: radium?",
+      "difficulty": "HARD",
+      "explanation": "The element radium has the symbol Ra and atomic number 88.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ra",
+          "isCorrect": true
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "U",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1128",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: radium?",
+      "difficulty": "HARD",
+      "explanation": "The element radium has the symbol Ra and atomic number 88.",
+      "options": [
+        {
+          "text": "88",
+          "isCorrect": true
+        },
+        {
+          "text": "84",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        },
+        {
+          "text": "92",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1128",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: actinium?",
+      "difficulty": "HARD",
+      "explanation": "The element actinium has the symbol Ac and atomic number 89.",
+      "options": [
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ac",
+          "isCorrect": true
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1121",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: actinium?",
+      "difficulty": "HARD",
+      "explanation": "The element actinium has the symbol Ac and atomic number 89.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": true
+        },
+        {
+          "text": "88",
+          "isCorrect": false
+        },
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "85",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1121",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: thorium?",
+      "difficulty": "HARD",
+      "explanation": "The element thorium has the symbol Th and atomic number 90.",
+      "options": [
+        {
+          "text": "Cd",
+          "isCorrect": false
+        },
+        {
+          "text": "Th",
+          "isCorrect": true
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        },
+        {
+          "text": "Nd",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1115",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: thorium?",
+      "difficulty": "HARD",
+      "explanation": "The element thorium has the symbol Th and atomic number 90.",
+      "options": [
+        {
+          "text": "91",
+          "isCorrect": false
+        },
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "90",
+          "isCorrect": true
+        },
+        {
+          "text": "89",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1115",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: protactinium?",
+      "difficulty": "HARD",
+      "explanation": "The element protactinium has the symbol Pa and atomic number 91.",
+      "options": [
+        {
+          "text": "Pm",
+          "isCorrect": false
+        },
+        {
+          "text": "Se",
+          "isCorrect": false
+        },
+        {
+          "text": "Pa",
+          "isCorrect": true
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1109",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: protactinium?",
+      "difficulty": "HARD",
+      "explanation": "The element protactinium has the symbol Pa and atomic number 91.",
+      "options": [
+        {
+          "text": "86",
+          "isCorrect": false
+        },
+        {
+          "text": "94",
+          "isCorrect": false
+        },
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "91",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1109",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: uranium?",
+      "difficulty": "HARD",
+      "explanation": "The element uranium has the symbol U and atomic number 92.",
+      "options": [
+        {
+          "text": "U",
+          "isCorrect": true
+        },
+        {
+          "text": "Md",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        },
+        {
+          "text": "Sb",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1098",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: uranium?",
+      "difficulty": "HARD",
+      "explanation": "The element uranium has the symbol U and atomic number 92.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "87",
+          "isCorrect": false
+        },
+        {
+          "text": "92",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1098",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: neptunium?",
+      "difficulty": "HARD",
+      "explanation": "The element neptunium has the symbol Np and atomic number 93.",
+      "options": [
+        {
+          "text": "Np",
+          "isCorrect": true
+        },
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Li",
+          "isCorrect": false
+        },
+        {
+          "text": "Pa",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1105",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: neptunium?",
+      "difficulty": "HARD",
+      "explanation": "The element neptunium has the symbol Np and atomic number 93.",
+      "options": [
+        {
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "text": "94",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "93",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1105",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: plutonium?",
+      "difficulty": "HARD",
+      "explanation": "The element plutonium has the symbol Pu and atomic number 94.",
+      "options": [
+        {
+          "text": "Tm",
+          "isCorrect": false
+        },
+        {
+          "text": "Pu",
+          "isCorrect": true
+        },
+        {
+          "text": "Cf",
+          "isCorrect": false
+        },
+        {
+          "text": "Dy",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1102",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: plutonium?",
+      "difficulty": "HARD",
+      "explanation": "The element plutonium has the symbol Pu and atomic number 94.",
+      "options": [
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "95",
+          "isCorrect": false
+        },
+        {
+          "text": "94",
+          "isCorrect": true
+        },
+        {
+          "text": "98",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1102",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: americium?",
+      "difficulty": "HARD",
+      "explanation": "The element americium has the symbol Am and atomic number 95.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": false
+        },
+        {
+          "text": "Am",
+          "isCorrect": true
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1872",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: americium?",
+      "difficulty": "HARD",
+      "explanation": "The element americium has the symbol Am and atomic number 95.",
+      "options": [
+        {
+          "text": "90",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "95",
+          "isCorrect": true
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1872",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: curium?",
+      "difficulty": "HARD",
+      "explanation": "The element curium has the symbol Cm and atomic number 96.",
+      "options": [
+        {
+          "text": "Cm",
+          "isCorrect": true
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ho",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1876",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: curium?",
+      "difficulty": "HARD",
+      "explanation": "The element curium has the symbol Cm and atomic number 96.",
+      "options": [
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "98",
+          "isCorrect": false
+        },
+        {
+          "text": "96",
+          "isCorrect": true
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1876",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: berkelium?",
+      "difficulty": "HARD",
+      "explanation": "The element berkelium has the symbol Bk and atomic number 97.",
+      "options": [
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Bk",
+          "isCorrect": true
+        },
+        {
+          "text": "Mg",
+          "isCorrect": false
+        },
+        {
+          "text": "Ru",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1882",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: berkelium?",
+      "difficulty": "HARD",
+      "explanation": "The element berkelium has the symbol Bk and atomic number 97.",
+      "options": [
+        {
+          "text": "93",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": true
+        },
+        {
+          "text": "95",
+          "isCorrect": false
+        },
+        {
+          "text": "98",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1882",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: californium?",
+      "difficulty": "HARD",
+      "explanation": "The element californium has the symbol Cf and atomic number 98.",
+      "options": [
+        {
+          "text": "Cf",
+          "isCorrect": true
+        },
+        {
+          "text": "Cl",
+          "isCorrect": false
+        },
+        {
+          "text": "Sm",
+          "isCorrect": false
+        },
+        {
+          "text": "Cn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1888",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: californium?",
+      "difficulty": "HARD",
+      "explanation": "The element californium has the symbol Cf and atomic number 98.",
+      "options": [
+        {
+          "text": "95",
+          "isCorrect": false
+        },
+        {
+          "text": "98",
+          "isCorrect": true
+        },
+        {
+          "text": "99",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1888",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: einsteinium?",
+      "difficulty": "HARD",
+      "explanation": "The element einsteinium has the symbol Es and atomic number 99.",
+      "options": [
+        {
+          "text": "Ds",
+          "isCorrect": false
+        },
+        {
+          "text": "Xe",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        },
+        {
+          "text": "Es",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1892",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: einsteinium?",
+      "difficulty": "HARD",
+      "explanation": "The element einsteinium has the symbol Es and atomic number 99.",
+      "options": [
+        {
+          "text": "102",
+          "isCorrect": false
+        },
+        {
+          "text": "99",
+          "isCorrect": true
+        },
+        {
+          "text": "96",
+          "isCorrect": false
+        },
+        {
+          "text": "103",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1892",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: fermium?",
+      "difficulty": "HARD",
+      "explanation": "The element fermium has the symbol Fm and atomic number 100.",
+      "options": [
+        {
+          "text": "Fm",
+          "isCorrect": true
+        },
+        {
+          "text": "Ac",
+          "isCorrect": false
+        },
+        {
+          "text": "Pm",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1896",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: fermium?",
+      "difficulty": "HARD",
+      "explanation": "The element fermium has the symbol Fm and atomic number 100.",
+      "options": [
+        {
+          "text": "98",
+          "isCorrect": false
+        },
+        {
+          "text": "100",
+          "isCorrect": true
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "103",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1896",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: mendelevium?",
+      "difficulty": "HARD",
+      "explanation": "The element mendelevium has the symbol Md and atomic number 101.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "Md",
+          "isCorrect": true
+        },
+        {
+          "text": "Ge",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1898",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: mendelevium?",
+      "difficulty": "HARD",
+      "explanation": "The element mendelevium has the symbol Md and atomic number 101.",
+      "options": [
+        {
+          "text": "101",
+          "isCorrect": true
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1898",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: nobelium?",
+      "difficulty": "HARD",
+      "explanation": "The element nobelium has the symbol No and atomic number 102.",
+      "options": [
+        {
+          "text": "La",
+          "isCorrect": false
+        },
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "Ts",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1901",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: nobelium?",
+      "difficulty": "HARD",
+      "explanation": "The element nobelium has the symbol No and atomic number 102.",
+      "options": [
+        {
+          "text": "101",
+          "isCorrect": false
+        },
+        {
+          "text": "102",
+          "isCorrect": true
+        },
+        {
+          "text": "97",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1901",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: lawrencium?",
+      "difficulty": "HARD",
+      "explanation": "The element lawrencium has the symbol Lr and atomic number 103.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": true
+        },
+        {
+          "text": "Mn",
+          "isCorrect": false
+        },
+        {
+          "text": "Gd",
+          "isCorrect": false
+        },
+        {
+          "text": "No",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1905",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: lawrencium?",
+      "difficulty": "HARD",
+      "explanation": "The element lawrencium has the symbol Lr and atomic number 103.",
+      "options": [
+        {
+          "text": "103",
+          "isCorrect": true
+        },
+        {
+          "text": "104",
+          "isCorrect": false
+        },
+        {
+          "text": "100",
+          "isCorrect": false
+        },
+        {
+          "text": "99",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1905",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: rutherfordium?",
+      "difficulty": "HARD",
+      "explanation": "The element rutherfordium has the symbol Rf and atomic number 104.",
+      "options": [
+        {
+          "text": "Np",
+          "isCorrect": false
+        },
+        {
+          "text": "Rf",
+          "isCorrect": true
+        },
+        {
+          "text": "Sr",
+          "isCorrect": false
+        },
+        {
+          "text": "Na",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1226",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: rutherfordium?",
+      "difficulty": "HARD",
+      "explanation": "The element rutherfordium has the symbol Rf and atomic number 104.",
+      "options": [
+        {
+          "text": "101",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "104",
+          "isCorrect": true
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1226",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: dubnium?",
+      "difficulty": "HARD",
+      "explanation": "The element dubnium has the symbol Db and atomic number 105.",
+      "options": [
+        {
+          "text": "Al",
+          "isCorrect": false
+        },
+        {
+          "text": "Ni",
+          "isCorrect": false
+        },
+        {
+          "text": "Db",
+          "isCorrect": true
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1232",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: dubnium?",
+      "difficulty": "HARD",
+      "explanation": "The element dubnium has the symbol Db and atomic number 105.",
+      "options": [
+        {
+          "text": "109",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "105",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1232",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: seaborgium?",
+      "difficulty": "HARD",
+      "explanation": "The element seaborgium has the symbol Sg and atomic number 106.",
+      "options": [
+        {
+          "text": "H",
+          "isCorrect": false
+        },
+        {
+          "text": "Mt",
+          "isCorrect": false
+        },
+        {
+          "text": "Sg",
+          "isCorrect": true
+        },
+        {
+          "text": "Cd",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1234",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: seaborgium?",
+      "difficulty": "HARD",
+      "explanation": "The element seaborgium has the symbol Sg and atomic number 106.",
+      "options": [
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "110",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        },
+        {
+          "text": "106",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1234",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: bohrium?",
+      "difficulty": "HARD",
+      "explanation": "The element bohrium has the symbol Bh and atomic number 107.",
+      "options": [
+        {
+          "text": "U",
+          "isCorrect": false
+        },
+        {
+          "text": "Bh",
+          "isCorrect": true
+        },
+        {
+          "text": "Rb",
+          "isCorrect": false
+        },
+        {
+          "text": "O",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1249",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: bohrium?",
+      "difficulty": "HARD",
+      "explanation": "The element bohrium has the symbol Bh and atomic number 107.",
+      "options": [
+        {
+          "text": "102",
+          "isCorrect": false
+        },
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1249",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: hassium?",
+      "difficulty": "HARD",
+      "explanation": "The element hassium has the symbol Hs and atomic number 108.",
+      "options": [
+        {
+          "text": "U",
+          "isCorrect": false
+        },
+        {
+          "text": "Ho",
+          "isCorrect": false
+        },
+        {
+          "text": "Hs",
+          "isCorrect": true
+        },
+        {
+          "text": "Er",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1252",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: hassium?",
+      "difficulty": "HARD",
+      "explanation": "The element hassium has the symbol Hs and atomic number 108.",
+      "options": [
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": true
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "107",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1252",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: meitnerium?",
+      "difficulty": "HARD",
+      "explanation": "The element meitnerium has the symbol Mt and atomic number 109.",
+      "options": [
+        {
+          "text": "Po",
+          "isCorrect": false
+        },
+        {
+          "text": "Dy",
+          "isCorrect": false
+        },
+        {
+          "text": "Mt",
+          "isCorrect": true
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1258",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: meitnerium?",
+      "difficulty": "HARD",
+      "explanation": "The element meitnerium has the symbol Mt and atomic number 109.",
+      "options": [
+        {
+          "text": "104",
+          "isCorrect": false
+        },
+        {
+          "text": "105",
+          "isCorrect": false
+        },
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "109",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1258",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: darmstadtium?",
+      "difficulty": "HARD",
+      "explanation": "The element darmstadtium has the symbol Ds and atomic number 110.",
+      "options": [
+        {
+          "text": "Ds",
+          "isCorrect": true
+        },
+        {
+          "text": "Ti",
+          "isCorrect": false
+        },
+        {
+          "text": "Y",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1266",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: darmstadtium?",
+      "difficulty": "HARD",
+      "explanation": "The element darmstadtium has the symbol Ds and atomic number 110.",
+      "options": [
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "110",
+          "isCorrect": true
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1266",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: roentgenium?",
+      "difficulty": "HARD",
+      "explanation": "The element roentgenium has the symbol Rg and atomic number 111.",
+      "options": [
+        {
+          "text": "Ho",
+          "isCorrect": false
+        },
+        {
+          "text": "Og",
+          "isCorrect": false
+        },
+        {
+          "text": "Ba",
+          "isCorrect": false
+        },
+        {
+          "text": "Rg",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1272",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: roentgenium?",
+      "difficulty": "HARD",
+      "explanation": "The element roentgenium has the symbol Rg and atomic number 111.",
+      "options": [
+        {
+          "text": "111",
+          "isCorrect": true
+        },
+        {
+          "text": "106",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": false
+        },
+        {
+          "text": "113",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1272",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: copernicium?",
+      "difficulty": "HARD",
+      "explanation": "The element copernicium has the symbol Cn and atomic number 112.",
+      "options": [
+        {
+          "text": "Lr",
+          "isCorrect": false
+        },
+        {
+          "text": "Ga",
+          "isCorrect": false
+        },
+        {
+          "text": "Kr",
+          "isCorrect": false
+        },
+        {
+          "text": "Cn",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1278",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: copernicium?",
+      "difficulty": "HARD",
+      "explanation": "The element copernicium has the symbol Cn and atomic number 112.",
+      "options": [
+        {
+          "text": "112",
+          "isCorrect": true
+        },
+        {
+          "text": "116",
+          "isCorrect": false
+        },
+        {
+          "text": "115",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1278",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: nihonium?",
+      "difficulty": "HARD",
+      "explanation": "The element nihonium has the symbol Nh and atomic number 113.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": true
+        },
+        {
+          "text": "Ta",
+          "isCorrect": false
+        },
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "I",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1301",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: nihonium?",
+      "difficulty": "HARD",
+      "explanation": "The element nihonium has the symbol Nh and atomic number 113.",
+      "options": [
+        {
+          "text": "117",
+          "isCorrect": false
+        },
+        {
+          "text": "113",
+          "isCorrect": true
+        },
+        {
+          "text": "112",
+          "isCorrect": false
+        },
+        {
+          "text": "109",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1301",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: flerovium?",
+      "difficulty": "HARD",
+      "explanation": "The element flerovium has the symbol Fl and atomic number 114.",
+      "options": [
+        {
+          "text": "Tc",
+          "isCorrect": false
+        },
+        {
+          "text": "Si",
+          "isCorrect": false
+        },
+        {
+          "text": "Co",
+          "isCorrect": false
+        },
+        {
+          "text": "Fl",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1302",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: flerovium?",
+      "difficulty": "HARD",
+      "explanation": "The element flerovium has the symbol Fl and atomic number 114.",
+      "options": [
+        {
+          "text": "118",
+          "isCorrect": false
+        },
+        {
+          "text": "113",
+          "isCorrect": false
+        },
+        {
+          "text": "112",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1302",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: moscovium?",
+      "difficulty": "HARD",
+      "explanation": "The element moscovium has the symbol Mc and atomic number 115.",
+      "options": [
+        {
+          "text": "Sb",
+          "isCorrect": false
+        },
+        {
+          "text": "Bh",
+          "isCorrect": false
+        },
+        {
+          "text": "Mc",
+          "isCorrect": true
+        },
+        {
+          "text": "Lu",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1303",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: moscovium?",
+      "difficulty": "HARD",
+      "explanation": "The element moscovium has the symbol Mc and atomic number 115.",
+      "options": [
+        {
+          "text": "112",
+          "isCorrect": false
+        },
+        {
+          "text": "115",
+          "isCorrect": true
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "117",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1303",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: livermorium?",
+      "difficulty": "HARD",
+      "explanation": "The element livermorium has the symbol Lv and atomic number 116.",
+      "options": [
+        {
+          "text": "Mo",
+          "isCorrect": false
+        },
+        {
+          "text": "Lv",
+          "isCorrect": true
+        },
+        {
+          "text": "Na",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1304",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: livermorium?",
+      "difficulty": "HARD",
+      "explanation": "The element livermorium has the symbol Lv and atomic number 116.",
+      "options": [
+        {
+          "text": "115",
+          "isCorrect": false
+        },
+        {
+          "text": "116",
+          "isCorrect": true
+        },
+        {
+          "text": "111",
+          "isCorrect": false
+        },
+        {
+          "text": "108",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1304",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: tennessine?",
+      "difficulty": "HARD",
+      "explanation": "The element tennessine has the symbol Ts and atomic number 117.",
+      "options": [
+        {
+          "text": "Nh",
+          "isCorrect": false
+        },
+        {
+          "text": "Mc",
+          "isCorrect": false
+        },
+        {
+          "text": "Bk",
+          "isCorrect": false
+        },
+        {
+          "text": "Ts",
+          "isCorrect": true
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1306",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: tennessine?",
+      "difficulty": "HARD",
+      "explanation": "The element tennessine has the symbol Ts and atomic number 117.",
+      "options": [
+        {
+          "text": "117",
+          "isCorrect": true
+        },
+        {
+          "text": "109",
+          "isCorrect": false
+        },
+        {
+          "text": "114",
+          "isCorrect": false
+        },
+        {
+          "text": "110",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1306",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the chemical symbol of this element: oganesson?",
+      "difficulty": "HARD",
+      "explanation": "The element oganesson has the symbol Og and atomic number 118.",
+      "options": [
+        {
+          "text": "At",
+          "isCorrect": false
+        },
+        {
+          "text": "Og",
+          "isCorrect": true
+        },
+        {
+          "text": "Pr",
+          "isCorrect": false
+        },
+        {
+          "text": "Zn",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1307",
+        "property": "P246",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    },
+    {
+      "text": "What is the atomic number of this element: oganesson?",
+      "difficulty": "HARD",
+      "explanation": "The element oganesson has the symbol Og and atomic number 118.",
+      "options": [
+        {
+          "text": "110",
+          "isCorrect": false
+        },
+        {
+          "text": "116",
+          "isCorrect": false
+        },
+        {
+          "text": "118",
+          "isCorrect": true
+        },
+        {
+          "text": "109",
+          "isCorrect": false
+        }
+      ],
+      "metadata": {
+        "provider": "Wikidata",
+        "license": "CC0-1.0",
+        "entity": "http://www.wikidata.org/entity/Q1307",
+        "property": "P1086",
+        "retrievedAt": "2026-11-29T10:34:52.348078+00:00"
+      }
+    }
+  ]
+}

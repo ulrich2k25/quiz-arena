@@ -1,0 +1,697 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "history",
+  "questions": [
+    {
+      "text": "En quelle année le mur de Berlin est-il tombé ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : 1989.",
+      "options": [
+        {
+          "text": "1995",
+          "isCorrect": false
+        },
+        {
+          "text": "1991",
+          "isCorrect": false
+        },
+        {
+          "text": "1985",
+          "isCorrect": false
+        },
+        {
+          "text": "1989",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En quelle année a commencé la Première Guerre mondiale ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : 1914.",
+      "options": [
+        {
+          "text": "1918",
+          "isCorrect": false
+        },
+        {
+          "text": "1939",
+          "isCorrect": false
+        },
+        {
+          "text": "1914",
+          "isCorrect": true
+        },
+        {
+          "text": "1905",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année a commencé la Seconde Guerre mondiale en Europe ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : 1939.",
+      "options": [
+        {
+          "text": "1918",
+          "isCorrect": false
+        },
+        {
+          "text": "1939",
+          "isCorrect": true
+        },
+        {
+          "text": "1945",
+          "isCorrect": false
+        },
+        {
+          "text": "1933",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année Apollo 11 a-t-elle aluni ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : 1969.",
+      "options": [
+        {
+          "text": "1981",
+          "isCorrect": false
+        },
+        {
+          "text": "1969",
+          "isCorrect": true
+        },
+        {
+          "text": "1972",
+          "isCorrect": false
+        },
+        {
+          "text": "1961",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la Révolution française a-t-elle commencé ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : 1789.",
+      "options": [
+        {
+          "text": "1815",
+          "isCorrect": false
+        },
+        {
+          "text": "1848",
+          "isCorrect": false
+        },
+        {
+          "text": "1776",
+          "isCorrect": false
+        },
+        {
+          "text": "1789",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qui est devenu président de l'Afrique du Sud en 1994 ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : Nelson Mandela.",
+      "options": [
+        {
+          "text": "Thabo Mbeki",
+          "isCorrect": false
+        },
+        {
+          "text": "Desmond Tutu",
+          "isCorrect": false
+        },
+        {
+          "text": "Kofi Annan",
+          "isCorrect": false
+        },
+        {
+          "text": "Nelson Mandela",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel navigateur a dirigé l'expédition espagnole arrivée aux Caraïbes en 1492 ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : Christophe Colomb.",
+      "options": [
+        {
+          "text": "James Cook",
+          "isCorrect": false
+        },
+        {
+          "text": "Marco Polo",
+          "isCorrect": false
+        },
+        {
+          "text": "Vasco da Gama",
+          "isCorrect": false
+        },
+        {
+          "text": "Christophe Colomb",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qui était le premier président des États-Unis ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : George Washington.",
+      "options": [
+        {
+          "text": "Abraham Lincoln",
+          "isCorrect": false
+        },
+        {
+          "text": "John Adams",
+          "isCorrect": false
+        },
+        {
+          "text": "Thomas Jefferson",
+          "isCorrect": false
+        },
+        {
+          "text": "George Washington",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qui a découvert la pénicilline en 1928 ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : Alexander Fleming.",
+      "options": [
+        {
+          "text": "Alexander Fleming",
+          "isCorrect": true
+        },
+        {
+          "text": "Edward Jenner",
+          "isCorrect": false
+        },
+        {
+          "text": "Robert Koch",
+          "isCorrect": false
+        },
+        {
+          "text": "Louis Pasteur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année l'Allemagne a-t-elle été réunifiée ?",
+      "difficulty": "EASY",
+      "explanation": "Le fait historique recherché correspond à : 1990.",
+      "options": [
+        {
+          "text": "1991",
+          "isCorrect": false
+        },
+        {
+          "text": "1989",
+          "isCorrect": false
+        },
+        {
+          "text": "1993",
+          "isCorrect": false
+        },
+        {
+          "text": "1990",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En quelle année Constantinople a-t-elle été conquise par les Ottomans ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : 1453.",
+      "options": [
+        {
+          "text": "1492",
+          "isCorrect": false
+        },
+        {
+          "text": "1204",
+          "isCorrect": false
+        },
+        {
+          "text": "1453",
+          "isCorrect": true
+        },
+        {
+          "text": "1517",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la Magna Carta a-t-elle été scellée ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : 1215.",
+      "options": [
+        {
+          "text": "1066",
+          "isCorrect": false
+        },
+        {
+          "text": "1215",
+          "isCorrect": true
+        },
+        {
+          "text": "1314",
+          "isCorrect": false
+        },
+        {
+          "text": "1415",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année Haïti a-t-elle proclamé son indépendance ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : 1804.",
+      "options": [
+        {
+          "text": "1804",
+          "isCorrect": true
+        },
+        {
+          "text": "1776",
+          "isCorrect": false
+        },
+        {
+          "text": "1821",
+          "isCorrect": false
+        },
+        {
+          "text": "1848",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année le Ghana est-il devenu indépendant ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : 1957.",
+      "options": [
+        {
+          "text": "1945",
+          "isCorrect": false
+        },
+        {
+          "text": "1970",
+          "isCorrect": false
+        },
+        {
+          "text": "1963",
+          "isCorrect": false
+        },
+        {
+          "text": "1957",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Qui était le premier chancelier de la République fédérale d'Allemagne ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : Konrad Adenauer.",
+      "options": [
+        {
+          "text": "Helmut Schmidt",
+          "isCorrect": false
+        },
+        {
+          "text": "Willy Brandt",
+          "isCorrect": false
+        },
+        {
+          "text": "Ludwig Erhard",
+          "isCorrect": false
+        },
+        {
+          "text": "Konrad Adenauer",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel souverain de l'Empire du Mali a effectué un célèbre pèlerinage à La Mecque en 1324 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : Mansa Musa.",
+      "options": [
+        {
+          "text": "Sonni Ali",
+          "isCorrect": false
+        },
+        {
+          "text": "Mansa Musa",
+          "isCorrect": true
+        },
+        {
+          "text": "Askia Muhammad",
+          "isCorrect": false
+        },
+        {
+          "text": "Sundiata Keita",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année l'Organisation des Nations unies a-t-elle été fondée ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : 1945.",
+      "options": [
+        {
+          "text": "1919",
+          "isCorrect": false
+        },
+        {
+          "text": "1950",
+          "isCorrect": false
+        },
+        {
+          "text": "1960",
+          "isCorrect": false
+        },
+        {
+          "text": "1945",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la restauration de Meiji a-t-elle commencé au Japon ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : 1868.",
+      "options": [
+        {
+          "text": "1890",
+          "isCorrect": false
+        },
+        {
+          "text": "1868",
+          "isCorrect": true
+        },
+        {
+          "text": "1848",
+          "isCorrect": false
+        },
+        {
+          "text": "1905",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année le Cameroun sous administration française est-il devenu indépendant ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : 1960.",
+      "options": [
+        {
+          "text": "1960",
+          "isCorrect": true
+        },
+        {
+          "text": "1957",
+          "isCorrect": false
+        },
+        {
+          "text": "1961",
+          "isCorrect": false
+        },
+        {
+          "text": "1965",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel navigateur portugais est arrivé à Calicut en 1498 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le fait historique recherché correspond à : Vasco da Gama.",
+      "options": [
+        {
+          "text": "Fernão de Magalhães",
+          "isCorrect": false
+        },
+        {
+          "text": "Vasco da Gama",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro Álvares Cabral",
+          "isCorrect": false
+        },
+        {
+          "text": "Bartolomeu Dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la bataille de Hastings a-t-elle eu lieu ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1066.",
+      "options": [
+        {
+          "text": "1215",
+          "isCorrect": false
+        },
+        {
+          "text": "1086",
+          "isCorrect": false
+        },
+        {
+          "text": "1016",
+          "isCorrect": false
+        },
+        {
+          "text": "1066",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la paix de Westphalie a-t-elle été conclue ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1648.",
+      "options": [
+        {
+          "text": "1713",
+          "isCorrect": false
+        },
+        {
+          "text": "1688",
+          "isCorrect": false
+        },
+        {
+          "text": "1648",
+          "isCorrect": true
+        },
+        {
+          "text": "1618",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la bataille d'Adoua a-t-elle eu lieu en Éthiopie ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1896.",
+      "options": [
+        {
+          "text": "1896",
+          "isCorrect": true
+        },
+        {
+          "text": "1885",
+          "isCorrect": false
+        },
+        {
+          "text": "1901",
+          "isCorrect": false
+        },
+        {
+          "text": "1911",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année s'est tenue la conférence de Bandung ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1955.",
+      "options": [
+        {
+          "text": "1961",
+          "isCorrect": false
+        },
+        {
+          "text": "1949",
+          "isCorrect": false
+        },
+        {
+          "text": "1955",
+          "isCorrect": true
+        },
+        {
+          "text": "1973",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année a été signé le traité de Tordesillas ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1494.",
+      "options": [
+        {
+          "text": "1500",
+          "isCorrect": false
+        },
+        {
+          "text": "1494",
+          "isCorrect": true
+        },
+        {
+          "text": "1519",
+          "isCorrect": false
+        },
+        {
+          "text": "1488",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la dynastie Ming a-t-elle été fondée en Chine ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1368.",
+      "options": [
+        {
+          "text": "1405",
+          "isCorrect": false
+        },
+        {
+          "text": "1368",
+          "isCorrect": true
+        },
+        {
+          "text": "1644",
+          "isCorrect": false
+        },
+        {
+          "text": "1271",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel souverain a fondé l'Empire moghol en 1526 ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : Babur.",
+      "options": [
+        {
+          "text": "Babur",
+          "isCorrect": true
+        },
+        {
+          "text": "Akbar",
+          "isCorrect": false
+        },
+        {
+          "text": "Humayun",
+          "isCorrect": false
+        },
+        {
+          "text": "Aurangzeb",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année le Brésil a-t-il proclamé son indépendance ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1822.",
+      "options": [
+        {
+          "text": "1889",
+          "isCorrect": false
+        },
+        {
+          "text": "1822",
+          "isCorrect": true
+        },
+        {
+          "text": "1831",
+          "isCorrect": false
+        },
+        {
+          "text": "1808",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année la conférence de Bretton Woods a-t-elle eu lieu ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 1944.",
+      "options": [
+        {
+          "text": "1947",
+          "isCorrect": false
+        },
+        {
+          "text": "1944",
+          "isCorrect": true
+        },
+        {
+          "text": "1951",
+          "isCorrect": false
+        },
+        {
+          "text": "1939",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année l'empereur Auguste est-il mort ?",
+      "difficulty": "HARD",
+      "explanation": "Le fait historique recherché correspond à : 14.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": true
+        },
+        {
+          "text": "37",
+          "isCorrect": false
+        },
+        {
+          "text": "27",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

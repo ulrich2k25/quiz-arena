@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "amazing-facts",
+  "questions": [
+    {
+      "text": "What shape is each of the six faces of a cube?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Square.",
+      "options": [
+        {
+          "text": "Square",
+          "isCorrect": true
+        },
+        {
+          "text": "Pentagon",
+          "isCorrect": false
+        },
+        {
+          "text": "Circle",
+          "isCorrect": false
+        },
+        {
+          "text": "Triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many minutes are in a 24-hour day?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 1440.",
+      "options": [
+        {
+          "text": "1200",
+          "isCorrect": false
+        },
+        {
+          "text": "1440",
+          "isCorrect": true
+        },
+        {
+          "text": "2400",
+          "isCorrect": false
+        },
+        {
+          "text": "1400",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which Roman numeral represents 50?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is L.",
+      "options": [
+        {
+          "text": "C",
+          "isCorrect": false
+        },
+        {
+          "text": "X",
+          "isCorrect": false
+        },
+        {
+          "text": "D",
+          "isCorrect": false
+        },
+        {
+          "text": "L",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which metal is liquid at 20 degrees Celsius?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Mercury.",
+      "options": [
+        {
+          "text": "Gold",
+          "isCorrect": false
+        },
+        {
+          "text": "Copper",
+          "isCorrect": false
+        },
+        {
+          "text": "Iron",
+          "isCorrect": false
+        },
+        {
+          "text": "Mercury",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "How many seconds are in one hour?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 3600.",
+      "options": [
+        {
+          "text": "600",
+          "isCorrect": false
+        },
+        {
+          "text": "1800",
+          "isCorrect": false
+        },
+        {
+          "text": "6000",
+          "isCorrect": false
+        },
+        {
+          "text": "3600",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "On which planet does the sidereal rotation period exceed the orbital period?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Venus.",
+      "options": [
+        {
+          "text": "Venus",
+          "isCorrect": true
+        },
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Neptune",
+          "isCorrect": false
+        },
+        {
+          "text": "Jupiter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which material is a crystalline form of carbon?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Diamond.",
+      "options": [
+        {
+          "text": "Salt",
+          "isCorrect": false
+        },
+        {
+          "text": "Diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Gypsum",
+          "isCorrect": false
+        },
+        {
+          "text": "Quartz",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many bones does a typical adult human skeleton have?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is 206.",
+      "options": [
+        {
+          "text": "226",
+          "isCorrect": false
+        },
+        {
+          "text": "206",
+          "isCorrect": true
+        },
+        {
+          "text": "186",
+          "isCorrect": false
+        },
+        {
+          "text": "246",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which planet has the Great Red Spot?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Jupiter.",
+      "options": [
+        {
+          "text": "Jupiter",
+          "isCorrect": true
+        },
+        {
+          "text": "Mercury",
+          "isCorrect": false
+        },
+        {
+          "text": "Uranus",
+          "isCorrect": false
+        },
+        {
+          "text": "Saturn",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which unit is exactly 1000 metres?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Kilometre.",
+      "options": [
+        {
+          "text": "Mile",
+          "isCorrect": false
+        },
+        {
+          "text": "Hectometre",
+          "isCorrect": false
+        },
+        {
+          "text": "Kilometre",
+          "isCorrect": true
+        },
+        {
+          "text": "Decametre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is light produced by a living organism called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Bioluminescence.",
+      "options": [
+        {
+          "text": "Bioluminescence",
+          "isCorrect": true
+        },
+        {
+          "text": "Diffraction",
+          "isCorrect": false
+        },
+        {
+          "text": "Photosynthesis",
+          "isCorrect": false
+        },
+        {
+          "text": "Refraction",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the point of Earth's orbit closest to the Sun called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Perihelion.",
+      "options": [
+        {
+          "text": "Nadir",
+          "isCorrect": false
+        },
+        {
+          "text": "Aphelion",
+          "isCorrect": false
+        },
+        {
+          "text": "Perihelion",
+          "isCorrect": true
+        },
+        {
+          "text": "Zenith",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is a year containing 366 days called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Leap year.",
+      "options": [
+        {
+          "text": "Common year",
+          "isCorrect": false
+        },
+        {
+          "text": "Decade",
+          "isCorrect": false
+        },
+        {
+          "text": "Leap year",
+          "isCorrect": true
+        },
+        {
+          "text": "Lunar year",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which phenomenon primarily explains the blue colour of a clear sky?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Rayleigh scattering.",
+      "options": [
+        {
+          "text": "Doppler effect",
+          "isCorrect": false
+        },
+        {
+          "text": "Rayleigh scattering",
+          "isCorrect": true
+        },
+        {
+          "text": "Photoelectric effect",
+          "isCorrect": false
+        },
+        {
+          "text": "Magnetic induction",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which instrument measures atmospheric pressure?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Barometer.",
+      "options": [
+        {
+          "text": "Anemometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Hygrometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Barometer",
+          "isCorrect": true
+        },
+        {
+          "text": "Chronometer",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

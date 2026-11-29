@@ -1,0 +1,697 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "logic",
+  "questions": [
+    {
+      "text": "Quel nombre complète la suite : 2, 5, 8, 11, ... ?",
+      "difficulty": "EASY",
+      "explanation": "On ajoute 3 à chaque terme.",
+      "options": [
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel nombre complète la suite : 4, 9, 14, 19, ... ?",
+      "difficulty": "EASY",
+      "explanation": "On ajoute 5 à chaque terme.",
+      "options": [
+        {
+          "text": "26",
+          "isCorrect": false
+        },
+        {
+          "text": "29",
+          "isCorrect": false
+        },
+        {
+          "text": "24",
+          "isCorrect": true
+        },
+        {
+          "text": "23",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel nombre complète la suite : 10, 14, 18, 22, ... ?",
+      "difficulty": "EASY",
+      "explanation": "On ajoute 4 à chaque terme.",
+      "options": [
+        {
+          "text": "25",
+          "isCorrect": false
+        },
+        {
+          "text": "26",
+          "isCorrect": true
+        },
+        {
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel nombre complète la suite : 3, 10, 17, 24, ... ?",
+      "difficulty": "EASY",
+      "explanation": "On ajoute 7 à chaque terme.",
+      "options": [
+        {
+          "text": "38",
+          "isCorrect": false
+        },
+        {
+          "text": "31",
+          "isCorrect": true
+        },
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "30",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel nombre complète la suite : 12, 18, 24, 30, ... ?",
+      "difficulty": "EASY",
+      "explanation": "On ajoute 6 à chaque terme.",
+      "options": [
+        {
+          "text": "38",
+          "isCorrect": false
+        },
+        {
+          "text": "42",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de chaussures contient un ensemble de 3 paires ?",
+      "difficulty": "EASY",
+      "explanation": "Chaque paire contient deux chaussures : 3 × 2 = 6.",
+      "options": [
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de chaussures contient un ensemble de 6 paires ?",
+      "difficulty": "EASY",
+      "explanation": "Chaque paire contient deux chaussures : 6 × 2 = 12.",
+      "options": [
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de chaussures contient un ensemble de 8 paires ?",
+      "difficulty": "EASY",
+      "explanation": "Chaque paire contient deux chaussures : 8 × 2 = 16.",
+      "options": [
+        {
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de chaussures contient un ensemble de 11 paires ?",
+      "difficulty": "EASY",
+      "explanation": "Chaque paire contient deux chaussures : 11 × 2 = 22.",
+      "options": [
+        {
+          "text": "22",
+          "isCorrect": true
+        },
+        {
+          "text": "26",
+          "isCorrect": false
+        },
+        {
+          "text": "23",
+          "isCorrect": false
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de chaussures contient un ensemble de 15 paires ?",
+      "difficulty": "EASY",
+      "explanation": "Chaque paire contient deux chaussures : 15 × 2 = 30.",
+      "options": [
+        {
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": false
+        },
+        {
+          "text": "30",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel est le prochain terme de cette suite : 2, 6, 18, 54, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Chaque terme est multiplié par 3.",
+      "options": [
+        {
+          "text": "159",
+          "isCorrect": false
+        },
+        {
+          "text": "165",
+          "isCorrect": false
+        },
+        {
+          "text": "162",
+          "isCorrect": true
+        },
+        {
+          "text": "324",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel est le prochain terme de cette suite : 3, 6, 12, 24, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Chaque terme est multiplié par 2.",
+      "options": [
+        {
+          "text": "46",
+          "isCorrect": false
+        },
+        {
+          "text": "48",
+          "isCorrect": true
+        },
+        {
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "text": "96",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel est le prochain terme de cette suite : 5, 10, 20, 40, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Chaque terme est multiplié par 2.",
+      "options": [
+        {
+          "text": "80",
+          "isCorrect": true
+        },
+        {
+          "text": "78",
+          "isCorrect": false
+        },
+        {
+          "text": "82",
+          "isCorrect": false
+        },
+        {
+          "text": "160",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel est le prochain terme de cette suite : 1, 4, 16, 64, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Chaque terme est multiplié par 4.",
+      "options": [
+        {
+          "text": "252",
+          "isCorrect": false
+        },
+        {
+          "text": "512",
+          "isCorrect": false
+        },
+        {
+          "text": "260",
+          "isCorrect": false
+        },
+        {
+          "text": "256",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel est le prochain terme de cette suite : 4, 12, 36, 108, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Chaque terme est multiplié par 3.",
+      "options": [
+        {
+          "text": "648",
+          "isCorrect": false
+        },
+        {
+          "text": "321",
+          "isCorrect": false
+        },
+        {
+          "text": "327",
+          "isCorrect": false
+        },
+        {
+          "text": "324",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle valeur poursuit cette suite : 1, 3, 7, 13, 21, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Les écarts successifs sont 2, 4, 6, 8 puis 10.",
+      "options": [
+        {
+          "text": "33",
+          "isCorrect": false
+        },
+        {
+          "text": "31",
+          "isCorrect": true
+        },
+        {
+          "text": "29",
+          "isCorrect": false
+        },
+        {
+          "text": "35",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle valeur poursuit cette suite : 4, 6, 10, 16, 24, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Les écarts successifs sont 2, 4, 6, 8 puis 10.",
+      "options": [
+        {
+          "text": "32",
+          "isCorrect": false
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "38",
+          "isCorrect": false
+        },
+        {
+          "text": "34",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle valeur poursuit cette suite : 8, 10, 14, 20, 28, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Les écarts successifs sont 2, 4, 6, 8 puis 10.",
+      "options": [
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "38",
+          "isCorrect": true
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "42",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle valeur poursuit cette suite : 12, 14, 18, 24, 32, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Les écarts successifs sont 2, 4, 6, 8 puis 10.",
+      "options": [
+        {
+          "text": "42",
+          "isCorrect": true
+        },
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "44",
+          "isCorrect": false
+        },
+        {
+          "text": "46",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle valeur poursuit cette suite : 20, 22, 26, 32, 40, ... ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Les écarts successifs sont 2, 4, 6, 8 puis 10.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "50",
+          "isCorrect": true
+        },
+        {
+          "text": "48",
+          "isCorrect": false
+        },
+        {
+          "text": "52",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "5 personnes se serrent chacune la main une seule fois. Combien de poignées de main au total ?",
+      "difficulty": "HARD",
+      "explanation": "Chaque paire est comptée une fois : 5 × 4 / 2 = 10.",
+      "options": [
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "6 personnes se serrent chacune la main une seule fois. Combien de poignées de main au total ?",
+      "difficulty": "HARD",
+      "explanation": "Chaque paire est comptée une fois : 6 × 5 / 2 = 15.",
+      "options": [
+        {
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "text": "15",
+          "isCorrect": true
+        },
+        {
+          "text": "14",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "7 personnes se serrent chacune la main une seule fois. Combien de poignées de main au total ?",
+      "difficulty": "HARD",
+      "explanation": "Chaque paire est comptée une fois : 7 × 6 / 2 = 21.",
+      "options": [
+        {
+          "text": "21",
+          "isCorrect": true
+        },
+        {
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "text": "23",
+          "isCorrect": false
+        },
+        {
+          "text": "42",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "8 personnes se serrent chacune la main une seule fois. Combien de poignées de main au total ?",
+      "difficulty": "HARD",
+      "explanation": "Chaque paire est comptée une fois : 8 × 7 / 2 = 28.",
+      "options": [
+        {
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "text": "28",
+          "isCorrect": true
+        },
+        {
+          "text": "56",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "10 personnes se serrent chacune la main une seule fois. Combien de poignées de main au total ?",
+      "difficulty": "HARD",
+      "explanation": "Chaque paire est comptée une fois : 10 × 9 / 2 = 45.",
+      "options": [
+        {
+          "text": "47",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": true
+        },
+        {
+          "text": "90",
+          "isCorrect": false
+        },
+        {
+          "text": "44",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de rectangles alignés sur les lignes, carrés inclus, contient une grille de 2 × 3 cases ?",
+      "difficulty": "HARD",
+      "explanation": "On choisit deux lignes verticales et deux horizontales : 18 possibilités.",
+      "options": [
+        {
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "text": "18",
+          "isCorrect": true
+        },
+        {
+          "text": "36",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de rectangles alignés sur les lignes, carrés inclus, contient une grille de 3 × 4 cases ?",
+      "difficulty": "HARD",
+      "explanation": "On choisit deux lignes verticales et deux horizontales : 60 possibilités.",
+      "options": [
+        {
+          "text": "60",
+          "isCorrect": true
+        },
+        {
+          "text": "57",
+          "isCorrect": false
+        },
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "120",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de rectangles alignés sur les lignes, carrés inclus, contient une grille de 4 × 4 cases ?",
+      "difficulty": "HARD",
+      "explanation": "On choisit deux lignes verticales et deux horizontales : 100 possibilités.",
+      "options": [
+        {
+          "text": "200",
+          "isCorrect": false
+        },
+        {
+          "text": "100",
+          "isCorrect": true
+        },
+        {
+          "text": "104",
+          "isCorrect": false
+        },
+        {
+          "text": "96",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de rectangles alignés sur les lignes, carrés inclus, contient une grille de 3 × 5 cases ?",
+      "difficulty": "HARD",
+      "explanation": "On choisit deux lignes verticales et deux horizontales : 90 possibilités.",
+      "options": [
+        {
+          "text": "95",
+          "isCorrect": false
+        },
+        {
+          "text": "90",
+          "isCorrect": true
+        },
+        {
+          "text": "180",
+          "isCorrect": false
+        },
+        {
+          "text": "87",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de rectangles alignés sur les lignes, carrés inclus, contient une grille de 4 × 5 cases ?",
+      "difficulty": "HARD",
+      "explanation": "On choisit deux lignes verticales et deux horizontales : 150 possibilités.",
+      "options": [
+        {
+          "text": "300",
+          "isCorrect": false
+        },
+        {
+          "text": "150",
+          "isCorrect": true
+        },
+        {
+          "text": "155",
+          "isCorrect": false
+        },
+        {
+          "text": "146",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

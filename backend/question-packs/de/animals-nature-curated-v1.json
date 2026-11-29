@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "animals-nature",
+  "questions": [
+    {
+      "text": "Wie viele Beine hat eine typische ausgewachsene Spinne?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 8.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Tier ist das größte lebende Säugetier?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Blauwal.",
+      "options": [
+        {
+          "text": "Afrikanischer Elefant",
+          "isCorrect": false
+        },
+        {
+          "text": "Orca",
+          "isCorrect": false
+        },
+        {
+          "text": "Giraffe",
+          "isCorrect": false
+        },
+        {
+          "text": "Blauwal",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Tier produziert die in der traditionellen Seidenzucht verwendete Seide?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Seidenraupe.",
+      "options": [
+        {
+          "text": "Ameise",
+          "isCorrect": false
+        },
+        {
+          "text": "Seidenraupe",
+          "isCorrect": true
+        },
+        {
+          "text": "Biene",
+          "isCorrect": false
+        },
+        {
+          "text": "Heuschrecke",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Zu welcher Tiergruppe gehören Frösche?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Amphibien.",
+      "options": [
+        {
+          "text": "Amphibien",
+          "isCorrect": true
+        },
+        {
+          "text": "Reptilien",
+          "isCorrect": false
+        },
+        {
+          "text": "Säugetiere",
+          "isCorrect": false
+        },
+        {
+          "text": "Vögel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Beine hat ein ausgewachsenes Insekt normalerweise?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 6.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Herzen hat ein Oktopus?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 3.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welcher lebende Vogel ist am größten in Bezug auf seine Körperhöhe?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Strauß.",
+      "options": [
+        {
+          "text": "Kaiserpinguin",
+          "isCorrect": false
+        },
+        {
+          "text": "Kasuar",
+          "isCorrect": false
+        },
+        {
+          "text": "Strauß",
+          "isCorrect": true
+        },
+        {
+          "text": "Emu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Farbstoff verleiht Blättern hauptsächlich ihre grüne Farbe?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Chlorophyll.",
+      "options": [
+        {
+          "text": "Chlorophyll",
+          "isCorrect": true
+        },
+        {
+          "text": "Melanin",
+          "isCorrect": false
+        },
+        {
+          "text": "Hämoglobin",
+          "isCorrect": false
+        },
+        {
+          "text": "Keratin",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Zu welcher Tiergruppe gehören Delfine?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Säugetiere.",
+      "options": [
+        {
+          "text": "Reptilien",
+          "isCorrect": false
+        },
+        {
+          "text": "Fische",
+          "isCorrect": false
+        },
+        {
+          "text": "Säugetiere",
+          "isCorrect": true
+        },
+        {
+          "text": "Amphibien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches australische Säugetier besitzt einen Schnabel und legt Eier?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Schnabeltier.",
+      "options": [
+        {
+          "text": "Wombat",
+          "isCorrect": false
+        },
+        {
+          "text": "Schnabeltier",
+          "isCorrect": true
+        },
+        {
+          "text": "Känguru",
+          "isCorrect": false
+        },
+        {
+          "text": "Koala",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Zu welcher Säugetierordnung gehören Fledermäuse?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Fledertiere.",
+      "options": [
+        {
+          "text": "Nagetiere",
+          "isCorrect": false
+        },
+        {
+          "text": "Fledertiere",
+          "isCorrect": true
+        },
+        {
+          "text": "Raubtiere",
+          "isCorrect": false
+        },
+        {
+          "text": "Primaten",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Zu welcher biologischen Gattung gehören Löwen und Tiger?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Panthera.",
+      "options": [
+        {
+          "text": "Panthera",
+          "isCorrect": true
+        },
+        {
+          "text": "Felis",
+          "isCorrect": false
+        },
+        {
+          "text": "Canis",
+          "isCorrect": false
+        },
+        {
+          "text": "Lynx",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Aus welchem Stoff bestehen die Stacheln von Stachelschweinen hauptsächlich?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Keratin.",
+      "options": [
+        {
+          "text": "Stärke",
+          "isCorrect": false
+        },
+        {
+          "text": "Keratin",
+          "isCorrect": true
+        },
+        {
+          "text": "Chitin",
+          "isCorrect": false
+        },
+        {
+          "text": "Zellulose",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie bezeichnet man Tiere, die hauptsächlich in der Morgen- und Abenddämmerung aktiv sind?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Dämmerungsaktiv.",
+      "options": [
+        {
+          "text": "Nachtaktiv",
+          "isCorrect": false
+        },
+        {
+          "text": "Dämmerungsaktiv",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquatisch",
+          "isCorrect": false
+        },
+        {
+          "text": "Tagaktiv",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt die Gruppe der eierlegenden Säugetiere?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Kloakentiere.",
+      "options": [
+        {
+          "text": "Wale",
+          "isCorrect": false
+        },
+        {
+          "text": "Kloakentiere",
+          "isCorrect": true
+        },
+        {
+          "text": "Primaten",
+          "isCorrect": false
+        },
+        {
+          "text": "Beuteltiere",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

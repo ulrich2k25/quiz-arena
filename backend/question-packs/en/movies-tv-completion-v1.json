@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "movies-tv",
+  "questions": [
+    {
+      "text": "Which main character is a young lion in The Lion King from 1994?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Simba.",
+      "options": [
+        {
+          "text": "Dumbo",
+          "isCorrect": false
+        },
+        {
+          "text": "Simba",
+          "isCorrect": true
+        },
+        {
+          "text": "Nemo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bambi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What kind of animal is Nemo in Finding Nemo?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Clownfish.",
+      "options": [
+        {
+          "text": "Shark",
+          "isCorrect": false
+        },
+        {
+          "text": "Dolphin",
+          "isCorrect": false
+        },
+        {
+          "text": "Clownfish",
+          "isCorrect": true
+        },
+        {
+          "text": "Turtle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the snowman's name in Frozen?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Olaf.",
+      "options": [
+        {
+          "text": "Sven",
+          "isCorrect": false
+        },
+        {
+          "text": "Olaf",
+          "isCorrect": true
+        },
+        {
+          "text": "Hans",
+          "isCorrect": false
+        },
+        {
+          "text": "Kristoff",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which superhero usually uses a round shield decorated with a star?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Captain America.",
+      "options": [
+        {
+          "text": "Superman",
+          "isCorrect": false
+        },
+        {
+          "text": "Spider-Man",
+          "isCorrect": false
+        },
+        {
+          "text": "Batman",
+          "isCorrect": false
+        },
+        {
+          "text": "Captain America",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "What is the toy cowboy's name in Toy Story?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer is Woody.",
+      "options": [
+        {
+          "text": "Andy",
+          "isCorrect": false
+        },
+        {
+          "text": "Rex",
+          "isCorrect": false
+        },
+        {
+          "text": "Woody",
+          "isCorrect": true
+        },
+        {
+          "text": "Buzz",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "society-cultures",
+  "questions": [
+    {
+      "text": "How many days are in a Gregorian calendar week?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is 7.",
+      "options": [
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": true
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which language is predominantly spoken in Brazil?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Portuguese.",
+      "options": [
+        {
+          "text": "French",
+          "isCorrect": false
+        },
+        {
+          "text": "Spanish",
+          "isCorrect": false
+        },
+        {
+          "text": "Italian",
+          "isCorrect": false
+        },
+        {
+          "text": "Portuguese",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which country is associated with the tradition of origami?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Japan.",
+      "options": [
+        {
+          "text": "Canada",
+          "isCorrect": false
+        },
+        {
+          "text": "Japan",
+          "isCorrect": true
+        },
+        {
+          "text": "Egypt",
+          "isCorrect": false
+        },
+        {
+          "text": "Mexico",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which city hosts the famous Bavarian Oktoberfest?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Munich.",
+      "options": [
+        {
+          "text": "Munich",
+          "isCorrect": true
+        },
+        {
+          "text": "Berlin",
+          "isCorrect": false
+        },
+        {
+          "text": "Hamburg",
+          "isCorrect": false
+        },
+        {
+          "text": "Cologne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which day follows December 31 in the Gregorian calendar?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is January 1.",
+      "options": [
+        {
+          "text": "January 1",
+          "isCorrect": true
+        },
+        {
+          "text": "December 30",
+          "isCorrect": false
+        },
+        {
+          "text": "January 2",
+          "isCorrect": false
+        },
+        {
+          "text": "February 1",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which tactile writing system uses raised dots?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Braille.",
+      "options": [
+        {
+          "text": "Latin",
+          "isCorrect": false
+        },
+        {
+          "text": "Cyrillic",
+          "isCorrect": false
+        },
+        {
+          "text": "Morse",
+          "isCorrect": false
+        },
+        {
+          "text": "Braille",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which country is particularly associated with flamenco?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Spain.",
+      "options": [
+        {
+          "text": "Poland",
+          "isCorrect": false
+        },
+        {
+          "text": "Greece",
+          "isCorrect": false
+        },
+        {
+          "text": "Spain",
+          "isCorrect": true
+        },
+        {
+          "text": "Ireland",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "How many official languages does the United Nations have?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is 6.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which UN organization focuses on education and culture?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is UNESCO.",
+      "options": [
+        {
+          "text": "NATO",
+          "isCorrect": false
+        },
+        {
+          "text": "IMF",
+          "isCorrect": false
+        },
+        {
+          "text": "WTO",
+          "isCorrect": false
+        },
+        {
+          "text": "UNESCO",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which country is associated with the traditional garment called kimono?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Japan.",
+      "options": [
+        {
+          "text": "India",
+          "isCorrect": false
+        },
+        {
+          "text": "Japan",
+          "isCorrect": true
+        },
+        {
+          "text": "Norway",
+          "isCorrect": false
+        },
+        {
+          "text": "Morocco",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Who created the constructed language Esperanto?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is L. L. Zamenhof.",
+      "options": [
+        {
+          "text": "L. L. Zamenhof",
+          "isCorrect": true
+        },
+        {
+          "text": "Louis Braille",
+          "isCorrect": false
+        },
+        {
+          "text": "Ferdinand de Saussure",
+          "isCorrect": false
+        },
+        {
+          "text": "Noam Chomsky",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the scientific study of society and social relationships called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Sociology.",
+      "options": [
+        {
+          "text": "Botany",
+          "isCorrect": false
+        },
+        {
+          "text": "Astronomy",
+          "isCorrect": false
+        },
+        {
+          "text": "Sociology",
+          "isCorrect": true
+        },
+        {
+          "text": "Geology",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the study of coins and medals called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Numismatics.",
+      "options": [
+        {
+          "text": "Palaeography",
+          "isCorrect": false
+        },
+        {
+          "text": "Numismatics",
+          "isCorrect": true
+        },
+        {
+          "text": "Philately",
+          "isCorrect": false
+        },
+        {
+          "text": "Heraldry",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the collection and study of postage stamps called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Philately.",
+      "options": [
+        {
+          "text": "Philately",
+          "isCorrect": true
+        },
+        {
+          "text": "Cartography",
+          "isCorrect": false
+        },
+        {
+          "text": "Ethnology",
+          "isCorrect": false
+        },
+        {
+          "text": "Numismatics",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the study of the origins and development of words called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Etymology.",
+      "options": [
+        {
+          "text": "Syntax",
+          "isCorrect": false
+        },
+        {
+          "text": "Phonetics",
+          "isCorrect": false
+        },
+        {
+          "text": "Etymology",
+          "isCorrect": true
+        },
+        {
+          "text": "Calligraphy",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

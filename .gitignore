@@ -26,3 +26,9 @@ skills-lock.json
 
 # Generated backend Prisma client
 /backend/src/generated/prisma/
+
+# Local generation caches
+/backend/data/wikidata/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "animals-nature",
+  "questions": [
+    {
+      "text": "Combien de pattes possède une araignée adulte typique ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 8.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel animal est le plus grand mammifère vivant ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Baleine bleue.",
+      "options": [
+        {
+          "text": "Éléphant d'Afrique",
+          "isCorrect": false
+        },
+        {
+          "text": "Orque",
+          "isCorrect": false
+        },
+        {
+          "text": "Girafe",
+          "isCorrect": false
+        },
+        {
+          "text": "Baleine bleue",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel animal produit naturellement la soie utilisée dans la sériciculture traditionnelle ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Ver à soie.",
+      "options": [
+        {
+          "text": "Fourmi",
+          "isCorrect": false
+        },
+        {
+          "text": "Ver à soie",
+          "isCorrect": true
+        },
+        {
+          "text": "Abeille",
+          "isCorrect": false
+        },
+        {
+          "text": "Criquet",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel groupe d'animaux comprend les grenouilles ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Amphibiens.",
+      "options": [
+        {
+          "text": "Amphibiens",
+          "isCorrect": true
+        },
+        {
+          "text": "Reptiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Mammifères",
+          "isCorrect": false
+        },
+        {
+          "text": "Oiseaux",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de pattes possède normalement un insecte adulte ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 6.",
+      "options": [
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de cœurs possède une pieuvre ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : 3.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel est le plus grand oiseau vivant en hauteur ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Autruche.",
+      "options": [
+        {
+          "text": "Manchot empereur",
+          "isCorrect": false
+        },
+        {
+          "text": "Casoar",
+          "isCorrect": false
+        },
+        {
+          "text": "Autruche",
+          "isCorrect": true
+        },
+        {
+          "text": "Émeu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel pigment contribue principalement à la coloration verte des feuilles ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Chlorophylle.",
+      "options": [
+        {
+          "text": "Chlorophylle",
+          "isCorrect": true
+        },
+        {
+          "text": "Mélanine",
+          "isCorrect": false
+        },
+        {
+          "text": "Hémoglobine",
+          "isCorrect": false
+        },
+        {
+          "text": "Kératine",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "À quel groupe appartiennent les dauphins ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Mammifères.",
+      "options": [
+        {
+          "text": "Reptiles",
+          "isCorrect": false
+        },
+        {
+          "text": "Poissons",
+          "isCorrect": false
+        },
+        {
+          "text": "Mammifères",
+          "isCorrect": true
+        },
+        {
+          "text": "Amphibiens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel mammifère australien possède un bec et pond des œufs ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Ornithorynque.",
+      "options": [
+        {
+          "text": "Wombat",
+          "isCorrect": false
+        },
+        {
+          "text": "Ornithorynque",
+          "isCorrect": true
+        },
+        {
+          "text": "Kangourou",
+          "isCorrect": false
+        },
+        {
+          "text": "Koala",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "À quel ordre de mammifères appartiennent les chauves-souris ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Chiroptères.",
+      "options": [
+        {
+          "text": "Rongeurs",
+          "isCorrect": false
+        },
+        {
+          "text": "Chiroptères",
+          "isCorrect": true
+        },
+        {
+          "text": "Carnivores",
+          "isCorrect": false
+        },
+        {
+          "text": "Primates",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel genre biologique comprend les lions et les tigres ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Panthera.",
+      "options": [
+        {
+          "text": "Panthera",
+          "isCorrect": true
+        },
+        {
+          "text": "Felis",
+          "isCorrect": false
+        },
+        {
+          "text": "Canis",
+          "isCorrect": false
+        },
+        {
+          "text": "Lynx",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle substance constitue principalement les aiguillons des porcs-épics ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Kératine.",
+      "options": [
+        {
+          "text": "Amidon",
+          "isCorrect": false
+        },
+        {
+          "text": "Kératine",
+          "isCorrect": true
+        },
+        {
+          "text": "Chitine",
+          "isCorrect": false
+        },
+        {
+          "text": "Cellulose",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne les animaux principalement actifs à l'aube et au crépuscule ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Crépusculaires.",
+      "options": [
+        {
+          "text": "Nocturnes",
+          "isCorrect": false
+        },
+        {
+          "text": "Crépusculaires",
+          "isCorrect": true
+        },
+        {
+          "text": "Aquatiques",
+          "isCorrect": false
+        },
+        {
+          "text": "Diurnes",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel nom désigne le groupe de mammifères qui pondent des œufs ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Monotrèmes.",
+      "options": [
+        {
+          "text": "Cétacés",
+          "isCorrect": false
+        },
+        {
+          "text": "Monotrèmes",
+          "isCorrect": true
+        },
+        {
+          "text": "Primates",
+          "isCorrect": false
+        },
+        {
+          "text": "Marsupiaux",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

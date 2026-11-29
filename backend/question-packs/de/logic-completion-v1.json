@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "logic",
+  "questions": [
+    {
+      "text": "Drei Maschinen produzieren drei Stück in drei Minuten. Wie viele Minuten brauchen sechs identische Maschinen für sechs Stück bei gleichem Tempo?",
+      "difficulty": "HARD",
+      "explanation": "Jede Maschine produziert ein Stück in drei Minuten. Sechs Maschinen produzieren somit sechs Stück in drei Minuten.",
+      "options": [
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Ein Buch und ein Stift kosten zusammen 11 Euro. Das Buch kostet 10 Euro mehr als der Stift. Wie viel kostet der Stift?",
+      "difficulty": "HARD",
+      "explanation": "Kostet der Stift x, kostet das Buch x + 10. Somit gilt 2x + 10 = 11 und x = 0,50 Euro.",
+      "options": [
+        {
+          "text": "1,50 €",
+          "isCorrect": false
+        },
+        {
+          "text": "0,50 €",
+          "isCorrect": true
+        },
+        {
+          "text": "5 €",
+          "isCorrect": false
+        },
+        {
+          "text": "1 €",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

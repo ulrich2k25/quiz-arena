@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "sports",
+  "questions": [
+    {
+      "text": "Wie viele Spieler hat eine Fußballmannschaft normalerweise beim Anstoß?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 11.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "11",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Punkte zählt ein Freiwurf beim Basketball?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 1.",
+      "options": [
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Ringe hat das olympische Symbol?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 5.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Bei welcher Sportart verwendet man einen Federball?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Badminton.",
+      "options": [
+        {
+          "text": "Golf",
+          "isCorrect": false
+        },
+        {
+          "text": "Badminton",
+          "isCorrect": true
+        },
+        {
+          "text": "Squash",
+          "isCorrect": false
+        },
+        {
+          "text": "Tennis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Auf welchem Belag wird in Wimbledon traditionell gespielt?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Rasen.",
+      "options": [
+        {
+          "text": "Beton",
+          "isCorrect": false
+        },
+        {
+          "text": "Sand",
+          "isCorrect": false
+        },
+        {
+          "text": "Sandplatz",
+          "isCorrect": false
+        },
+        {
+          "text": "Rasen",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie lang ist ein Marathon offiziell in Kilometern?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 42,195.",
+      "options": [
+        {
+          "text": "41,5",
+          "isCorrect": false
+        },
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "42,195",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Land gewann die Fußball-WM der Männer 2010?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Spanien.",
+      "options": [
+        {
+          "text": "Niederlande",
+          "isCorrect": false
+        },
+        {
+          "text": "Deutschland",
+          "isCorrect": false
+        },
+        {
+          "text": "Brasilien",
+          "isCorrect": false
+        },
+        {
+          "text": "Spanien",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Disziplinen umfasst ein Zehnkampf?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 10.",
+      "options": [
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Land war Gastgeber der Olympischen Sommerspiele 2000?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Australien.",
+      "options": [
+        {
+          "text": "Australien",
+          "isCorrect": true
+        },
+        {
+          "text": "Kanada",
+          "isCorrect": false
+        },
+        {
+          "text": "Japan",
+          "isCorrect": false
+        },
+        {
+          "text": "Griechenland",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Spieler einer Mannschaft stehen beim Hallenvolleyball auf dem Feld?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 6.",
+      "options": [
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Land gewann 1930 die erste Fußball-WM der Männer?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Uruguay.",
+      "options": [
+        {
+          "text": "Argentinien",
+          "isCorrect": false
+        },
+        {
+          "text": "Italien",
+          "isCorrect": false
+        },
+        {
+          "text": "Uruguay",
+          "isCorrect": true
+        },
+        {
+          "text": "Brasilien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In welchem Jahr fanden die ersten modernen Olympischen Spiele statt?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 1896.",
+      "options": [
+        {
+          "text": "1900",
+          "isCorrect": false
+        },
+        {
+          "text": "1896",
+          "isCorrect": true
+        },
+        {
+          "text": "1888",
+          "isCorrect": false
+        },
+        {
+          "text": "1904",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Land war Gastgeber der Olympischen Winterspiele 1994?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Norwegen.",
+      "options": [
+        {
+          "text": "Norwegen",
+          "isCorrect": true
+        },
+        {
+          "text": "Schweden",
+          "isCorrect": false
+        },
+        {
+          "text": "Österreich",
+          "isCorrect": false
+        },
+        {
+          "text": "Frankreich",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Athlet gewann 1936 in Berlin vier olympische Goldmedaillen?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Jesse Owens.",
+      "options": [
+        {
+          "text": "Carl Lewis",
+          "isCorrect": false
+        },
+        {
+          "text": "Emil Zátopek",
+          "isCorrect": false
+        },
+        {
+          "text": "Paavo Nurmi",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesse Owens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Meter misst eine Runde auf einer Standard-Leichtathletikbahn im Innenbereich der ersten Bahn?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 400.",
+      "options": [
+        {
+          "text": "500",
+          "isCorrect": false
+        },
+        {
+          "text": "350",
+          "isCorrect": false
+        },
+        {
+          "text": "450",
+          "isCorrect": false
+        },
+        {
+          "text": "400",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

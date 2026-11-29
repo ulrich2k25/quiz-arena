@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "mathematics",
+  "questions": [
+    {
+      "text": "What is the perimeter of a square with sides of 9 cm?",
+      "difficulty": "EASY",
+      "explanation": "The square's perimeter is 4 × 9 = 36 cm.",
+      "options": [
+        {
+          "text": "27 cm",
+          "isCorrect": false
+        },
+        {
+          "text": "36 cm",
+          "isCorrect": true
+        },
+        {
+          "text": "18 cm",
+          "isCorrect": false
+        },
+        {
+          "text": "81 cm",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

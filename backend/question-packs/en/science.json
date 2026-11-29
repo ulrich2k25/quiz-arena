@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "science",
+  "questions": [
+    {
+      "text": "Which planet is closest to the Sun?",
+      "difficulty": "EASY",
+      "explanation": "Mercury is the innermost planet of the Solar System.",
+      "options": [
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Mercury",
+          "isCorrect": true
+        },
+        {
+          "text": "Venus",
+          "isCorrect": false
+        },
+        {
+          "text": "Jupiter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which organ pumps blood through the human body?",
+      "difficulty": "EASY",
+      "explanation": "The heart circulates blood throughout the body.",
+      "options": [
+        {
+          "text": "Liver",
+          "isCorrect": false
+        },
+        {
+          "text": "Lung",
+          "isCorrect": false
+        },
+        {
+          "text": "Stomach",
+          "isCorrect": false
+        },
+        {
+          "text": "Heart",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which gas do plants absorb for photosynthesis?",
+      "difficulty": "EASY",
+      "explanation": "Photosynthesis uses carbon dioxide, water and light energy.",
+      "options": [
+        {
+          "text": "Hydrogen",
+          "isCorrect": false
+        },
+        {
+          "text": "Carbon dioxide",
+          "isCorrect": true
+        },
+        {
+          "text": "Helium",
+          "isCorrect": false
+        },
+        {
+          "text": "Argon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is Earth's natural satellite?",
+      "difficulty": "EASY",
+      "explanation": "The Moon is Earth's natural satellite.",
+      "options": [
+        {
+          "text": "Moon",
+          "isCorrect": true
+        },
+        {
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "text": "Sun",
+          "isCorrect": false
+        },
+        {
+          "text": "Venus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which force attracts objects towards the ground?",
+      "difficulty": "EASY",
+      "explanation": "Earth's gravity attracts objects towards its centre.",
+      "options": [
+        {
+          "text": "Surface tension",
+          "isCorrect": false
+        },
+        {
+          "text": "Gravity",
+          "isCorrect": true
+        },
+        {
+          "text": "Friction",
+          "isCorrect": false
+        },
+        {
+          "text": "Magnetism",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the chemical symbol for potassium?",
+      "difficulty": "MEDIUM",
+      "explanation": "The symbol K comes from the Latin name kalium.",
+      "options": [
+        {
+          "text": "Po",
+          "isCorrect": false
+        },
+        {
+          "text": "Pt",
+          "isCorrect": false
+        },
+        {
+          "text": "P",
+          "isCorrect": false
+        },
+        {
+          "text": "K",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which unit measures electrical resistance?",
+      "difficulty": "MEDIUM",
+      "explanation": "Electrical resistance is measured in ohms, symbol Ω.",
+      "options": [
+        {
+          "text": "Ampere",
+          "isCorrect": false
+        },
+        {
+          "text": "Watt",
+          "isCorrect": false
+        },
+        {
+          "text": "Ohm",
+          "isCorrect": true
+        },
+        {
+          "text": "Volt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which organelle primarily produces ATP during aerobic cellular respiration?",
+      "difficulty": "MEDIUM",
+      "explanation": "Mitochondria produce ATP primarily through oxidative phosphorylation.",
+      "options": [
+        {
+          "text": "Mitochondrion",
+          "isCorrect": true
+        },
+        {
+          "text": "Ribosome",
+          "isCorrect": false
+        },
+        {
+          "text": "Lysosome",
+          "isCorrect": false
+        },
+        {
+          "text": "Golgi apparatus",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which chemical element has atomic number 6?",
+      "difficulty": "MEDIUM",
+      "explanation": "A carbon atom has six protons in its nucleus.",
+      "options": [
+        {
+          "text": "Nitrogen",
+          "isCorrect": false
+        },
+        {
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "text": "Carbon",
+          "isCorrect": true
+        },
+        {
+          "text": "Boron",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which part of the eye controls pupil size?",
+      "difficulty": "MEDIUM",
+      "explanation": "Muscles in the iris regulate the diameter of the pupil.",
+      "options": [
+        {
+          "text": "Cornea",
+          "isCorrect": false
+        },
+        {
+          "text": "Iris",
+          "isCorrect": true
+        },
+        {
+          "text": "Lens",
+          "isCorrect": false
+        },
+        {
+          "text": "Retina",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which particle mediates the electromagnetic interaction?",
+      "difficulty": "HARD",
+      "explanation": "The photon is the gauge boson of the electromagnetic interaction.",
+      "options": [
+        {
+          "text": "Neutron",
+          "isCorrect": false
+        },
+        {
+          "text": "Photon",
+          "isCorrect": true
+        },
+        {
+          "text": "Z boson",
+          "isCorrect": false
+        },
+        {
+          "text": "Gluon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which enzyme synthesizes RNA from a DNA template during transcription?",
+      "difficulty": "HARD",
+      "explanation": "RNA polymerase catalyzes RNA synthesis during transcription.",
+      "options": [
+        {
+          "text": "RNA polymerase",
+          "isCorrect": true
+        },
+        {
+          "text": "DNA ligase",
+          "isCorrect": false
+        },
+        {
+          "text": "Amylase",
+          "isCorrect": false
+        },
+        {
+          "text": "Pepsin",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which law relates a blackbody's peak emission wavelength to its temperature?",
+      "difficulty": "HARD",
+      "explanation": "The peak spectral wavelength is inversely proportional to absolute temperature.",
+      "options": [
+        {
+          "text": "Hooke's law",
+          "isCorrect": false
+        },
+        {
+          "text": "Wien's displacement law",
+          "isCorrect": true
+        },
+        {
+          "text": "Faraday's law",
+          "isCorrect": false
+        },
+        {
+          "text": "Coulomb's law",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which amino acid is encoded by UGG in the standard genetic code?",
+      "difficulty": "HARD",
+      "explanation": "UGG encodes tryptophan in the standard genetic code.",
+      "options": [
+        {
+          "text": "Alanine",
+          "isCorrect": false
+        },
+        {
+          "text": "Tryptophan",
+          "isCorrect": true
+        },
+        {
+          "text": "Lysine",
+          "isCorrect": false
+        },
+        {
+          "text": "Glycine",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which SI unit measures catalytic activity?",
+      "difficulty": "HARD",
+      "explanation": "One katal corresponds to one mole converted per second.",
+      "options": [
+        {
+          "text": "Weber",
+          "isCorrect": false
+        },
+        {
+          "text": "Katal",
+          "isCorrect": true
+        },
+        {
+          "text": "Becquerel",
+          "isCorrect": false
+        },
+        {
+          "text": "Tesla",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

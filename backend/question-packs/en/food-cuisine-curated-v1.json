@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "food-cuisine",
+  "questions": [
+    {
+      "text": "Which country is sushi associated with historically?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Japan.",
+      "options": [
+        {
+          "text": "Japan",
+          "isCorrect": true
+        },
+        {
+          "text": "Mexico",
+          "isCorrect": false
+        },
+        {
+          "text": "Italy",
+          "isCorrect": false
+        },
+        {
+          "text": "Greece",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which fruit is the main ingredient in guacamole?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Avocado.",
+      "options": [
+        {
+          "text": "Banana",
+          "isCorrect": false
+        },
+        {
+          "text": "Avocado",
+          "isCorrect": true
+        },
+        {
+          "text": "Apple",
+          "isCorrect": false
+        },
+        {
+          "text": "Mango",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which grain is mainly used to make risotto?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Rice.",
+      "options": [
+        {
+          "text": "Rice",
+          "isCorrect": true
+        },
+        {
+          "text": "Barley",
+          "isCorrect": false
+        },
+        {
+          "text": "Wheat",
+          "isCorrect": false
+        },
+        {
+          "text": "Corn",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which ingredient gives chocolate its characteristic flavour?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Cocoa.",
+      "options": [
+        {
+          "text": "Vanilla",
+          "isCorrect": false
+        },
+        {
+          "text": "Coffee",
+          "isCorrect": false
+        },
+        {
+          "text": "Cocoa",
+          "isCorrect": true
+        },
+        {
+          "text": "Cinnamon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which cuisine is traditionally associated with paella?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Spanish.",
+      "options": [
+        {
+          "text": "Spanish",
+          "isCorrect": true
+        },
+        {
+          "text": "Japanese",
+          "isCorrect": false
+        },
+        {
+          "text": "German",
+          "isCorrect": false
+        },
+        {
+          "text": "Indian",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which legume is the main ingredient of traditional hummus?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Chickpea.",
+      "options": [
+        {
+          "text": "Lentil",
+          "isCorrect": false
+        },
+        {
+          "text": "Chickpea",
+          "isCorrect": true
+        },
+        {
+          "text": "Kidney bean",
+          "isCorrect": false
+        },
+        {
+          "text": "Soybean",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which ingredient is used to make tahini?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Sesame.",
+      "options": [
+        {
+          "text": "Sesame",
+          "isCorrect": true
+        },
+        {
+          "text": "Hazelnut",
+          "isCorrect": false
+        },
+        {
+          "text": "Sunflower",
+          "isCorrect": false
+        },
+        {
+          "text": "Almond",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which herb is central to pesto alla genovese?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Basil.",
+      "options": [
+        {
+          "text": "Basil",
+          "isCorrect": true
+        },
+        {
+          "text": "Thyme",
+          "isCorrect": false
+        },
+        {
+          "text": "Rosemary",
+          "isCorrect": false
+        },
+        {
+          "text": "Mint",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which cheese is traditionally used in tiramisu?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Mascarpone.",
+      "options": [
+        {
+          "text": "Gouda",
+          "isCorrect": false
+        },
+        {
+          "text": "Feta",
+          "isCorrect": false
+        },
+        {
+          "text": "Mascarpone",
+          "isCorrect": true
+        },
+        {
+          "text": "Cheddar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which root crop is used to make gari in West Africa?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Cassava.",
+      "options": [
+        {
+          "text": "Sweet potato",
+          "isCorrect": false
+        },
+        {
+          "text": "Potato",
+          "isCorrect": false
+        },
+        {
+          "text": "Yam",
+          "isCorrect": false
+        },
+        {
+          "text": "Cassava",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which part of the crocus produces saffron?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Stigmas.",
+      "options": [
+        {
+          "text": "Stigmas",
+          "isCorrect": true
+        },
+        {
+          "text": "Leaves",
+          "isCorrect": false
+        },
+        {
+          "text": "Roots",
+          "isCorrect": false
+        },
+        {
+          "text": "Seeds",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which legume is fermented to make traditional tempeh?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Soybean.",
+      "options": [
+        {
+          "text": "Soybean",
+          "isCorrect": true
+        },
+        {
+          "text": "Broad bean",
+          "isCorrect": false
+        },
+        {
+          "text": "Pea",
+          "isCorrect": false
+        },
+        {
+          "text": "Lentil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is traditional Indian clarified butter called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Ghee.",
+      "options": [
+        {
+          "text": "Ghee",
+          "isCorrect": true
+        },
+        {
+          "text": "Dashi",
+          "isCorrect": false
+        },
+        {
+          "text": "Miso",
+          "isCorrect": false
+        },
+        {
+          "text": "Tofu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which taste is associated particularly with glutamate?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Umami.",
+      "options": [
+        {
+          "text": "Umami",
+          "isCorrect": true
+        },
+        {
+          "text": "Sweet",
+          "isCorrect": false
+        },
+        {
+          "text": "Sour",
+          "isCorrect": false
+        },
+        {
+          "text": "Bitter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which grain is used to make traditional bulgur?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Wheat.",
+      "options": [
+        {
+          "text": "Rice",
+          "isCorrect": false
+        },
+        {
+          "text": "Wheat",
+          "isCorrect": true
+        },
+        {
+          "text": "Oats",
+          "isCorrect": false
+        },
+        {
+          "text": "Rye",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

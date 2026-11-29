@@ -154,10 +154,26 @@ export class GameInitializationService {
       connectedPlayers,
     );
 
+    const previousQuestions =
+      await this.prisma.gameQuestion.findMany({
+        where: {
+          roomId: room.id,
+        },
+        select: {
+          questionId: true,
+        },
+        distinct: ['questionId'],
+      });
+
+    const previouslySelectedIds = previousQuestions.map(
+      question => question.questionId,
+    );
+
     const selectedIds = await this.selection.select({
       language: room.language,
       count: room.questionCount,
       difficulty: room.difficulty,
+      preferExcludeIds: previouslySelectedIds,
       categoryIds: room.categories.map(
         category => category.categoryId,
       ),
@@ -170,6 +186,7 @@ export class GameInitializationService {
             language: room.language,
             count: 10,
             difficulty: room.difficulty,
+            preferExcludeIds: previouslySelectedIds,
             categoryIds: room.categories.map(
               category => category.categoryId,
             ),

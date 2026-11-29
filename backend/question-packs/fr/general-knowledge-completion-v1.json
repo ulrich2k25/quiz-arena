@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "general-knowledge",
+  "questions": [
+    {
+      "text": "Quel instrument indique la direction du nord magnétique ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte est : Boussole.",
+      "options": [
+        {
+          "text": "Chronomètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Boussole",
+          "isCorrect": true
+        },
+        {
+          "text": "Thermomètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Baromètre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel matériau est principalement utilisé dans la fabrication du papier traditionnel ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte est : Cellulose.",
+      "options": [
+        {
+          "text": "Cellulose",
+          "isCorrect": true
+        },
+        {
+          "text": "Acier",
+          "isCorrect": false
+        },
+        {
+          "text": "Kératine",
+          "isCorrect": false
+        },
+        {
+          "text": "Silicone",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel métier consiste à fabriquer et réparer des montres ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte est : Horloger.",
+      "options": [
+        {
+          "text": "Ébéniste",
+          "isCorrect": false
+        },
+        {
+          "text": "Architecte",
+          "isCorrect": false
+        },
+        {
+          "text": "Opticien",
+          "isCorrect": false
+        },
+        {
+          "text": "Horloger",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel appareil permet d'observer des objets très petits grâce à un grossissement ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte est : Microscope.",
+      "options": [
+        {
+          "text": "Télescope",
+          "isCorrect": false
+        },
+        {
+          "text": "Radar",
+          "isCorrect": false
+        },
+        {
+          "text": "Microscope",
+          "isCorrect": true
+        },
+        {
+          "text": "Périscope",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle discipline étudie les phénomènes météorologiques ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte est : Météorologie.",
+      "options": [
+        {
+          "text": "Archéologie",
+          "isCorrect": false
+        },
+        {
+          "text": "Anatomie",
+          "isCorrect": false
+        },
+        {
+          "text": "Géométrie",
+          "isCorrect": false
+        },
+        {
+          "text": "Météorologie",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne l'art de fabriquer des cartes géographiques ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Cartographie.",
+      "options": [
+        {
+          "text": "Cartographie",
+          "isCorrect": true
+        },
+        {
+          "text": "Typographie",
+          "isCorrect": false
+        },
+        {
+          "text": "Photographie",
+          "isCorrect": false
+        },
+        {
+          "text": "Chorégraphie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel instrument permet de mesurer la vitesse du vent ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Anémomètre.",
+      "options": [
+        {
+          "text": "Hygromètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Altimètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Anémomètre",
+          "isCorrect": true
+        },
+        {
+          "text": "Baromètre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne l'étude des inscriptions anciennes ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Épigraphie.",
+      "options": [
+        {
+          "text": "Acoustique",
+          "isCorrect": false
+        },
+        {
+          "text": "Botanique",
+          "isCorrect": false
+        },
+        {
+          "text": "Géodésie",
+          "isCorrect": false
+        },
+        {
+          "text": "Épigraphie",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel instrument optique servait traditionnellement à mesurer la hauteur des astres en navigation ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Sextant.",
+      "options": [
+        {
+          "text": "Microscope",
+          "isCorrect": false
+        },
+        {
+          "text": "Spectromètre",
+          "isCorrect": false
+        },
+        {
+          "text": "Sextant",
+          "isCorrect": true
+        },
+        {
+          "text": "Stéthoscope",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne la conservation des documents dans des conditions permettant leur préservation durable ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte est : Archivage.",
+      "options": [
+        {
+          "text": "Impression",
+          "isCorrect": false
+        },
+        {
+          "text": "Traduction",
+          "isCorrect": false
+        },
+        {
+          "text": "Publication",
+          "isCorrect": false
+        },
+        {
+          "text": "Archivage",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

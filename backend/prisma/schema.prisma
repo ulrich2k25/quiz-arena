@@ -94,6 +94,7 @@ model Question {
   updatedAt         DateTime         @updatedAt
 
   @@index([categoryId, difficulty, language, status])
+  @@index([language, status, difficulty, categoryId])
 }
 
 model AnswerOption {
@@ -169,6 +170,7 @@ model GameQuestion {
   @@unique([matchId, position])
   @@unique([matchId, questionId])
   @@index([roomId])
+  @@index([roomId, questionId])
 }
 
 model PlayerAnswer {

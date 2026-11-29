@@ -19,6 +19,11 @@ import {
 import type { Namespace, Socket } from 'socket.io';
 import { RealtimeService } from './realtime.service.js';
 
+const SOCKET_EVENT_WINDOW_MS = 10_000;
+const SOCKET_EVENT_LIMIT = 120;
+const UUID_PATTERN =
+  /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 @WebSocketGateway({
   namespace: '/game',
   cors: {
@@ -30,7 +35,7 @@ import { RealtimeService } from './realtime.service.js';
   },
   pingInterval: 25000,
   pingTimeout: 20000,
-  maxHttpBufferSize: 100000,
+  maxHttpBufferSize: 16 * 1024,
 })
 export class RealtimeGateway
   implements
@@ -54,6 +59,23 @@ export class RealtimeGateway
   afterInit(server: Namespace) {
     server.use(async (socket, next) => {
       try {
+        const origin = socket.handshake.headers.origin;
+
+        const allowedOrigins = (
+          process.env.CORS_ORIGINS ??
+          'http://localhost:3000'
+        )
+          .split(',')
+          .map(value => value.trim())
+          .filter(Boolean);
+
+        if (
+          origin !== undefined &&
+          !allowedOrigins.includes(origin)
+        ) {
+          return next(new Error('ORIGIN_NOT_ALLOWED'));
+        }
+
         const { code, token, role } = socket.handshake.auth;
 
         if (
@@ -76,6 +98,34 @@ export class RealtimeGateway
         }
 
         socket.data.participant = participant;
+
+        let windowStartedAt = Date.now();
+        let eventCount = 0;
+
+        socket.use((_packet, nextPacket) => {
+          const now = Date.now();
+
+          if (
+            now - windowStartedAt >=
+            SOCKET_EVENT_WINDOW_MS
+          ) {
+            windowStartedAt = now;
+            eventCount = 0;
+          }
+
+          eventCount++;
+
+          if (eventCount > SOCKET_EVENT_LIMIT) {
+            socket.disconnect(true);
+
+            return nextPacket(
+              new Error('SOCKET_RATE_LIMIT_EXCEEDED'),
+            );
+          }
+
+          nextPacket();
+        });
+
 
         next();
       } catch {
@@ -411,7 +461,7 @@ export class RealtimeGateway
 
     if (
       typeof gameQuestionId !== 'string' ||
-      !/^[0-9a-f-]{36}$/i.test(gameQuestionId)
+      !UUID_PATTERN.test(gameQuestionId)
     ) {
       return {
         success: false,
@@ -467,9 +517,9 @@ export class RealtimeGateway
 
     if (
       typeof gameQuestionId !== 'string' ||
-      !/^[0-9a-f-]{36}$/i.test(gameQuestionId) ||
+      !UUID_PATTERN.test(gameQuestionId) ||
       typeof optionId !== 'string' ||
-      !/^[0-9a-f-]{36}$/i.test(optionId)
+      !UUID_PATTERN.test(optionId)
     ) {
       return {
         success: false,

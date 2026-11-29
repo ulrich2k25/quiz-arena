@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "society-cultures",
+  "questions": [
+    {
+      "text": "Wie viele Tage hat eine Woche im gregorianischen Kalender?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 7.",
+      "options": [
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": true
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Sprache wird in Brasilien überwiegend gesprochen?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Portugiesisch.",
+      "options": [
+        {
+          "text": "Französisch",
+          "isCorrect": false
+        },
+        {
+          "text": "Spanisch",
+          "isCorrect": false
+        },
+        {
+          "text": "Italienisch",
+          "isCorrect": false
+        },
+        {
+          "text": "Portugiesisch",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Mit welchem Land wird Origami traditionell verbunden?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Japan.",
+      "options": [
+        {
+          "text": "Kanada",
+          "isCorrect": false
+        },
+        {
+          "text": "Japan",
+          "isCorrect": true
+        },
+        {
+          "text": "Ägypten",
+          "isCorrect": false
+        },
+        {
+          "text": "Mexiko",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In welcher Stadt findet das berühmte bayerische Oktoberfest statt?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: München.",
+      "options": [
+        {
+          "text": "München",
+          "isCorrect": true
+        },
+        {
+          "text": "Berlin",
+          "isCorrect": false
+        },
+        {
+          "text": "Hamburg",
+          "isCorrect": false
+        },
+        {
+          "text": "Köln",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Tag folgt im gregorianischen Kalender auf den 31. Dezember?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 1. Januar.",
+      "options": [
+        {
+          "text": "1. Januar",
+          "isCorrect": true
+        },
+        {
+          "text": "30. Dezember",
+          "isCorrect": false
+        },
+        {
+          "text": "2. Januar",
+          "isCorrect": false
+        },
+        {
+          "text": "1. Februar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches taktile Schriftsystem verwendet erhabene Punkte?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Braille.",
+      "options": [
+        {
+          "text": "Lateinisch",
+          "isCorrect": false
+        },
+        {
+          "text": "Kyrillisch",
+          "isCorrect": false
+        },
+        {
+          "text": "Morse",
+          "isCorrect": false
+        },
+        {
+          "text": "Braille",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Mit welchem Land wird Flamenco besonders verbunden?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Spanien.",
+      "options": [
+        {
+          "text": "Polen",
+          "isCorrect": false
+        },
+        {
+          "text": "Griechenland",
+          "isCorrect": false
+        },
+        {
+          "text": "Spanien",
+          "isCorrect": true
+        },
+        {
+          "text": "Irland",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie viele Amtssprachen haben die Vereinten Nationen?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: 6.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche UN-Organisation befasst sich unter anderem mit Bildung und Kultur?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: UNESCO.",
+      "options": [
+        {
+          "text": "NATO",
+          "isCorrect": false
+        },
+        {
+          "text": "IWF",
+          "isCorrect": false
+        },
+        {
+          "text": "WTO",
+          "isCorrect": false
+        },
+        {
+          "text": "UNESCO",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Aus welchem Land stammt das traditionelle Kleidungsstück Kimono?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Japan.",
+      "options": [
+        {
+          "text": "Indien",
+          "isCorrect": false
+        },
+        {
+          "text": "Japan",
+          "isCorrect": true
+        },
+        {
+          "text": "Norwegen",
+          "isCorrect": false
+        },
+        {
+          "text": "Marokko",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wer entwickelte die Plansprache Esperanto?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: L. L. Zamenhof.",
+      "options": [
+        {
+          "text": "L. L. Zamenhof",
+          "isCorrect": true
+        },
+        {
+          "text": "Louis Braille",
+          "isCorrect": false
+        },
+        {
+          "text": "Ferdinand de Saussure",
+          "isCorrect": false
+        },
+        {
+          "text": "Noam Chomsky",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt die wissenschaftliche Erforschung von Gesellschaften und sozialen Beziehungen?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Soziologie.",
+      "options": [
+        {
+          "text": "Botanik",
+          "isCorrect": false
+        },
+        {
+          "text": "Astronomie",
+          "isCorrect": false
+        },
+        {
+          "text": "Soziologie",
+          "isCorrect": true
+        },
+        {
+          "text": "Geologie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt die wissenschaftliche Beschäftigung mit Münzen und Medaillen?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Numismatik.",
+      "options": [
+        {
+          "text": "Paläografie",
+          "isCorrect": false
+        },
+        {
+          "text": "Numismatik",
+          "isCorrect": true
+        },
+        {
+          "text": "Philatelie",
+          "isCorrect": false
+        },
+        {
+          "text": "Heraldik",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie nennt man das Sammeln und Erforschen von Briefmarken?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Philatelie.",
+      "options": [
+        {
+          "text": "Philatelie",
+          "isCorrect": true
+        },
+        {
+          "text": "Kartografie",
+          "isCorrect": false
+        },
+        {
+          "text": "Ethnologie",
+          "isCorrect": false
+        },
+        {
+          "text": "Numismatik",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt die Erforschung der Herkunft und Entwicklung von Wörtern?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Etymologie.",
+      "options": [
+        {
+          "text": "Syntax",
+          "isCorrect": false
+        },
+        {
+          "text": "Phonetik",
+          "isCorrect": false
+        },
+        {
+          "text": "Etymologie",
+          "isCorrect": true
+        },
+        {
+          "text": "Kalligrafie",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

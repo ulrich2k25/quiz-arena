@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "logic",
+  "questions": [
+    {
+      "text": "Trois machines produisent trois objets en trois minutes. Combien de minutes faut-il à six machines identiques pour produire six objets au même rythme ?",
+      "difficulty": "HARD",
+      "explanation": "Chaque machine produit un objet en trois minutes. Six machines produisent donc six objets en trois minutes.",
+      "options": [
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Un livre et un stylo coûtent ensemble 11 euros. Le livre coûte 10 euros de plus que le stylo. Quel est le prix du stylo ?",
+      "difficulty": "HARD",
+      "explanation": "Si le stylo coûte x, le livre coûte x + 10. Ainsi 2x + 10 = 11, donc x = 0,50 euro.",
+      "options": [
+        {
+          "text": "1,50 €",
+          "isCorrect": false
+        },
+        {
+          "text": "0,50 €",
+          "isCorrect": true
+        },
+        {
+          "text": "5 €",
+          "isCorrect": false
+        },
+        {
+          "text": "1 €",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

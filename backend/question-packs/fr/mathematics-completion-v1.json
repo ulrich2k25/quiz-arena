@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "mathematics",
+  "questions": [
+    {
+      "text": "Quel est le périmètre d'un carré dont chaque côté mesure 9 cm ?",
+      "difficulty": "EASY",
+      "explanation": "Le périmètre du carré est égal à 4 × 9 = 36 cm.",
+      "options": [
+        {
+          "text": "27 cm",
+          "isCorrect": false
+        },
+        {
+          "text": "36 cm",
+          "isCorrect": true
+        },
+        {
+          "text": "18 cm",
+          "isCorrect": false
+        },
+        {
+          "text": "81 cm",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

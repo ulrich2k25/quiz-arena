@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "sports",
+  "questions": [
+    {
+      "text": "Combien de joueurs une équipe de football aligne-t-elle normalement au coup d'envoi ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 11.",
+      "options": [
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "text": "11",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de points vaut un lancer franc au basketball ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 1.",
+      "options": [
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien d'anneaux figurent sur le symbole olympique ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : 5.",
+      "options": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Dans quel sport utilise-t-on un volant ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Badminton.",
+      "options": [
+        {
+          "text": "Golf",
+          "isCorrect": false
+        },
+        {
+          "text": "Badminton",
+          "isCorrect": true
+        },
+        {
+          "text": "Squash",
+          "isCorrect": false
+        },
+        {
+          "text": "Tennis",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Sur quelle surface se joue traditionnellement Wimbledon ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Gazon.",
+      "options": [
+        {
+          "text": "Béton",
+          "isCorrect": false
+        },
+        {
+          "text": "Sable",
+          "isCorrect": false
+        },
+        {
+          "text": "Terre battue",
+          "isCorrect": false
+        },
+        {
+          "text": "Gazon",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quelle est la distance officielle d'un marathon en kilomètres ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : 42,195.",
+      "options": [
+        {
+          "text": "41,5",
+          "isCorrect": false
+        },
+        {
+          "text": "40",
+          "isCorrect": false
+        },
+        {
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "text": "42,195",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel pays a remporté la Coupe du monde masculine de football en 2010 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Espagne.",
+      "options": [
+        {
+          "text": "Pays-Bas",
+          "isCorrect": false
+        },
+        {
+          "text": "Allemagne",
+          "isCorrect": false
+        },
+        {
+          "text": "Brésil",
+          "isCorrect": false
+        },
+        {
+          "text": "Espagne",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de disciplines comporte un décathlon ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : 10.",
+      "options": [
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel pays a accueilli les Jeux olympiques d'été de 2000 ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Australie.",
+      "options": [
+        {
+          "text": "Australie",
+          "isCorrect": true
+        },
+        {
+          "text": "Canada",
+          "isCorrect": false
+        },
+        {
+          "text": "Japon",
+          "isCorrect": false
+        },
+        {
+          "text": "Grèce",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Combien de joueurs par équipe sont simultanément sur le terrain au volleyball en salle ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : 6.",
+      "options": [
+        {
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Quel pays a remporté la première Coupe du monde masculine de football en 1930 ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Uruguay.",
+      "options": [
+        {
+          "text": "Argentine",
+          "isCorrect": false
+        },
+        {
+          "text": "Italie",
+          "isCorrect": false
+        },
+        {
+          "text": "Uruguay",
+          "isCorrect": true
+        },
+        {
+          "text": "Brésil",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En quelle année se sont déroulés les premiers Jeux olympiques modernes ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : 1896.",
+      "options": [
+        {
+          "text": "1900",
+          "isCorrect": false
+        },
+        {
+          "text": "1896",
+          "isCorrect": true
+        },
+        {
+          "text": "1888",
+          "isCorrect": false
+        },
+        {
+          "text": "1904",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel pays a accueilli les Jeux olympiques d'hiver de 1994 ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Norvège.",
+      "options": [
+        {
+          "text": "Norvège",
+          "isCorrect": true
+        },
+        {
+          "text": "Suède",
+          "isCorrect": false
+        },
+        {
+          "text": "Autriche",
+          "isCorrect": false
+        },
+        {
+          "text": "France",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel athlète a remporté quatre médailles d'or aux Jeux olympiques de Berlin en 1936 ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Jesse Owens.",
+      "options": [
+        {
+          "text": "Carl Lewis",
+          "isCorrect": false
+        },
+        {
+          "text": "Emil Zátopek",
+          "isCorrect": false
+        },
+        {
+          "text": "Paavo Nurmi",
+          "isCorrect": false
+        },
+        {
+          "text": "Jesse Owens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Combien de mètres mesure un tour de piste standard en athlétisme extérieur, au couloir intérieur ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : 400.",
+      "options": [
+        {
+          "text": "500",
+          "isCorrect": false
+        },
+        {
+          "text": "350",
+          "isCorrect": false
+        },
+        {
+          "text": "450",
+          "isCorrect": false
+        },
+        {
+          "text": "400",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

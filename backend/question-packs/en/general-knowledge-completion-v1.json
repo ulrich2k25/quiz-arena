@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "general-knowledge",
+  "questions": [
+    {
+      "text": "Which instrument indicates magnetic north?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer is Compass.",
+      "options": [
+        {
+          "text": "Stopwatch",
+          "isCorrect": false
+        },
+        {
+          "text": "Compass",
+          "isCorrect": true
+        },
+        {
+          "text": "Thermometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Barometer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which material is mainly used to produce traditional paper?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer is Cellulose.",
+      "options": [
+        {
+          "text": "Cellulose",
+          "isCorrect": true
+        },
+        {
+          "text": "Steel",
+          "isCorrect": false
+        },
+        {
+          "text": "Keratin",
+          "isCorrect": false
+        },
+        {
+          "text": "Silicone",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which profession involves making and repairing watches?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer is Watchmaker.",
+      "options": [
+        {
+          "text": "Cabinetmaker",
+          "isCorrect": false
+        },
+        {
+          "text": "Architect",
+          "isCorrect": false
+        },
+        {
+          "text": "Optician",
+          "isCorrect": false
+        },
+        {
+          "text": "Watchmaker",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which device magnifies very small objects for observation?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer is Microscope.",
+      "options": [
+        {
+          "text": "Telescope",
+          "isCorrect": false
+        },
+        {
+          "text": "Radar",
+          "isCorrect": false
+        },
+        {
+          "text": "Microscope",
+          "isCorrect": true
+        },
+        {
+          "text": "Periscope",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which discipline studies weather phenomena?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer is Meteorology.",
+      "options": [
+        {
+          "text": "Archaeology",
+          "isCorrect": false
+        },
+        {
+          "text": "Anatomy",
+          "isCorrect": false
+        },
+        {
+          "text": "Geometry",
+          "isCorrect": false
+        },
+        {
+          "text": "Meteorology",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "What is the art and science of making maps called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Cartography.",
+      "options": [
+        {
+          "text": "Cartography",
+          "isCorrect": true
+        },
+        {
+          "text": "Typography",
+          "isCorrect": false
+        },
+        {
+          "text": "Photography",
+          "isCorrect": false
+        },
+        {
+          "text": "Choreography",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which instrument measures wind speed?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Anemometer.",
+      "options": [
+        {
+          "text": "Hygrometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Altimeter",
+          "isCorrect": false
+        },
+        {
+          "text": "Anemometer",
+          "isCorrect": true
+        },
+        {
+          "text": "Barometer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the study of ancient inscriptions called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Epigraphy.",
+      "options": [
+        {
+          "text": "Acoustics",
+          "isCorrect": false
+        },
+        {
+          "text": "Botany",
+          "isCorrect": false
+        },
+        {
+          "text": "Geodesy",
+          "isCorrect": false
+        },
+        {
+          "text": "Epigraphy",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which optical instrument was traditionally used to measure celestial altitude in navigation?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Sextant.",
+      "options": [
+        {
+          "text": "Microscope",
+          "isCorrect": false
+        },
+        {
+          "text": "Spectrometer",
+          "isCorrect": false
+        },
+        {
+          "text": "Sextant",
+          "isCorrect": true
+        },
+        {
+          "text": "Stethoscope",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which term describes the long-term preservation of records in archives?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer is Archiving.",
+      "options": [
+        {
+          "text": "Printing",
+          "isCorrect": false
+        },
+        {
+          "text": "Translation",
+          "isCorrect": false
+        },
+        {
+          "text": "Publishing",
+          "isCorrect": false
+        },
+        {
+          "text": "Archiving",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

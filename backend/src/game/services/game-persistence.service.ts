@@ -87,6 +87,38 @@ export class GamePersistenceService {
     });
   }
 
+  async cancelGame(
+    roomId: string,
+    matchId: string,
+  ): Promise<void> {
+    const finishedAt = new Date();
+
+    await this.prisma.$transaction(async tx => {
+      await tx.gameMatch.updateMany({
+        where: {
+          id: matchId,
+          roomId,
+          status: 'IN_PROGRESS',
+        },
+        data: {
+          status: 'CANCELLED',
+          finishedAt,
+        },
+      });
+
+      await tx.gameRoom.updateMany({
+        where: {
+          id: roomId,
+          status: 'IN_PROGRESS',
+        },
+        data: {
+          status: 'CANCELLED',
+          finishedAt,
+        },
+      });
+    });
+  }
+
   async finishGame(
     state: RuntimeGameState,
   ): Promise<void> {

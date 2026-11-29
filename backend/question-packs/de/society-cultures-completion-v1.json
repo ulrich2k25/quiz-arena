@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "society-cultures",
+  "questions": [
+    {
+      "text": "Welcher Gegenstand zeigt traditionell die Tage und Monate eines Jahres an?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Kalender.",
+      "options": [
+        {
+          "text": "Waage",
+          "isCorrect": false
+        },
+        {
+          "text": "Kompass",
+          "isCorrect": false
+        },
+        {
+          "text": "Kalender",
+          "isCorrect": true
+        },
+        {
+          "text": "Wörterbuch",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

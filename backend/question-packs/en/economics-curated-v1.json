@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "economics",
+  "questions": [
+    {
+      "text": "What is a sustained general rise in prices called?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Inflation.",
+      "options": [
+        {
+          "text": "Deflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Export",
+          "isCorrect": false
+        },
+        {
+          "text": "Privatization",
+          "isCorrect": false
+        },
+        {
+          "text": "Inflation",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "What is the sale of goods abroad called?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Export.",
+      "options": [
+        {
+          "text": "Export",
+          "isCorrect": true
+        },
+        {
+          "text": "Saving",
+          "isCorrect": false
+        },
+        {
+          "text": "Consumption",
+          "isCorrect": false
+        },
+        {
+          "text": "Import",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which currency is used in Japan?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Yen.",
+      "options": [
+        {
+          "text": "Dollar",
+          "isCorrect": false
+        },
+        {
+          "text": "Won",
+          "isCorrect": false
+        },
+        {
+          "text": "Yen",
+          "isCorrect": true
+        },
+        {
+          "text": "Rupee",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is money set aside for future use called?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Savings.",
+      "options": [
+        {
+          "text": "Expense",
+          "isCorrect": false
+        },
+        {
+          "text": "Savings",
+          "isCorrect": true
+        },
+        {
+          "text": "Debt",
+          "isCorrect": false
+        },
+        {
+          "text": "Tax",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which document sets out planned income and expenses?",
+      "difficulty": "EASY",
+      "explanation": "The correct answer to this question is Budget.",
+      "options": [
+        {
+          "text": "Budget",
+          "isCorrect": true
+        },
+        {
+          "text": "Patent",
+          "isCorrect": false
+        },
+        {
+          "text": "Passport",
+          "isCorrect": false
+        },
+        {
+          "text": "Diploma",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What does gross domestic product primarily measure?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Economic output.",
+      "options": [
+        {
+          "text": "Economic output",
+          "isCorrect": true
+        },
+        {
+          "text": "Land area",
+          "isCorrect": false
+        },
+        {
+          "text": "Population",
+          "isCorrect": false
+        },
+        {
+          "text": "Life expectancy",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is a market with a single seller called?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Monopoly.",
+      "options": [
+        {
+          "text": "Monopsony",
+          "isCorrect": false
+        },
+        {
+          "text": "Perfect competition",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopoly",
+          "isCorrect": true
+        },
+        {
+          "text": "Oligopoly",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which institution conducts monetary policy in the euro area?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is ECB.",
+      "options": [
+        {
+          "text": "WTO",
+          "isCorrect": false
+        },
+        {
+          "text": "ECB",
+          "isCorrect": true
+        },
+        {
+          "text": "UNESCO",
+          "isCorrect": false
+        },
+        {
+          "text": "UN",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is a sustained general fall in prices called?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Deflation.",
+      "options": [
+        {
+          "text": "Inflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Growth",
+          "isCorrect": false
+        },
+        {
+          "text": "Deflation",
+          "isCorrect": true
+        },
+        {
+          "text": "Urbanization",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which term describes an ownership share in a corporation?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct answer to this question is Share.",
+      "options": [
+        {
+          "text": "Share",
+          "isCorrect": true
+        },
+        {
+          "text": "Invoice",
+          "isCorrect": false
+        },
+        {
+          "text": "Bond",
+          "isCorrect": false
+        },
+        {
+          "text": "Salary",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the value of the best alternative forgone called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Opportunity cost.",
+      "options": [
+        {
+          "text": "Sunk cost",
+          "isCorrect": false
+        },
+        {
+          "text": "Opportunity cost",
+          "isCorrect": true
+        },
+        {
+          "text": "Average cost",
+          "isCorrect": false
+        },
+        {
+          "text": "Fixed cost",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which economist is associated with the classical theory of comparative advantage?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is David Ricardo.",
+      "options": [
+        {
+          "text": "John Maynard Keynes",
+          "isCorrect": false
+        },
+        {
+          "text": "David Ricardo",
+          "isCorrect": true
+        },
+        {
+          "text": "Milton Friedman",
+          "isCorrect": false
+        },
+        {
+          "text": "Alfred Marshall",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which indicator commonly measures income inequality?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Gini coefficient.",
+      "options": [
+        {
+          "text": "Exchange rate",
+          "isCorrect": false
+        },
+        {
+          "text": "Gini coefficient",
+          "isCorrect": true
+        },
+        {
+          "text": "Price index",
+          "isCorrect": false
+        },
+        {
+          "text": "Policy rate",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "What is the coexistence of high inflation and economic stagnation called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Stagflation.",
+      "options": [
+        {
+          "text": "Expansion",
+          "isCorrect": false
+        },
+        {
+          "text": "Disinflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Deflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Stagflation",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "What is a market with a single buyer called?",
+      "difficulty": "HARD",
+      "explanation": "The correct answer to this question is Monopsony.",
+      "options": [
+        {
+          "text": "Duopoly",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopsony",
+          "isCorrect": true
+        },
+        {
+          "text": "Oligopoly",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopoly",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

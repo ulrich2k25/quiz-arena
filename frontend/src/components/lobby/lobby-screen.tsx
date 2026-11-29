@@ -238,6 +238,64 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
   if (
     initialized &&
     session &&
+    lobby?.status === 'CANCELLED'
+  ) {
+    return (
+      <main className="relative min-h-dvh overflow-hidden">
+        <ArenaBackground />
+
+        <header className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
+          <ArenaLogo />
+          <LanguageSwitcher />
+        </header>
+
+        <section className="relative z-10 mx-auto flex min-h-[65vh] max-w-xl items-center px-4">
+          <div
+            role="alert"
+            className="w-full rounded-3xl border border-amber-400/20 bg-slate-900/90 p-8 text-center backdrop-blur-xl"
+          >
+            <WifiOff
+              size={42}
+              className="mx-auto mb-5 text-amber-400"
+            />
+
+            <h1 className="mb-4 text-2xl font-bold text-white">
+              {t('interruptedTitle')}
+            </h1>
+
+            <p className="mb-8 leading-relaxed text-slate-300">
+              {t('interruptedDescription')}
+            </p>
+
+            <button
+              type="button"
+              onClick={() => {
+                clearSession(code);
+                setSession(null);
+                setPlayerSession(null);
+                router.push('/create');
+              }}
+              className="mb-3 w-full rounded-xl bg-violet-600 px-5 py-4 font-bold text-white"
+            >
+              {t('createNewRoom')}
+            </button>
+
+            <button
+              type="button"
+              onClick={leaveRoom}
+              className="w-full rounded-xl border border-white/10 px-5 py-4 text-slate-300"
+            >
+              {t('leave')}
+            </button>
+          </div>
+        </section>
+      </main>
+    );
+  }
+
+  if (
+    initialized &&
+    session &&
     game &&
     game.roomCode === code.trim().toUpperCase() &&
     game.phase !== 'LOBBY'

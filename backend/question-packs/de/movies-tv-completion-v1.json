@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "movies-tv",
+  "questions": [
+    {
+      "text": "Welche Hauptfigur ist im König der Löwen von 1994 ein junger Löwe?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Simba.",
+      "options": [
+        {
+          "text": "Dumbo",
+          "isCorrect": false
+        },
+        {
+          "text": "Simba",
+          "isCorrect": true
+        },
+        {
+          "text": "Nemo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bambi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Was für ein Tier ist Nemo in Findet Nemo?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Clownfisch.",
+      "options": [
+        {
+          "text": "Hai",
+          "isCorrect": false
+        },
+        {
+          "text": "Delfin",
+          "isCorrect": false
+        },
+        {
+          "text": "Clownfisch",
+          "isCorrect": true
+        },
+        {
+          "text": "Schildkröte",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt der Schneemann in Die Eiskönigin?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Olaf.",
+      "options": [
+        {
+          "text": "Sven",
+          "isCorrect": false
+        },
+        {
+          "text": "Olaf",
+          "isCorrect": true
+        },
+        {
+          "text": "Hans",
+          "isCorrect": false
+        },
+        {
+          "text": "Kristoff",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Superheld benutzt gewöhnlich einen runden Schild mit einem Stern?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Captain America.",
+      "options": [
+        {
+          "text": "Superman",
+          "isCorrect": false
+        },
+        {
+          "text": "Spider-Man",
+          "isCorrect": false
+        },
+        {
+          "text": "Batman",
+          "isCorrect": false
+        },
+        {
+          "text": "Captain America",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt der Spielzeug-Cowboy in Toy Story?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Woody.",
+      "options": [
+        {
+          "text": "Andy",
+          "isCorrect": false
+        },
+        {
+          "text": "Rex",
+          "isCorrect": false
+        },
+        {
+          "text": "Woody",
+          "isCorrect": true
+        },
+        {
+          "text": "Buzz",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

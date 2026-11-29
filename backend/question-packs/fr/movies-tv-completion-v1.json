@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "movies-tv",
+  "questions": [
+    {
+      "text": "Quel personnage principal est un jeune lion dans Le Roi Lion de 1994 ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Simba.",
+      "options": [
+        {
+          "text": "Dumbo",
+          "isCorrect": false
+        },
+        {
+          "text": "Simba",
+          "isCorrect": true
+        },
+        {
+          "text": "Nemo",
+          "isCorrect": false
+        },
+        {
+          "text": "Bambi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel animal est Nemo dans le film Le Monde de Nemo ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Poisson-clown.",
+      "options": [
+        {
+          "text": "Requin",
+          "isCorrect": false
+        },
+        {
+          "text": "Dauphin",
+          "isCorrect": false
+        },
+        {
+          "text": "Poisson-clown",
+          "isCorrect": true
+        },
+        {
+          "text": "Tortue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Comment s'appelle le bonhomme de neige dans La Reine des neiges ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Olaf.",
+      "options": [
+        {
+          "text": "Sven",
+          "isCorrect": false
+        },
+        {
+          "text": "Olaf",
+          "isCorrect": true
+        },
+        {
+          "text": "Hans",
+          "isCorrect": false
+        },
+        {
+          "text": "Kristoff",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel super-héros utilise généralement un bouclier rond orné d'une étoile ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Captain America.",
+      "options": [
+        {
+          "text": "Superman",
+          "isCorrect": false
+        },
+        {
+          "text": "Spider-Man",
+          "isCorrect": false
+        },
+        {
+          "text": "Batman",
+          "isCorrect": false
+        },
+        {
+          "text": "Captain America",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Comment s'appelle le cow-boy jouet dans Toy Story ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte est : Woody.",
+      "options": [
+        {
+          "text": "Andy",
+          "isCorrect": false
+        },
+        {
+          "text": "Rex",
+          "isCorrect": false
+        },
+        {
+          "text": "Woody",
+          "isCorrect": true
+        },
+        {
+          "text": "Buzz",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

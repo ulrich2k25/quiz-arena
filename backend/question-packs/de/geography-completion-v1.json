@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "geography",
+  "questions": [
+    {
+      "text": "In welchem Land steht der Schiefe Turm von Pisa?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Italien.",
+      "options": [
+        {
+          "text": "Portugal",
+          "isCorrect": false
+        },
+        {
+          "text": "Frankreich",
+          "isCorrect": false
+        },
+        {
+          "text": "Italien",
+          "isCorrect": true
+        },
+        {
+          "text": "Griechenland",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Auf welchem Kontinent liegt Kenia?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Afrika.",
+      "options": [
+        {
+          "text": "Südamerika",
+          "isCorrect": false
+        },
+        {
+          "text": "Afrika",
+          "isCorrect": true
+        },
+        {
+          "text": "Asien",
+          "isCorrect": false
+        },
+        {
+          "text": "Europa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Ozean trennt hauptsächlich Europa von Nordamerika?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Atlantik.",
+      "options": [
+        {
+          "text": "Arktischer Ozean",
+          "isCorrect": false
+        },
+        {
+          "text": "Pazifik",
+          "isCorrect": false
+        },
+        {
+          "text": "Indischer Ozean",
+          "isCorrect": false
+        },
+        {
+          "text": "Atlantik",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "In welchem Land liegt Barcelona?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Spanien.",
+      "options": [
+        {
+          "text": "Spanien",
+          "isCorrect": true
+        },
+        {
+          "text": "Italien",
+          "isCorrect": false
+        },
+        {
+          "text": "Deutschland",
+          "isCorrect": false
+        },
+        {
+          "text": "Belgien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Auf welchem Kontinent liegen die Anden?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort lautet: Südamerika.",
+      "options": [
+        {
+          "text": "Afrika",
+          "isCorrect": false
+        },
+        {
+          "text": "Südamerika",
+          "isCorrect": true
+        },
+        {
+          "text": "Australien",
+          "isCorrect": false
+        },
+        {
+          "text": "Europa",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Fluss fließt durch Budapest?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Donau.",
+      "options": [
+        {
+          "text": "Themse",
+          "isCorrect": false
+        },
+        {
+          "text": "Rhein",
+          "isCorrect": false
+        },
+        {
+          "text": "Donau",
+          "isCorrect": true
+        },
+        {
+          "text": "Elbe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Meerenge trennt Sachalin vom asiatischen Festland?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Tatarensund.",
+      "options": [
+        {
+          "text": "Bosporus",
+          "isCorrect": false
+        },
+        {
+          "text": "Tatarensund",
+          "isCorrect": true
+        },
+        {
+          "text": "Straße von Malakka",
+          "isCorrect": false
+        },
+        {
+          "text": "Beringstraße",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In welchem Land liegt der größte Teil der Atacama-Wüste?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Chile.",
+      "options": [
+        {
+          "text": "Kolumbien",
+          "isCorrect": false
+        },
+        {
+          "text": "Chile",
+          "isCorrect": true
+        },
+        {
+          "text": "Mexiko",
+          "isCorrect": false
+        },
+        {
+          "text": "Brasilien",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher See liegt zwischen Peru und Bolivien?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Titicacasee.",
+      "options": [
+        {
+          "text": "Baikalsee",
+          "isCorrect": false
+        },
+        {
+          "text": "Victoriasee",
+          "isCorrect": false
+        },
+        {
+          "text": "Titicacasee",
+          "isCorrect": true
+        },
+        {
+          "text": "Eriesee",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Gebirge bildet traditionell einen Teil der Grenze zwischen Europa und Asien?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort lautet: Ural.",
+      "options": [
+        {
+          "text": "Alpen",
+          "isCorrect": false
+        },
+        {
+          "text": "Atlas",
+          "isCorrect": false
+        },
+        {
+          "text": "Pyrenäen",
+          "isCorrect": false
+        },
+        {
+          "text": "Ural",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

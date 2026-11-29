@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "economics",
+  "questions": [
+    {
+      "text": "Comment appelle-t-on une hausse générale et durable des prix ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Inflation.",
+      "options": [
+        {
+          "text": "Déflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Exportation",
+          "isCorrect": false
+        },
+        {
+          "text": "Privatisation",
+          "isCorrect": false
+        },
+        {
+          "text": "Inflation",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Comment appelle-t-on la vente de biens vers l'étranger ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Exportation.",
+      "options": [
+        {
+          "text": "Exportation",
+          "isCorrect": true
+        },
+        {
+          "text": "Épargne",
+          "isCorrect": false
+        },
+        {
+          "text": "Consommation",
+          "isCorrect": false
+        },
+        {
+          "text": "Importation",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle monnaie est utilisée au Japon ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Yen.",
+      "options": [
+        {
+          "text": "Dollar",
+          "isCorrect": false
+        },
+        {
+          "text": "Won",
+          "isCorrect": false
+        },
+        {
+          "text": "Yen",
+          "isCorrect": true
+        },
+        {
+          "text": "Roupie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Comment appelle-t-on l'argent conservé pour une utilisation future ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Épargne.",
+      "options": [
+        {
+          "text": "Dépense",
+          "isCorrect": false
+        },
+        {
+          "text": "Épargne",
+          "isCorrect": true
+        },
+        {
+          "text": "Dette",
+          "isCorrect": false
+        },
+        {
+          "text": "Impôt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel document présente des recettes et des dépenses prévues ?",
+      "difficulty": "EASY",
+      "explanation": "La réponse correcte à cette question est : Budget.",
+      "options": [
+        {
+          "text": "Budget",
+          "isCorrect": true
+        },
+        {
+          "text": "Brevet",
+          "isCorrect": false
+        },
+        {
+          "text": "Passeport",
+          "isCorrect": false
+        },
+        {
+          "text": "Diplôme",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Que mesure principalement le produit intérieur brut ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Production économique.",
+      "options": [
+        {
+          "text": "Production économique",
+          "isCorrect": true
+        },
+        {
+          "text": "Superficie",
+          "isCorrect": false
+        },
+        {
+          "text": "Population",
+          "isCorrect": false
+        },
+        {
+          "text": "Espérance de vie",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Comment appelle-t-on un marché dominé par un vendeur unique ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Monopole.",
+      "options": [
+        {
+          "text": "Monopsone",
+          "isCorrect": false
+        },
+        {
+          "text": "Concurrence parfaite",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopole",
+          "isCorrect": true
+        },
+        {
+          "text": "Oligopole",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quelle institution conduit la politique monétaire de la zone euro ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : BCE.",
+      "options": [
+        {
+          "text": "OMC",
+          "isCorrect": false
+        },
+        {
+          "text": "BCE",
+          "isCorrect": true
+        },
+        {
+          "text": "UNESCO",
+          "isCorrect": false
+        },
+        {
+          "text": "ONU",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Comment appelle-t-on une baisse générale et durable des prix ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Déflation.",
+      "options": [
+        {
+          "text": "Inflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Croissance",
+          "isCorrect": false
+        },
+        {
+          "text": "Déflation",
+          "isCorrect": true
+        },
+        {
+          "text": "Urbanisation",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne une part de propriété dans une société par actions ?",
+      "difficulty": "MEDIUM",
+      "explanation": "La réponse correcte à cette question est : Action.",
+      "options": [
+        {
+          "text": "Action",
+          "isCorrect": true
+        },
+        {
+          "text": "Facture",
+          "isCorrect": false
+        },
+        {
+          "text": "Obligation",
+          "isCorrect": false
+        },
+        {
+          "text": "Salaire",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel terme désigne la valeur de la meilleure alternative abandonnée lors d'un choix ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Coût d'opportunité.",
+      "options": [
+        {
+          "text": "Coût irrécupérable",
+          "isCorrect": false
+        },
+        {
+          "text": "Coût d'opportunité",
+          "isCorrect": true
+        },
+        {
+          "text": "Coût moyen",
+          "isCorrect": false
+        },
+        {
+          "text": "Coût fixe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel économiste est associé à la théorie classique des avantages comparatifs ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : David Ricardo.",
+      "options": [
+        {
+          "text": "John Maynard Keynes",
+          "isCorrect": false
+        },
+        {
+          "text": "David Ricardo",
+          "isCorrect": true
+        },
+        {
+          "text": "Milton Friedman",
+          "isCorrect": false
+        },
+        {
+          "text": "Alfred Marshall",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Quel indicateur mesure couramment les inégalités de revenus ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Coefficient de Gini.",
+      "options": [
+        {
+          "text": "Taux de change",
+          "isCorrect": false
+        },
+        {
+          "text": "Coefficient de Gini",
+          "isCorrect": true
+        },
+        {
+          "text": "Indice des prix",
+          "isCorrect": false
+        },
+        {
+          "text": "Taux directeur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Comment appelle-t-on la coexistence d'une forte inflation et d'une stagnation économique ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Stagflation.",
+      "options": [
+        {
+          "text": "Expansion",
+          "isCorrect": false
+        },
+        {
+          "text": "Désinflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Déflation",
+          "isCorrect": false
+        },
+        {
+          "text": "Stagflation",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Comment appelle-t-on un marché comportant un acheteur unique ?",
+      "difficulty": "HARD",
+      "explanation": "La réponse correcte à cette question est : Monopsone.",
+      "options": [
+        {
+          "text": "Duopole",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopsone",
+          "isCorrect": true
+        },
+        {
+          "text": "Oligopole",
+          "isCorrect": false
+        },
+        {
+          "text": "Monopole",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

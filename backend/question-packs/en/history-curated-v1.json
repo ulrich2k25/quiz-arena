@@ -1,0 +1,697 @@
+{
+  "version": 1,
+  "language": "en",
+  "category": "history",
+  "questions": [
+    {
+      "text": "In which year did the Berlin Wall fall?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is 1989.",
+      "options": [
+        {
+          "text": "1995",
+          "isCorrect": false
+        },
+        {
+          "text": "1991",
+          "isCorrect": false
+        },
+        {
+          "text": "1985",
+          "isCorrect": false
+        },
+        {
+          "text": "1989",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "In which year did World War I begin?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is 1914.",
+      "options": [
+        {
+          "text": "1918",
+          "isCorrect": false
+        },
+        {
+          "text": "1939",
+          "isCorrect": false
+        },
+        {
+          "text": "1914",
+          "isCorrect": true
+        },
+        {
+          "text": "1905",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did World War II begin in Europe?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is 1939.",
+      "options": [
+        {
+          "text": "1918",
+          "isCorrect": false
+        },
+        {
+          "text": "1939",
+          "isCorrect": true
+        },
+        {
+          "text": "1945",
+          "isCorrect": false
+        },
+        {
+          "text": "1933",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did Apollo 11 land on the Moon?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is 1969.",
+      "options": [
+        {
+          "text": "1981",
+          "isCorrect": false
+        },
+        {
+          "text": "1969",
+          "isCorrect": true
+        },
+        {
+          "text": "1972",
+          "isCorrect": false
+        },
+        {
+          "text": "1961",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did the French Revolution begin?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is 1789.",
+      "options": [
+        {
+          "text": "1815",
+          "isCorrect": false
+        },
+        {
+          "text": "1848",
+          "isCorrect": false
+        },
+        {
+          "text": "1776",
+          "isCorrect": false
+        },
+        {
+          "text": "1789",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who became president of South Africa in 1994?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is Nelson Mandela.",
+      "options": [
+        {
+          "text": "Thabo Mbeki",
+          "isCorrect": false
+        },
+        {
+          "text": "Desmond Tutu",
+          "isCorrect": false
+        },
+        {
+          "text": "Kofi Annan",
+          "isCorrect": false
+        },
+        {
+          "text": "Nelson Mandela",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who led the Spanish expedition that reached the Caribbean in 1492?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is Christopher Columbus.",
+      "options": [
+        {
+          "text": "James Cook",
+          "isCorrect": false
+        },
+        {
+          "text": "Marco Polo",
+          "isCorrect": false
+        },
+        {
+          "text": "Vasco da Gama",
+          "isCorrect": false
+        },
+        {
+          "text": "Christopher Columbus",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who was the first president of the United States?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is George Washington.",
+      "options": [
+        {
+          "text": "Abraham Lincoln",
+          "isCorrect": false
+        },
+        {
+          "text": "John Adams",
+          "isCorrect": false
+        },
+        {
+          "text": "Thomas Jefferson",
+          "isCorrect": false
+        },
+        {
+          "text": "George Washington",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who discovered penicillin in 1928?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is Alexander Fleming.",
+      "options": [
+        {
+          "text": "Alexander Fleming",
+          "isCorrect": true
+        },
+        {
+          "text": "Edward Jenner",
+          "isCorrect": false
+        },
+        {
+          "text": "Robert Koch",
+          "isCorrect": false
+        },
+        {
+          "text": "Louis Pasteur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year was Germany reunified?",
+      "difficulty": "EASY",
+      "explanation": "The correct historical answer is 1990.",
+      "options": [
+        {
+          "text": "1991",
+          "isCorrect": false
+        },
+        {
+          "text": "1989",
+          "isCorrect": false
+        },
+        {
+          "text": "1993",
+          "isCorrect": false
+        },
+        {
+          "text": "1990",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "In which year did the Ottomans conquer Constantinople?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is 1453.",
+      "options": [
+        {
+          "text": "1492",
+          "isCorrect": false
+        },
+        {
+          "text": "1204",
+          "isCorrect": false
+        },
+        {
+          "text": "1453",
+          "isCorrect": true
+        },
+        {
+          "text": "1517",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year was Magna Carta sealed?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is 1215.",
+      "options": [
+        {
+          "text": "1066",
+          "isCorrect": false
+        },
+        {
+          "text": "1215",
+          "isCorrect": true
+        },
+        {
+          "text": "1314",
+          "isCorrect": false
+        },
+        {
+          "text": "1415",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did Haiti declare independence?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is 1804.",
+      "options": [
+        {
+          "text": "1804",
+          "isCorrect": true
+        },
+        {
+          "text": "1776",
+          "isCorrect": false
+        },
+        {
+          "text": "1821",
+          "isCorrect": false
+        },
+        {
+          "text": "1848",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did Ghana become independent?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is 1957.",
+      "options": [
+        {
+          "text": "1945",
+          "isCorrect": false
+        },
+        {
+          "text": "1970",
+          "isCorrect": false
+        },
+        {
+          "text": "1963",
+          "isCorrect": false
+        },
+        {
+          "text": "1957",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Who was the first chancellor of the Federal Republic of Germany?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is Konrad Adenauer.",
+      "options": [
+        {
+          "text": "Helmut Schmidt",
+          "isCorrect": false
+        },
+        {
+          "text": "Willy Brandt",
+          "isCorrect": false
+        },
+        {
+          "text": "Ludwig Erhard",
+          "isCorrect": false
+        },
+        {
+          "text": "Konrad Adenauer",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Which ruler of the Mali Empire made a famous pilgrimage to Mecca in 1324?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is Mansa Musa.",
+      "options": [
+        {
+          "text": "Sonni Ali",
+          "isCorrect": false
+        },
+        {
+          "text": "Mansa Musa",
+          "isCorrect": true
+        },
+        {
+          "text": "Askia Muhammad",
+          "isCorrect": false
+        },
+        {
+          "text": "Sundiata Keita",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year was the United Nations founded?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is 1945.",
+      "options": [
+        {
+          "text": "1919",
+          "isCorrect": false
+        },
+        {
+          "text": "1950",
+          "isCorrect": false
+        },
+        {
+          "text": "1960",
+          "isCorrect": false
+        },
+        {
+          "text": "1945",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "In which year did the Meiji Restoration begin in Japan?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is 1868.",
+      "options": [
+        {
+          "text": "1890",
+          "isCorrect": false
+        },
+        {
+          "text": "1868",
+          "isCorrect": true
+        },
+        {
+          "text": "1848",
+          "isCorrect": false
+        },
+        {
+          "text": "1905",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did French-administered Cameroon become independent?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is 1960.",
+      "options": [
+        {
+          "text": "1960",
+          "isCorrect": true
+        },
+        {
+          "text": "1957",
+          "isCorrect": false
+        },
+        {
+          "text": "1961",
+          "isCorrect": false
+        },
+        {
+          "text": "1965",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which Portuguese navigator reached Calicut in 1498?",
+      "difficulty": "MEDIUM",
+      "explanation": "The correct historical answer is Vasco da Gama.",
+      "options": [
+        {
+          "text": "Fernão de Magalhães",
+          "isCorrect": false
+        },
+        {
+          "text": "Vasco da Gama",
+          "isCorrect": true
+        },
+        {
+          "text": "Pedro Álvares Cabral",
+          "isCorrect": false
+        },
+        {
+          "text": "Bartolomeu Dias",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did the Battle of Hastings take place?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1066.",
+      "options": [
+        {
+          "text": "1215",
+          "isCorrect": false
+        },
+        {
+          "text": "1086",
+          "isCorrect": false
+        },
+        {
+          "text": "1016",
+          "isCorrect": false
+        },
+        {
+          "text": "1066",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "In which year was the Peace of Westphalia concluded?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1648.",
+      "options": [
+        {
+          "text": "1713",
+          "isCorrect": false
+        },
+        {
+          "text": "1688",
+          "isCorrect": false
+        },
+        {
+          "text": "1648",
+          "isCorrect": true
+        },
+        {
+          "text": "1618",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did the Battle of Adwa take place in Ethiopia?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1896.",
+      "options": [
+        {
+          "text": "1896",
+          "isCorrect": true
+        },
+        {
+          "text": "1885",
+          "isCorrect": false
+        },
+        {
+          "text": "1901",
+          "isCorrect": false
+        },
+        {
+          "text": "1911",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year was the Bandung Conference held?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1955.",
+      "options": [
+        {
+          "text": "1961",
+          "isCorrect": false
+        },
+        {
+          "text": "1949",
+          "isCorrect": false
+        },
+        {
+          "text": "1955",
+          "isCorrect": true
+        },
+        {
+          "text": "1973",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year was the Treaty of Tordesillas signed?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1494.",
+      "options": [
+        {
+          "text": "1500",
+          "isCorrect": false
+        },
+        {
+          "text": "1494",
+          "isCorrect": true
+        },
+        {
+          "text": "1519",
+          "isCorrect": false
+        },
+        {
+          "text": "1488",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year was the Ming dynasty founded in China?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1368.",
+      "options": [
+        {
+          "text": "1405",
+          "isCorrect": false
+        },
+        {
+          "text": "1368",
+          "isCorrect": true
+        },
+        {
+          "text": "1644",
+          "isCorrect": false
+        },
+        {
+          "text": "1271",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Which ruler founded the Mughal Empire in 1526?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is Babur.",
+      "options": [
+        {
+          "text": "Babur",
+          "isCorrect": true
+        },
+        {
+          "text": "Akbar",
+          "isCorrect": false
+        },
+        {
+          "text": "Humayun",
+          "isCorrect": false
+        },
+        {
+          "text": "Aurangzeb",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did Brazil declare independence?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1822.",
+      "options": [
+        {
+          "text": "1889",
+          "isCorrect": false
+        },
+        {
+          "text": "1822",
+          "isCorrect": true
+        },
+        {
+          "text": "1831",
+          "isCorrect": false
+        },
+        {
+          "text": "1808",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did the Bretton Woods Conference take place?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 1944.",
+      "options": [
+        {
+          "text": "1947",
+          "isCorrect": false
+        },
+        {
+          "text": "1944",
+          "isCorrect": true
+        },
+        {
+          "text": "1951",
+          "isCorrect": false
+        },
+        {
+          "text": "1939",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "In which year did Emperor Augustus die?",
+      "difficulty": "HARD",
+      "explanation": "The correct historical answer is 14.",
+      "options": [
+        {
+          "text": "54",
+          "isCorrect": false
+        },
+        {
+          "text": "14",
+          "isCorrect": true
+        },
+        {
+          "text": "37",
+          "isCorrect": false
+        },
+        {
+          "text": "27",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

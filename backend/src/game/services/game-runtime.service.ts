@@ -57,6 +57,29 @@ export class GameRuntimeService {
     return this.games.delete(roomId);
   }
 
+  getExpiredFinishedRoomIds(
+    maximumAgeMs: number,
+  ): string[] {
+    const cutoff = Date.now() - maximumAgeMs;
+
+    return [...this.games.values()]
+      .filter(state =>
+        state.phase === 'FINISHED' &&
+        state.finishedAt !== null &&
+        state.finishedAt <= cutoff &&
+        !state.players.some(
+          player =>
+            player.type === 'HUMAN' &&
+            player.isConnected,
+        ),
+      )
+      .map(state => state.roomId);
+  }
+
+  getAllGames(): RuntimeGameState[] {
+    return [...this.games.values()];
+  }
+
   getActiveGameCount(): number {
     return this.games.size;
   }

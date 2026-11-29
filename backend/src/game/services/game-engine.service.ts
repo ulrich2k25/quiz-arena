@@ -1,6 +1,8 @@
 import {
   Injectable,
   OnModuleDestroy,
+  OnModuleInit,
+  Logger,
 } from '@nestjs/common';
 
 import { EventEmitter } from 'node:events';
@@ -62,8 +64,23 @@ import {
 } from './game-state.service.js';
 
 @Injectable()
-export class GameEngineService implements OnModuleDestroy {
+export class GameEngineService implements OnModuleInit, OnModuleDestroy {
   private readonly events = new EventEmitter();
+
+  private readonly logger = new Logger(
+    GameEngineService.name,
+  );
+
+  private cleanupInterval?: ReturnType<typeof setInterval>;
+  private cleanupRunning = false;
+
+  private readonly abandonedSince =
+    new Map<string, number>();
+
+  private readonly cancellingRooms =
+    new Set<string>();
+
+
 
   private readonly startingRooms =
     new Set<string>();
@@ -151,10 +168,18 @@ export class GameEngineService implements OnModuleDestroy {
 
     player.isConnected = isConnected;
 
+    if (isConnected && player.type === 'HUMAN') {
+      this.abandonedSince.delete(roomId);
+    }
+
     this.publishState(roomId);
   }
 
   pause(roomId: string) {
+    if (this.cancellingRooms.has(roomId)) {
+      throw new Error('GAME_CANCELLATION_IN_PROGRESS');
+    }
+
     const state = this.runtime.get(roomId);
 
     if (state.pause) {
@@ -195,6 +220,10 @@ export class GameEngineService implements OnModuleDestroy {
   }
 
   resume(roomId: string) {
+    if (this.cancellingRooms.has(roomId)) {
+      throw new Error('GAME_CANCELLATION_IN_PROGRESS');
+    }
+
     const state = this.runtime.get(roomId);
     const pause = state.pause;
 
@@ -276,6 +305,10 @@ export class GameEngineService implements OnModuleDestroy {
     roomId: string,
     replay: boolean,
   ) {
+    if (this.cancellingRooms.has(roomId)) {
+      throw new Error('GAME_CANCELLATION_IN_PROGRESS');
+    }
+
     if (this.startingRooms.has(roomId)) {
       throw new Error('MATCH_START_IN_PROGRESS');
     }
@@ -284,9 +317,9 @@ export class GameEngineService implements OnModuleDestroy {
 
     try {
       if (replay) {
-        const previous = this.runtime.get(roomId);
+        const previous = this.runtime.find(roomId);
 
-        if (previous.phase !== 'FINISHED') {
+        if (previous && previous.phase !== 'FINISHED') {
           throw new Error('GAME_NOT_FINISHED');
         }
 
@@ -717,7 +750,169 @@ export class GameEngineService implements OnModuleDestroy {
     );
   }
 
+  onModuleInit(): void {
+    this.cleanupInterval = setInterval(() => {
+      void this.cleanupFinishedGames().catch(
+        error => this.logger.error(
+          'Runtime cleanup failed',
+          error,
+        ),
+      );
+    }, 60_000);
+
+    this.cleanupInterval.unref();
+  }
+
+  private async cleanupFinishedGames(): Promise<void> {
+    if (this.cleanupRunning) return;
+
+    this.cleanupRunning = true;
+
+    try {
+      await this.cleanupAbandonedGames();
+
+      const maximumAgeMs = 24 * 60 * 60 * 1000;
+
+      const roomIds =
+        this.runtime.getExpiredFinishedRoomIds(
+          maximumAgeMs,
+        );
+
+      for (const roomId of roomIds) {
+        if (this.startingRooms.has(roomId)) continue;
+
+        const previous = this.runtime.find(roomId);
+
+        try {
+          await this.persistenceQueue.flush(roomId);
+        } catch {
+          this.logger.warn(
+            'Runtime cleanup skipped: pending persistence errors',
+          );
+          continue;
+        }
+
+        if (
+          this.startingRooms.has(roomId) ||
+          this.runtime.find(roomId) !== previous ||
+          !this.runtime
+            .getExpiredFinishedRoomIds(maximumAgeMs)
+            .includes(roomId)
+        ) {
+          continue;
+        }
+
+        this.timers.cancel(roomId);
+        this.botController.cancelRoom(roomId);
+        this.attempts.clearRoom(roomId);
+        this.runtime.remove(roomId);
+      }
+    } finally {
+      this.cleanupRunning = false;
+    }
+  }
+
+  private async cleanupAbandonedGames(): Promise<void> {
+    const now = Date.now();
+    const timeoutMs = 2 * 60 * 60 * 1000;
+
+    for (const state of this.runtime.getAllGames()) {
+      const roomId = state.roomId;
+
+      const hasConnectedHuman = state.players.some(
+        player =>
+          player.type === 'HUMAN' &&
+          player.isConnected,
+      );
+
+      if (
+        state.phase === 'FINISHED' ||
+        !state.pause ||
+        state.pause.resumeAt !== null ||
+        hasConnectedHuman
+      ) {
+        this.abandonedSince.delete(roomId);
+        continue;
+      }
+
+      const since = this.abandonedSince.get(roomId);
+
+      if (since === undefined) {
+        this.abandonedSince.set(roomId, now);
+        continue;
+      }
+
+      if (
+        now - since < timeoutMs ||
+        this.startingRooms.has(roomId) ||
+        this.cancellingRooms.has(roomId)
+      ) {
+        continue;
+      }
+
+      this.cancellingRooms.add(roomId);
+
+      try {
+        await this.persistenceQueue.flush(roomId);
+
+        const current = this.runtime.find(roomId);
+
+        if (
+          current !== state ||
+          !current.pause ||
+          current.pause.resumeAt !== null ||
+          current.players.some(
+            player =>
+              player.type === 'HUMAN' &&
+              player.isConnected,
+          ) ||
+          this.abandonedSince.get(roomId) !== since
+        ) {
+          continue;
+        }
+
+        await this.persistence.cancelGame(
+          roomId,
+          state.matchId,
+        );
+
+        this.timers.cancel(roomId);
+        this.botController.cancelRoom(roomId);
+        this.attempts.clearRoom(roomId);
+        this.runtime.remove(roomId);
+
+        this.abandonedSince.delete(roomId);
+
+        this.emit(roomId, 'game:cancelled', {
+          roomCode: state.roomCode,
+          serverTime: Date.now(),
+        });
+
+        this.logger.log('Abandoned game cancelled');
+
+      } catch (error) {
+        this.logger.error(
+          'Abandoned game cleanup failed',
+          error,
+        );
+      } finally {
+        this.cancellingRooms.delete(roomId);
+      }
+    }
+
+    for (const roomId of this.abandonedSince.keys()) {
+      if (!this.runtime.has(roomId)) {
+        this.abandonedSince.delete(roomId);
+      }
+    }
+  }
+
   onModuleDestroy(): void {
+    if (this.cleanupInterval) {
+      clearInterval(this.cleanupInterval);
+    }
+
+
     this.timers.cancelAll();
     this.events.removeAllListeners();
   }

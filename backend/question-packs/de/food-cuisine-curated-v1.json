@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "food-cuisine",
+  "questions": [
+    {
+      "text": "Aus welchem Land stammt Sushi?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Japan.",
+      "options": [
+        {
+          "text": "Japan",
+          "isCorrect": true
+        },
+        {
+          "text": "Mexiko",
+          "isCorrect": false
+        },
+        {
+          "text": "Italien",
+          "isCorrect": false
+        },
+        {
+          "text": "Griechenland",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Frucht ist die Hauptzutat von Guacamole?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Avocado.",
+      "options": [
+        {
+          "text": "Banane",
+          "isCorrect": false
+        },
+        {
+          "text": "Avocado",
+          "isCorrect": true
+        },
+        {
+          "text": "Apfel",
+          "isCorrect": false
+        },
+        {
+          "text": "Mango",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Getreide wird hauptsächlich für Risotto verwendet?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Reis.",
+      "options": [
+        {
+          "text": "Reis",
+          "isCorrect": true
+        },
+        {
+          "text": "Gerste",
+          "isCorrect": false
+        },
+        {
+          "text": "Weizen",
+          "isCorrect": false
+        },
+        {
+          "text": "Mais",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Zutat verleiht Schokolade ihren typischen Geschmack?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Kakao.",
+      "options": [
+        {
+          "text": "Vanille",
+          "isCorrect": false
+        },
+        {
+          "text": "Kaffee",
+          "isCorrect": false
+        },
+        {
+          "text": "Kakao",
+          "isCorrect": true
+        },
+        {
+          "text": "Zimt",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Zu welcher Küche gehört traditionell die Paella?",
+      "difficulty": "EASY",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Spanisch.",
+      "options": [
+        {
+          "text": "Spanisch",
+          "isCorrect": true
+        },
+        {
+          "text": "Japanisch",
+          "isCorrect": false
+        },
+        {
+          "text": "Deutsch",
+          "isCorrect": false
+        },
+        {
+          "text": "Indisch",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Hülsenfrucht ist die Hauptzutat von traditionellem Hummus?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Kichererbse.",
+      "options": [
+        {
+          "text": "Linse",
+          "isCorrect": false
+        },
+        {
+          "text": "Kichererbse",
+          "isCorrect": true
+        },
+        {
+          "text": "Kidneybohne",
+          "isCorrect": false
+        },
+        {
+          "text": "Sojabohne",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Aus welcher Zutat wird Tahini hergestellt?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Sesam.",
+      "options": [
+        {
+          "text": "Sesam",
+          "isCorrect": true
+        },
+        {
+          "text": "Haselnuss",
+          "isCorrect": false
+        },
+        {
+          "text": "Sonnenblume",
+          "isCorrect": false
+        },
+        {
+          "text": "Mandel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Kraut ist die Hauptzutat von Pesto alla Genovese?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Basilikum.",
+      "options": [
+        {
+          "text": "Basilikum",
+          "isCorrect": true
+        },
+        {
+          "text": "Thymian",
+          "isCorrect": false
+        },
+        {
+          "text": "Rosmarin",
+          "isCorrect": false
+        },
+        {
+          "text": "Minze",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Käse wird traditionell für Tiramisu verwendet?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Mascarpone.",
+      "options": [
+        {
+          "text": "Gouda",
+          "isCorrect": false
+        },
+        {
+          "text": "Feta",
+          "isCorrect": false
+        },
+        {
+          "text": "Mascarpone",
+          "isCorrect": true
+        },
+        {
+          "text": "Cheddar",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Wurzelpflanze wird in Westafrika für Gari verwendet?",
+      "difficulty": "MEDIUM",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Maniok.",
+      "options": [
+        {
+          "text": "Süßkartoffel",
+          "isCorrect": false
+        },
+        {
+          "text": "Kartoffel",
+          "isCorrect": false
+        },
+        {
+          "text": "Yams",
+          "isCorrect": false
+        },
+        {
+          "text": "Maniok",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Aus welchem Teil des Krokus wird Safran gewonnen?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Narben.",
+      "options": [
+        {
+          "text": "Narben",
+          "isCorrect": true
+        },
+        {
+          "text": "Blätter",
+          "isCorrect": false
+        },
+        {
+          "text": "Wurzeln",
+          "isCorrect": false
+        },
+        {
+          "text": "Samen",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Hülsenfrucht wird für traditionelles Tempeh fermentiert?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Sojabohne.",
+      "options": [
+        {
+          "text": "Sojabohne",
+          "isCorrect": true
+        },
+        {
+          "text": "Ackerbohne",
+          "isCorrect": false
+        },
+        {
+          "text": "Erbse",
+          "isCorrect": false
+        },
+        {
+          "text": "Linse",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Wie heißt traditionelles indisches Butterschmalz?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Ghee.",
+      "options": [
+        {
+          "text": "Ghee",
+          "isCorrect": true
+        },
+        {
+          "text": "Dashi",
+          "isCorrect": false
+        },
+        {
+          "text": "Miso",
+          "isCorrect": false
+        },
+        {
+          "text": "Tofu",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Geschmacksrichtung wird besonders mit Glutamat verbunden?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Umami.",
+      "options": [
+        {
+          "text": "Umami",
+          "isCorrect": true
+        },
+        {
+          "text": "Süß",
+          "isCorrect": false
+        },
+        {
+          "text": "Sauer",
+          "isCorrect": false
+        },
+        {
+          "text": "Bitter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Aus welchem Getreide wird traditioneller Bulgur hergestellt?",
+      "difficulty": "HARD",
+      "explanation": "Die richtige Antwort auf diese Frage lautet: Weizen.",
+      "options": [
+        {
+          "text": "Reis",
+          "isCorrect": false
+        },
+        {
+          "text": "Weizen",
+          "isCorrect": true
+        },
+        {
+          "text": "Hafer",
+          "isCorrect": false
+        },
+        {
+          "text": "Roggen",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

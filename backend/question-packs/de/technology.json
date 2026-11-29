@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "language": "de",
+  "category": "technology",
+  "questions": [
+    {
+      "text": "Welches Gerät dient hauptsächlich zur Texteingabe?",
+      "difficulty": "EASY",
+      "explanation": "Eine Tastatur ermöglicht die Eingabe von Buchstaben und Zahlen.",
+      "options": [
+        {
+          "text": "Drucker",
+          "isCorrect": false
+        },
+        {
+          "text": "Tastatur",
+          "isCorrect": true
+        },
+        {
+          "text": "Lautsprecher",
+          "isCorrect": false
+        },
+        {
+          "text": "Bildschirm",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Gerät digitalisiert Papierdokumente?",
+      "difficulty": "EASY",
+      "explanation": "Ein Scanner wandelt Papierdokumente in digitale Bilder um.",
+      "options": [
+        {
+          "text": "Projektor",
+          "isCorrect": false
+        },
+        {
+          "text": "Router",
+          "isCorrect": false
+        },
+        {
+          "text": "Modem",
+          "isCorrect": false
+        },
+        {
+          "text": "Scanner",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welche Dateiendung kennzeichnet üblicherweise ein JPEG-Bild?",
+      "difficulty": "EASY",
+      "explanation": "Die Endung .jpg wird üblicherweise für JPEG-Bilder verwendet.",
+      "options": [
+        {
+          "text": ".mp3",
+          "isCorrect": false
+        },
+        {
+          "text": ".txt",
+          "isCorrect": false
+        },
+        {
+          "text": ".jpg",
+          "isCorrect": true
+        },
+        {
+          "text": ".exe",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Bauteil versorgt einen Laptop ohne Netzanschluss mit Energie?",
+      "difficulty": "EASY",
+      "explanation": "Der Akku speichert Energie für den Betrieb ohne externe Stromversorgung.",
+      "options": [
+        {
+          "text": "Webcam",
+          "isCorrect": false
+        },
+        {
+          "text": "Tastatur",
+          "isCorrect": false
+        },
+        {
+          "text": "Bildschirm",
+          "isCorrect": false
+        },
+        {
+          "text": "Akku",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches Gerät nimmt die Stimme einer Person auf?",
+      "difficulty": "EASY",
+      "explanation": "Ein Mikrofon wandelt Schallschwingungen in ein Signal um.",
+      "options": [
+        {
+          "text": "Bildschirm",
+          "isCorrect": false
+        },
+        {
+          "text": "Mikrofon",
+          "isCorrect": true
+        },
+        {
+          "text": "Drucker",
+          "isCorrect": false
+        },
+        {
+          "text": "Router",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Sprache definiert hauptsächlich die Darstellung von Webseiten?",
+      "difficulty": "MEDIUM",
+      "explanation": "CSS definiert unter anderem Farben, Stile und Seitenlayouts.",
+      "options": [
+        {
+          "text": "HTML",
+          "isCorrect": false
+        },
+        {
+          "text": "SQL",
+          "isCorrect": false
+        },
+        {
+          "text": "Python",
+          "isCorrect": false
+        },
+        {
+          "text": "CSS",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Aus wie vielen Bits besteht eine IPv4-Adresse?",
+      "difficulty": "MEDIUM",
+      "explanation": "Eine IPv4-Adresse besteht aus genau 32 Bits.",
+      "options": [
+        {
+          "text": "64",
+          "isCorrect": false
+        },
+        {
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "text": "128",
+          "isCorrect": false
+        },
+        {
+          "text": "32",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welches System löst Domainnamen in IP-Adressen auf?",
+      "difficulty": "MEDIUM",
+      "explanation": "DNS ermittelt unter anderem die IP-Adressen zu Domainnamen.",
+      "options": [
+        {
+          "text": "USB",
+          "isCorrect": false
+        },
+        {
+          "text": "DNS",
+          "isCorrect": true
+        },
+        {
+          "text": "HTML",
+          "isCorrect": false
+        },
+        {
+          "text": "SMTP",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche SQL-Anweisung liest Daten aus einer Tabelle?",
+      "difficulty": "MEDIUM",
+      "explanation": "SELECT liest Daten aus einer relationalen Datenbank.",
+      "options": [
+        {
+          "text": "DROP",
+          "isCorrect": false
+        },
+        {
+          "text": "DELETE",
+          "isCorrect": false
+        },
+        {
+          "text": "SELECT",
+          "isCorrect": true
+        },
+        {
+          "text": "UPDATE",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welches Bauteil speichert vorübergehend Daten laufender Programme?",
+      "difficulty": "MEDIUM",
+      "explanation": "Der Arbeitsspeicher hält Daten laufender Programme vorübergehend bereit.",
+      "options": [
+        {
+          "text": "RAM",
+          "isCorrect": true
+        },
+        {
+          "text": "Netzteil",
+          "isCorrect": false
+        },
+        {
+          "text": "Lüfter",
+          "isCorrect": false
+        },
+        {
+          "text": "Bildschirm",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche Datenstruktur folgt dem FIFO-Prinzip?",
+      "difficulty": "HARD",
+      "explanation": "FIFO bedeutet, dass das zuerst eingefügte Element zuerst entfernt wird.",
+      "options": [
+        {
+          "text": "Stapel",
+          "isCorrect": false
+        },
+        {
+          "text": "Warteschlange",
+          "isCorrect": true
+        },
+        {
+          "text": "Ungeordnete Menge",
+          "isCorrect": false
+        },
+        {
+          "text": "Binärbaum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welche ACID-Eigenschaft garantiert die vollständige Ausführung oder Rücknahme einer Transaktion?",
+      "difficulty": "HARD",
+      "explanation": "Atomarität behandelt eine Transaktion als unteilbare Operation.",
+      "options": [
+        {
+          "text": "Konsistenz",
+          "isCorrect": false
+        },
+        {
+          "text": "Dauerhaftigkeit",
+          "isCorrect": false
+        },
+        {
+          "text": "Isolation",
+          "isCorrect": false
+        },
+        {
+          "text": "Atomarität",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welcher HTTP-Statuscode kennzeichnet die erfolgreiche Erstellung einer Ressource?",
+      "difficulty": "HARD",
+      "explanation": "HTTP 201 Created zeigt die erfolgreiche Erstellung einer Ressource an.",
+      "options": [
+        {
+          "text": "301",
+          "isCorrect": false
+        },
+        {
+          "text": "204",
+          "isCorrect": false
+        },
+        {
+          "text": "404",
+          "isCorrect": false
+        },
+        {
+          "text": "201",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Welche Worst-Case-Zeitkomplexität hat die binäre Suche in einem sortierten Array?",
+      "difficulty": "HARD",
+      "explanation": "Die binäre Suche halbiert den Suchbereich ungefähr bei jedem Schritt.",
+      "options": [
+        {
+          "text": "O(n²)",
+          "isCorrect": false
+        },
+        {
+          "text": "O(log n)",
+          "isCorrect": true
+        },
+        {
+          "text": "O(2ⁿ)",
+          "isCorrect": false
+        },
+        {
+          "text": "O(n)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Welcher Algorithmus findet kürzeste Wege von einem Startknoten in einem Graphen ohne negative Kantengewichte?",
+      "difficulty": "HARD",
+      "explanation": "Der Dijkstra-Algorithmus berechnet kürzeste Wege von einem Startknoten.",
+      "options": [
+        {
+          "text": "Dijkstra",
+          "isCorrect": true
+        },
+        {
+          "text": "Quicksort",
+          "isCorrect": false
+        },
+        {
+          "text": "Heapsort",
+          "isCorrect": false
+        },
+        {
+          "text": "Kruskal",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
