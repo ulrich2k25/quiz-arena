@@ -1,26 +1,1140 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+
+  --background: #070b18;
+  --foreground: #f8fafc;
+  --surface: #11182d;
+  --primary: #7c3aed;
+  --secondary: #22d3ee;
+  --gold: #fbbf24;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --muted: #94a3b8;
+  --border: #26324a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-gold: var(--gold);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
+  min-height: 100dvh;
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button, a, input, select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* QUIZ ARENA: ADAPTIVE GAME COMPONENTS */
+
+.qa-buzzer,
+.qa-question,
+.qa-answer-grid,
+.qa-timer {
+  container-type: inline-size;
+  max-inline-size: 100%;
+  min-inline-size: 0;
+}
+
+.qa-buzzer-ring {
+  inline-size: clamp(96px, 65cqi, 320px);
+  max-inline-size: min(100%, 26dvh);
+}
+
+.qa-buzzer-icon {
+  inline-size: clamp(18px, 10cqi, 44px);
+  block-size: clamp(18px, 10cqi, 44px);
+}
+
+.qa-buzzer-label {
+  font-size: clamp(10px, 4.5cqi, 24px);
+  letter-spacing: 0.04em;
+  overflow-wrap: anywhere;
+}
+
+.qa-buzzer button {
+  gap: clamp(2px, 0.7dvh, 10px);
+}
+
+.qa-question-content {
+  gap: clamp(6px, 1dvh, 18px);
+  padding: clamp(12px, 2dvh, 32px)
+           clamp(12px, 4cqi, 36px);
+  min-block-size: clamp(72px, 12dvh, 180px);
+}
+
+.qa-question-text {
+  font-size: clamp(16px, 5cqi, 44px);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  text-wrap: pretty;
+}
+
+.qa-answer-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(6px, 1dvh, 12px);
+}
+
+.qa-answer {
+  min-block-size: 48px;
+  gap: clamp(6px, 2cqi, 14px);
+  padding: clamp(7px, 1dvh, 14px);
+  touch-action: manipulation;
+}
+
+.qa-answer-letter {
+  inline-size: clamp(28px, 8cqi, 44px);
+  block-size: clamp(28px, 8cqi, 44px);
+  font-size: clamp(13px, 3cqi, 20px);
+}
+
+.qa-answer-text {
+  font-size: clamp(14px, 3.6cqi, 21px);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+@container (min-width: 460px) {
+  .qa-answer-grid > button {
+    min-block-size: 58px;
+  }
+}
+
+.qa-timer-sm {
+  inline-size: clamp(52px, 9dvh, 100px);
+}
+
+.qa-timer-md {
+  inline-size: clamp(76px, 14dvh, 176px);
+}
+
+.qa-timer-lg {
+  inline-size: clamp(100px, 22dvh, 288px);
+}
+
+.qa-timer-digits {
+  font-size: 31cqi;
+  line-height: 1;
+}
+
+.qa-timer-label {
+  font-size: clamp(7px, 9cqi, 13px);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+@media (max-height: 600px) {
+  .qa-buzzer-ring {
+    max-inline-size: min(100%, 22dvh);
+  }
+
+  .qa-question-content {
+    min-block-size: 0;
+    padding-block: 8px;
+  }
+}
+
+@media (min-width: 1920px) and (min-height: 1080px) {
+  .qa-buzzer-ring {
+    inline-size: clamp(180px, 65cqi, 420px);
+  }
+
+  .qa-question-text {
+    font-size: clamp(22px, 5cqi, 64px);
+  }
+}
+
+
+
+/* QUIZ ARENA: ADAPTIVE LIVE LAYOUT */
+
+.qa-live {
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  overflow-x: clip;
+}
+
+.qa-live-header {
+  padding: clamp(6px, 1dvh, 14px)
+           clamp(8px, 2vw, 32px);
+}
+
+.qa-header-actions {
+  gap: clamp(4px, 1vw, 8px);
+}
+
+.qa-header-actions button {
+  flex-shrink: 0;
+}
+
+.qa-round {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  inline-size: 100%;
+  gap: clamp(6px, 1dvh, 12px);
+}
+
+.qa-round > * {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+.qa-round-status {
+  order: 0;
+}
+
+.qa-your-turn {
+  order: 1;
+  font-size: clamp(14px, 2dvh, 20px);
+}
+
+.qa-question-slot {
+  order: 2;
+}
+
+.qa-ready-buzzer {
+  order: 3;
+}
+
+.qa-answer-slot {
+  order: 4;
+}
+
+.qa-accepted-buzzer {
+  order: 5;
+}
+
+.qa-status-title {
+  font-size: clamp(14px, 2dvh, 22px);
+  overflow-wrap: anywhere;
+}
+
+.qa-active-player {
+  margin: clamp(6px, 1dvh, 12px);
+  padding: clamp(6px, 1dvh, 12px);
+}
+
+.qa-active-name {
+  font-size: clamp(16px, 2.5dvh, 28px);
+  overflow-wrap: anywhere;
+}
+
+.qa-active-player p {
+  margin-block: 2px;
+}
+
+.qa-confirm {
+  min-block-size: 44px;
+  font-size: clamp(14px, 2dvh, 20px);
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+}
+
+.qa-accepted-buzzer .qa-buzzer-ring {
+  inline-size: 76px;
+  max-inline-size: 100%;
+}
+
+.qa-accepted-buzzer .qa-buzzer-icon {
+  inline-size: 18px;
+  block-size: 18px;
+}
+
+.qa-accepted-buzzer .qa-buzzer-label {
+  font-size: 9px;
+}
+
+.qa-round-result,
+.qa-final-result {
+  padding: clamp(12px, 2.5dvh, 36px);
+  overflow-wrap: anywhere;
+}
+
+.qa-final-result h1,
+.qa-final-result h2 {
+  font-size: clamp(24px, 4dvh, 52px);
+}
+
+.qa-final-result > svg {
+  inline-size: clamp(36px, 7dvh, 76px);
+  block-size: auto;
+}
+
+.qa-final-result p,
+.qa-final-result h1,
+.qa-final-result h2 {
+  margin-block-start: clamp(4px, 1dvh, 16px);
+}
+
+.qa-leaderboard {
+  min-inline-size: 0;
+}
+
+/* Smartphone : buzzer prioritaire, sans cacher la question. */
+
+@media (max-width: 639px),
+       (max-height: 500px) and (pointer: coarse) {
+
+  .qa-live:not([data-mode="SOLO_TRAINING"])
+    .qa-ready-buzzer {
+    order: 1;
+  }
+
+  .qa-live .qa-buzzer-ring {
+    inline-size: clamp(100px, 23dvh, 180px);
+    max-inline-size: 100%;
+  }
+
+  .qa-live .qa-accepted-buzzer .qa-buzzer-ring {
+    inline-size: 72px;
+  }
+
+  .qa-live .qa-question-content {
+    min-block-size: 0;
+    padding-block: 10px;
+  }
+
+  .qa-live .qa-question-text {
+    font-size: clamp(16px, 5cqi, 24px);
+  }
+
+  .qa-live .qa-round {
+    gap: 6px;
+  }
+
+  .qa-live .qa-header-actions {
+    gap: 4px;
+  }
+
+  .qa-live .qa-header-actions button {
+    min-block-size: 40px;
+  }
+}
+
+/* Options en deux colonnes si le panneau est assez large. */
+
+.qa-answer-grid {
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+
+/* Pendant l'attente du buzz, priorité à la question et au buzzer.
+   Les propositions réapparaissent quand la phase change. */
+
+.qa-live[data-phase="BUZZ_OPEN"][data-broadcast="false"]
+  .qa-answer-slot {
+  display: none;
+}
+
+
+
+/* QUIZ ARENA: ADAPTIVE VIEWPORT */
+
+.qa-live {
+  --qa-gap: clamp(6px, 1.2dvh, 16px);
+  --qa-padding: clamp(8px, 1.6vw, 28px);
+  box-sizing: border-box;
+  min-block-size: 100dvh;
+  padding-block-end: env(safe-area-inset-bottom, 0px);
+}
+
+.qa-live-header {
+  padding-block-start:
+    max(8px, env(safe-area-inset-top, 0px));
+  padding-inline-start:
+    max(var(--qa-padding), env(safe-area-inset-left, 0px));
+  padding-inline-end:
+    max(var(--qa-padding), env(safe-area-inset-right, 0px));
+}
+
+.qa-live-header > div:first-child {
+  flex: 1 1 100px;
+  overflow-wrap: anywhere;
+}
+
+.qa-header-actions {
+  justify-content: flex-end;
+  max-inline-size: 100%;
+}
+
+.qa-game-panel {
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-inline-size: 0;
+  gap: var(--qa-gap);
+  padding: var(--qa-gap) var(--qa-padding);
+}
+
+.qa-game-panel > * {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+.qa-player-panel {
+  max-inline-size: 860px;
+  margin-inline: auto;
+}
+
+.qa-broadcast-panel {
+  margin-inline: auto;
+}
+
+.qa-studio-live-space {
+  block-size: clamp(0px, 9dvh, 100px);
+}
+
+.qa-studio-final-space {
+  block-size: clamp(0px, 22dvh, 340px);
+}
+
+.qa-countdown {
+  padding: clamp(12px, 3dvh, 40px);
+}
+
+.qa-countdown-title {
+  margin-block-end: var(--qa-gap);
+  font-size: clamp(22px, 4dvh, 48px);
+}
+
+.qa-live .qa-answer-slot {
+  min-inline-size: 0;
+}
+
+.qa-leaderboard > div {
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+}
+
+/* Smartphone et fenêtres étroites */
+
+@media (max-width: 639px) {
+
+  .qa-live {
+    --qa-padding: 8px;
+    --qa-gap: 6px;
+  }
+
+  .qa-studio-live-space {
+    block-size: 0;
+  }
+
+  .qa-studio-final-space {
+    block-size: clamp(0px, 16dvh, 140px);
+  }
+
+  .qa-active-player {
+    display: none;
+  }
+
+  .qa-round-status {
+    padding-block: 4px;
+  }
+
+  .qa-header-actions button {
+    padding-inline: 6px;
+  }
+
+  .qa-header-actions {
+    gap: 4px;
+  }
+
+  .qa-final-actions button {
+    min-block-size: 44px;
+    padding: 10px;
+  }
+}
+
+/* Tablettes */
+
+@media (min-width: 640px) and (max-width: 1023px) {
+
+  .qa-player-panel {
+    max-inline-size: 720px;
+  }
+
+  .qa-broadcast-panel {
+    max-inline-size: 860px;
+  }
+}
+
+/* Ordinateurs et télévisions */
+
+@media (min-width: 1024px) {
+
+  .qa-studio-live-space {
+    display: none;
+  }
+
+  .qa-live[data-immersive="true"]
+    .qa-broadcast-panel {
+    inline-size: clamp(340px, 35vw, 760px);
+    max-inline-size: 100%;
+    margin-inline-start: auto;
+    margin-inline-end: 0;
+  }
+
+  .qa-live[data-immersive="false"]
+    .qa-broadcast-panel {
+    max-inline-size: 1000px;
+    margin-inline: auto;
+  }
+}
+
+/* Ecrans courts et orientation paysage */
+
+@media (max-height: 650px) {
+
+  .qa-live {
+    --qa-gap: 5px;
+  }
+
+  .qa-studio-live-space {
+    block-size: 0;
+  }
+
+  .qa-studio-final-space {
+    block-size: clamp(0px, 10dvh, 80px);
+  }
+
+  .qa-game-panel {
+    padding-block: 6px;
+  }
+
+  .qa-round-result,
+  .qa-final-result {
+    padding: 10px;
+  }
+
+  .qa-round-result h2 {
+    font-size: clamp(18px, 4dvh, 28px);
+  }
+}
+
+/* Très grands écrans */
+
+@media (min-width: 2560px) {
+
+  .qa-player-panel {
+    max-inline-size: 1200px;
+  }
+
+  .qa-live[data-immersive="true"]
+    .qa-broadcast-panel {
+    inline-size: min(32vw, 1200px);
+  }
+}
+
+
+
+/* QUIZ ARENA: TRAINING SUMMARY */
+
+.qa-training-stats {
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 90px), 1fr));
+}
+
+.qa-training-summary {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.qa-training-summary svg {
+  max-block-size: clamp(80px, 17dvh, 140px);
+}
+
+.qa-training-stats > div {
+  padding: clamp(6px, 1dvh, 14px);
+}
+
+
+
+/* QUIZ ARENA: TIE BREAK */
+
+.qa-tie-break {
+  order: -1;
+  min-inline-size: 0;
+  padding: clamp(6px, 1.2dvh, 16px);
+  overflow-wrap: anywhere;
+  font-size: clamp(12px, 1.8dvh, 20px);
+}
+
+.qa-tie-break p + p {
+  margin-block-start: 3px;
+}
+
+/* QUIZ ARENA: VICTORY LAYOUT */
+
+.qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"]) {
+  --victory-sidebar: clamp(280px, 27vw, 440px);
+  --victory-header: 64px;
+}
+
+.qa-live[data-phase="FINISHED"] .qa-final-result {
+  padding: 12px;
+}
+
+.qa-live[data-phase="FINISHED"] .qa-final-result > svg {
+  width: 36px;
+  height: 36px;
+}
+
+.qa-live[data-phase="FINISHED"] .qa-final-result h1 {
+  font-size: clamp(18px, 2.5dvh, 28px);
+  margin-top: 6px;
+}
+
+.qa-live[data-phase="FINISHED"] .qa-final-result h2 {
+  font-size: clamp(20px, 3dvh, 32px);
+}
+
+.qa-live[data-phase="FINISHED"] .qa-final-result p,
+.qa-live[data-phase="FINISHED"] .qa-final-result > div {
+  margin-top: 6px;
+}
+
+.qa-live[data-phase="FINISHED"] .qa-final-actions {
+  padding: 8px;
+}
+
+.qa-live[data-phase="FINISHED"] .qa-final-actions button {
+  min-height: 44px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+@media (min-width: 900px) and (orientation: landscape) {
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"]) {
+    height: 100dvh;
+    min-height: 100dvh;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) var(--victory-sidebar);
+    grid-template-rows: auto minmax(0, 1fr);
+    overflow: hidden;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"])
+  .qa-live-header {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    min-height: var(--victory-header);
+    z-index: 20;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"])
+  .qa-studio-background {
+    position: relative !important;
+    inset: auto !important;
+    grid-column: 1;
+    grid-row: 2;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0;
+    z-index: 0 !important;
+    overflow: hidden;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"])
+  .qa-studio-final-space {
+    display: none !important;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"])
+  .qa-game-panel {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    margin: 0 !important;
+    padding: 10px !important;
+    overflow-y: auto;
+    background: #070B18;
+    border-left: 1px solid rgba(255,255,255,.12);
+  }
+
+  .qa-live[data-phase="FINISHED"] .qa-leaderboard > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 899px), (orientation: portrait) {
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"])
+  .qa-studio-background {
+    position: relative !important;
+    inset: auto !important;
+    width: 100%;
+    height: 55dvh;
+    z-index: 0 !important;
+    overflow: hidden;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"])
+  .qa-studio-final-space {
+    display: none !important;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"]:not([data-mode="SOLO_TRAINING"])
+  .qa-game-panel {
+    background: #070B18;
+    margin: 0 auto !important;
+  }
+}
+
+/* QUIZ ARENA: VICTORY THREE COLUMNS */
+
+.qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"] {
+  --victory-side-width: clamp(180px, 17vw, 300px);
+}
+
+/* Compact and translucent side panels */
+
+.qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+.qa-final-actions,
+
+.qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+.qa-leaderboard {
+  background: rgba(10, 15, 30, 0.72);
+  backdrop-filter: blur(8px);
+  border-color: rgba(167, 139, 250, 0.20);
+  padding: 10px;
+  box-shadow: none;
+}
+
+@media (min-width: 1100px) and (orientation: landscape) {
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"] {
+    display: grid !important;
+    grid-template-columns:
+      var(--victory-side-width)
+      minmax(0, 1fr)
+      var(--victory-side-width);
+    grid-template-rows: auto minmax(0, 1fr);
+    height: 100dvh;
+    min-height: 100dvh;
+    overflow: hidden;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live-header {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    z-index: 20;
+  }
+
+  /* The complete studio remains visible */
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    position: relative !important;
+    inset: auto !important;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 0 !important;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    display: contents !important;
+  }
+
+  /* The giant screen already displays the winner */
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-result {
+    display: none;
+  }
+
+  /* Left: complete leaderboard */
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-leaderboard {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: center;
+    position: relative;
+    z-index: 10;
+    width: auto;
+    min-width: 0;
+    max-height: calc(100dvh - 100px);
+    margin: 12px;
+    overflow-y: auto;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-leaderboard > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    zoom: 0.68;
+  }
+
+  /* Right: replay and exit controls */
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions {
+    grid-column: 3;
+    grid-row: 2;
+    align-self: center;
+    position: relative;
+    z-index: 10;
+    width: auto;
+    max-height: calc(100dvh - 100px);
+    margin: 12px;
+    overflow-y: auto;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button {
+    min-height: 48px;
+    padding: 10px 8px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button span {
+    font-size: inherit;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-final-space {
+    display: none !important;
+  }
+}
+
+/* Phones and tablets: preserve the vertical layout */
+
+@media (max-width: 1099px), (orientation: portrait) {
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"] {
+    display: flex !important;
+    flex-direction: column;
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live-header {
+    order: 0;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    order: 1;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: 55dvh !important;
+    flex-shrink: 0;
+    z-index: 0 !important;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    order: 2;
+    width: 100% !important;
+    max-width: 680px !important;
+    height: auto;
+    margin: 0 auto !important;
+    overflow: visible;
+    border: 0;
+  }
+
+  .qa-live[data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-final-space {
+    display: none !important;
+  }
+}
+
+/* QUIZ ARENA: IMMERSIVE LIVE STUDIO */
+
+@media (min-width: 1100px) and (orientation: landscape) {
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]
+  :is(.qa-ready-buzzer, .qa-round-status, .qa-question-slot,
+      .qa-answer-slot, .qa-leaderboard) {
+    min-width: 0;
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) {
+    --live-sidebar: clamp(260px, 23vw, 440px);
+    --live-score-width: clamp(150px, 15vw, 280px);
+    --live-glass: rgba(10, 15, 30, 0.74);
+    min-height: 100dvh;
+  }
+
+  /* Compact control panel on the right */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) .qa-game-panel {
+    width: var(--live-sidebar);
+    inline-size: var(--live-sidebar);
+    max-width: 100%;
+    max-inline-size: 100%;
+    margin-inline-start: auto;
+    margin-inline-end: 0;
+    padding: 10px;
+    gap: 8px;
+  }
+
+  /* Translucent controls */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) :is(
+    .qa-ready-buzzer,
+    .qa-round-status,
+    .qa-your-turn,
+    .qa-round-result
+  ) {
+    background: var(--live-glass);
+    backdrop-filter: blur(5px);
+    border-color: rgba(167, 139, 250, 0.20);
+  }
+
+  /* Readable question without covering the studio */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:not(
+    [data-phase="FINISHED"]
+  ) .qa-question-content {
+    min-block-size: 0;
+    padding: 12px;
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:not(
+    [data-phase="FINISHED"]
+  ) .qa-question-text {
+    font-size: clamp(16px, 1.5vw, 26px);
+    line-height: 1.3;
+  }
+
+  /* Compact buzzer */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:not(
+    [data-phase="FINISHED"]
+  ) .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 16dvh, 170px);
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:not(
+    [data-phase="FINISHED"]
+  ) .qa-ready-buzzer .qa-buzzer-label {
+    font-size: clamp(12px, 1.2vw, 18px);
+  }
+
+  /* Interactive answers remain accessible */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:not(
+    [data-phase="FINISHED"]
+  ) .qa-answer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  /* Leaderboard on the opposite side */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) .qa-leaderboard {
+    position: fixed;
+    inset-inline-start: 12px;
+    inset-block-start: 90px;
+    width: var(--live-score-width);
+    max-height: calc(100dvh - 110px);
+    overflow-y: auto;
+    background: var(--live-glass);
+    backdrop-filter: blur(5px);
+    padding: 8px;
+    z-index: 10;
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:not(
+    [data-phase="FINISHED"]
+  ) .qa-leaderboard > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  /* Preserve the existing podium component */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:not(
+    [data-phase="FINISHED"]
+  ) .qa-leaderboard article {
+    padding-top: 12px;
+    zoom: 0.55;
+  }
+
+  /* Active player information follows the right side */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]
+  .qa-active-player {
+    width: var(--live-sidebar, 300px);
+    margin-inline-start: auto;
+    margin-inline-end: 10px;
+  }
+
+  /* Compact round results */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]
+  .qa-round-result {
+    padding: 12px;
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]
+  .qa-round-result h2 {
+    font-size: clamp(20px, 2vw, 30px);
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]
+  .qa-round-result p {
+    font-size: clamp(13px, 1.1vw, 18px);
+  }
+}
+
+/* QUIZ ARENA: DYNAMIC IMMERSIVE GAMEPLAY */
+
+@media (min-width: 1100px) and (orientation: landscape) {
+
+  /* Normal gameplay: preserve the complete studio. */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) .qa-game-panel {
+    transition:
+      width 280ms ease,
+      inline-size 280ms ease;
+  }
+
+  /* More reading space only for the active participant. */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"] {
+    --live-sidebar: clamp(360px, 34vw, 620px);
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"]
+  .qa-question-text {
+    font-size: clamp(20px, 1.9vw, 34px);
+    line-height: 1.3;
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"]
+  .qa-question-content {
+    padding: clamp(12px, 1.4vw, 24px);
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"]
+  .qa-answer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"]
+  .qa-answer-grid button {
+    min-height: clamp(48px, 7dvh, 76px);
+    font-size: clamp(16px, 1.4vw, 25px);
+    padding: 10px 14px;
+  }
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"]
+  .qa-confirm {
+    min-height: 52px;
+    font-size: clamp(16px, 1.5vw, 26px);
+  }
+
+  /* The accepted buzzer is secondary during answering. */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"]
+  .qa-accepted-buzzer {
+    display: none;
+  }
+
+  /* Keep the current player announcement inside the panel. */
+
+  .qa-live[data-immersive="true"][data-large-studio="true"][data-phase="ANSWERING"][data-has-turn="true"]
+  .qa-active-player {
+    display: none;
+  }
+}
+
+/* Respect reduced-motion accessibility preferences. */
+
+@media (prefers-reduced-motion: reduce) {
+  .qa-live .qa-game-panel {
+    transition: none !important;
+  }
 }
