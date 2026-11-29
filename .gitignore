@@ -20,3 +20,9 @@ skills-lock.json
 
 # Generated Prisma client
 /backend/generated/prisma/
+
+# Local question review cache
+/backend/data/question-reviews/
+
+# Generated backend Prisma client
+/backend/src/generated/prisma/

@@ -2,7 +2,7 @@
   "name": "quiz-arena",
   "version": "1.0.0",
   "private": true,
-  "description": "Multiplayer real-time quiz game",
+  "description": "Quiz Arena - immersive real-time multiplayer quiz game",
   "workspaces": [
     "frontend",
     "backend",
@@ -13,7 +13,11 @@
     "dev:backend": "npm run start:dev --workspace=backend",
     "build:frontend": "npm run build --workspace=frontend",
     "build:backend": "npm run build --workspace=backend",
-    "build": "npm run build:backend && npm run build:frontend"
+    "build": "npm run build:backend && npm run build:frontend",
+    "db:setup": "npm run db:setup --workspace=backend",
+    "db:generate": "npm run db:generate --workspace=backend",
+    "db:status": "npm run db:status --workspace=backend",
+    "questions:stats": "npm run questions:stats --workspace=backend"
   },
   "allowScripts": {
     "prisma@7.10.1": true,
