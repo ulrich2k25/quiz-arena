@@ -1,13 +1,261 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Get a free hosted Postgres database in seconds: `npx create-db`
-
 generator client {
   provider = "prisma-client"
-  output   = "../generated/prisma"
+  output   = "../src/generated/prisma"
 }
 
 datasource db {
   provider = "postgresql"
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum QuestionStatus {
+  DRAFT
+  APPROVED
+  ARCHIVED
+}
+
+enum QuestionSource {
+  MANUAL
+  AI
+  IMPORTED
+}
+
+enum GameMode {
+  LOCAL
+  ONLINE
+  SOLO_TRAINING
+  SOLO_BATTLE
+  HYBRID
+}
+
+enum PlayerType {
+  HUMAN
+  BOT
+}
+
+enum GameStatus {
+  WAITING
+  IN_PROGRESS
+  FINISHED
+  CANCELLED
+}
+
+enum RoundStatus {
+  PENDING
+  BUZZ_OPEN
+  ANSWERING
+  COMPLETED
+}
+
+enum GenerationStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+}
+
+model Category {
+  id          String             @id @default(uuid())
+  slug        String
+  name        String
+  description String?
+  icon        String?
+  color       String?
+  language    String             @default("fr")
+  isActive    Boolean            @default(true)
+  questions   Question[]
+  gameRooms   GameRoomCategory[]
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+
+  @@unique([slug, language])
+}
+
+model Question {
+  id                String           @id @default(uuid())
+  text              String
+  explanation       String?
+  language          String           @default("fr")
+  difficulty        Difficulty       @default(MEDIUM)
+  status            QuestionStatus   @default(DRAFT)
+  source            QuestionSource   @default(MANUAL)
+  categoryId        String
+  category          Category         @relation(fields: [categoryId], references: [id])
+  generationBatchId String?
+  generationBatch   GenerationBatch? @relation(fields: [generationBatchId], references: [id])
+  options           AnswerOption[]
+  gameQuestions     GameQuestion[]
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+
+  @@index([categoryId, difficulty, language, status])
+}
+
+model AnswerOption {
+  id         String         @id @default(uuid())
+  questionId String
+  question   Question       @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  text       String
+  isCorrect  Boolean        @default(false)
+  position   Int
+  answers    PlayerAnswer[]
+
+  @@unique([questionId, position])
+}
+
+model GameRoom {
+  mode              GameMode           @default(LOCAL)
+  id                String             @id @default(uuid())
+  code              String             @unique
+  hostTokenHash     String
+  status            GameStatus         @default(WAITING)
+  language          String             @default("fr")
+  maxPlayers        Int                @default(8)
+  botCount          Int                @default(0)
+  botProfileIds     String[]           @default([])
+  questionCount     Int                @default(10)
+  buzzTimeSeconds   Int                @default(15)
+  answerTimeSeconds Int                @default(10)
+  difficulty        Difficulty?
+  players           Player[]
+  questions         GameQuestion[]
+  matches           GameMatch[]
+  categories        GameRoomCategory[]
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+  startedAt         DateTime?
+  finishedAt        DateTime?
+}
+
+model Player {
+  id               String         @id @default(uuid())
+  roomId           String
+  room             GameRoom       @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  nickname         String
+  avatar           String?
+  color            String?
+  type             PlayerType     @default(HUMAN)
+  botProfileId     String?
+  sessionTokenHash String?        @unique
+  score            Int            @default(0)
+  isConnected      Boolean        @default(false)
+  answers          PlayerAnswer[]
+  joinedAt         DateTime       @default(now())
+  lastSeenAt       DateTime       @default(now())
+
+  @@unique([roomId, nickname])
+  @@index([roomId])
+}
+
+model GameQuestion {
+  id         String         @id @default(uuid())
+  roomId     String
+  room       GameRoom       @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  questionId String
+  question   Question       @relation(fields: [questionId], references: [id])
+  matchId    String?
+  match      GameMatch?     @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  position   Int
+  status     RoundStatus    @default(PENDING)
+  answers    PlayerAnswer[]
+  startedAt  DateTime?
+  finishedAt DateTime?
+
+  @@unique([matchId, position])
+  @@unique([matchId, questionId])
+  @@index([roomId])
+}
+
+model PlayerAnswer {
+  id             String        @id @default(uuid())
+  playerId       String
+  player         Player        @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  gameQuestionId String
+  gameQuestion   GameQuestion  @relation(fields: [gameQuestionId], references: [id], onDelete: Cascade)
+  answerOptionId String?
+  answerOption   AnswerOption? @relation(fields: [answerOptionId], references: [id])
+  isCorrect      Boolean       @default(false)
+  points         Int           @default(0)
+  reactionTimeMs Int?
+  answerTimeMs   Int?
+  buzzedAt       DateTime?
+  answeredAt     DateTime?
+  createdAt      DateTime      @default(now())
+
+  @@unique([playerId, gameQuestionId])
+  @@index([gameQuestionId])
+}
+
+model AdminUser {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model GenerationBatch {
+  id             String           @id @default(uuid())
+  topic          String
+  language       String           @default("fr")
+  difficulty     Difficulty
+  requestedCount Int
+  generatedCount Int              @default(0)
+  model          String?
+  status         GenerationStatus @default(PENDING)
+  errorMessage   String?
+  questions      Question[]
+  createdAt      DateTime         @default(now())
+  completedAt    DateTime?
+}
+
+model GameRoomCategory {
+  roomId     String
+  categoryId String
+
+  room     GameRoom @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  category Category @relation(fields: [categoryId], references: [id])
+
+  @@id([roomId, categoryId])
+  @@index([categoryId])
+}
+
+model GameMatch {
+  id         String            @id @default(uuid())
+  roomId     String
+  room       GameRoom          @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  number     Int
+  status     GameStatus        @default(WAITING)
+  questions  GameQuestion[]
+  results    GameMatchResult[]
+  startedAt  DateTime?
+  finishedAt DateTime?
+  createdAt  DateTime          @default(now())
+
+  @@unique([roomId, number])
+  @@index([roomId, status])
+}
+
+model GameMatchResult {
+  id                    String     @id @default(uuid())
+  matchId               String
+  match                 GameMatch  @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  playerId              String
+  nickname              String
+  playerType            PlayerType
+  score                 Int
+  rank                  Int
+  correctAnswers        Int
+  incorrectAnswers      Int
+  averageReactionTimeMs Float?
+  createdAt             DateTime   @default(now())
+
+  @@unique([matchId, playerId])
+  @@index([matchId, rank])
 }
