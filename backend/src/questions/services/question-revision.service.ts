@@ -94,6 +94,13 @@ If only the difficulty is incorrect,
 preserve the question and adjust its difficulty.
 
 Do not invent facts or sources.
+Treat review suggestions as potentially incorrect.
+Independently assess all suggested corrections.
+Never assume the reviewer's factual claims are correct.
+Replace an unreliable question with a reliable question
+from the same topic and category when necessary.
+Ensure that the corrected answer and explanation are
+consistent with the exact wording of the question.
 Do not claim external verification.
 
 Return exactly one revision per submitted question.

@@ -84,6 +84,16 @@ Requirements:
 - Include surprising and educational facts from
   different regions, cultures and scientific disciplines.
 - Avoid facts that change frequently.
+- Prefer stable and well-established factual knowledge.
+- Avoid obscure geographical superlatives unless certain.
+- Never invent numerical values, rankings or records.
+- Do not confuse countries, territories and geographical regions.
+- Ensure that the question remains unambiguous beyond
+  the four supplied answer options.
+- If uncertain about a fact, replace the entire question.
+- Prefer a reliable question over a complex but uncertain one.
+- Match the requested difficulty through the knowledge
+  required, not through complicated wording.
 - Avoid duplicate or closely related questions.
 - Avoid misleading trick questions.
 - Keep questions between 10 and 250 characters.

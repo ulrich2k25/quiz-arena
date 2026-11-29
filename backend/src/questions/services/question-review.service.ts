@@ -51,6 +51,21 @@ export class QuestionReviewService {
       throw new Error('DUPLICATE_INPUT_IDS');
     }
 
+    const idMapping = new Map<string, string>();
+
+    const compactQuestions = questions.map(
+      (question, index) => {
+        const temporaryId = `Q${index + 1}`;
+
+        idMapping.set(temporaryId, question.id);
+
+        return {
+          ...question,
+          id: temporaryId,
+        };
+      },
+    );
+
     const response = await this.openai.responses.parse({
       model: this.model,
 
@@ -109,6 +124,20 @@ listed instruments belong to that tradition.
 A precise distinguishing characteristic is required.
 
 When uncertain, do not return PASS.
+
+Additional quality requirements:
+- Independently verify the logical consistency of every
+  suggested correction.
+- Never replace an incorrect fact with another unsupported fact.
+- Check the exact geographical, historical or scientific criteria.
+- Treat factual correctness and difficulty classification
+  as separate quality dimensions.
+- Difficulty recommendations must reflect the knowledge
+  required to answer, not merely the wording.
+- Do not approve a question solely because its marked
+  answer appears plausible.
+- If a reliable correction is unavailable, return null
+  for the suggested question and explanation.
 Do not invent sources or claim external verification.
 For correctable questions, suggest improvements
 in the original language.
@@ -116,7 +145,7 @@ Return exactly one review for each submitted ID.
 Preserve every question ID exactly.
 `,
 
-      input: JSON.stringify(questions),
+      input: JSON.stringify(compactQuestions),
 
       text: {
         format: zodTextFormat(
@@ -135,8 +164,23 @@ Preserve every question ID exactly.
       throw new Error('QUESTION_REVIEW_INCOMPLETE');
     }
 
+    const mappedReviews = parsed.reviews.map(review => {
+      const originalId = idMapping.get(review.questionId);
+
+      if (!originalId) {
+        throw new Error(
+          'INVALID_REVIEW_TEMPORARY_ID: ' + review.questionId,
+        );
+      }
+
+      return {
+        ...review,
+        questionId: originalId,
+      };
+    });
+
     const receivedIds = new Set(
-      parsed.reviews.map(review => review.questionId),
+      mappedReviews.map(review => review.questionId),
     );
 
     if (
@@ -144,10 +188,18 @@ Preserve every question ID exactly.
       receivedIds.size !== expectedIds.size ||
       [...expectedIds].some(id => !receivedIds.has(id))
     ) {
+      console.error('REVIEW ID MISMATCH', {
+        expectedCount: questions.length,
+        receivedCount: mappedReviews.length,
+        missingIds: [...expectedIds].filter(
+          id => !receivedIds.has(id),
+        ),
+      });
+
       throw new Error('INVALID_REVIEW_IDS');
     }
 
-    const reviews = parsed.reviews.map(review => {
+    const reviews = mappedReviews.map(review => {
       const allChecksPassed =
         review.factualAccuracy &&
         review.unambiguous &&

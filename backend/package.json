@@ -31,7 +31,9 @@
     "db:seed:categories": "tsx prisma/seeds/categories.ts",
     "db:seed:questions": "tsx scripts/seed-multilingual-test-questions.ts",
     "db:seed": "npm run db:seed:categories && npm run db:seed:questions",
-    "db:setup": "npm run db:generate && npm run db:deploy && npm run db:seed"
+    "db:setup": "npm run db:generate && npm run db:deploy && npm run db:seed",
+    "questions:revise": "tsx scripts/revise-question-bank.ts",
+    "questions:import": "tsx scripts/import-question-bank.ts"
   },
   "dependencies": {
     "@nestjs/common": "^12.0.1",

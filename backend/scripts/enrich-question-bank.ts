@@ -4,6 +4,7 @@ import {
   mkdirSync,
   existsSync,
   writeFileSync,
+  appendFileSync,
 } from 'node:fs';
 
 import { join } from 'node:path';
@@ -46,6 +47,46 @@ const approve = args.includes('--approve-reviewed');
 const target = Number(argument('target', '20'));
 const maxCalls = Number(argument('max-calls', '2'));
 
+const maxBudget = Number(
+  argument('max-budget-usd', '0.25'),
+);
+
+const maxInputTokens = Number(
+  argument('max-input-tokens', '100000'),
+);
+
+const maxOutputTokens = Number(
+  argument('max-output-tokens', '100000'),
+);
+
+const prices = {
+  'gpt-4.1-mini': { input: 0.40, output: 1.60 },
+  'gpt-5.4-mini': { input: 0.75, output: 4.50 },
+};
+
+function getPrice(model: string) {
+  for (const [name, price] of Object.entries(prices)) {
+    if (model === name || model.startsWith(name + '-')) {
+      return price;
+    }
+  }
+
+  throw new Error('UNKNOWN_MODEL_PRICING: ' + model);
+}
+
+function estimateCost(
+  model: string,
+  input: number,
+  output: number,
+): number {
+  const price = getPrice(model);
+
+  return (
+    input * price.input +
+    output * price.output
+  ) / 1_000_000;
+}
+
 const requestedLanguage = argument('language', 'all');
 const requestedCategory = argument('category', 'all');
 
@@ -81,7 +122,40 @@ async function main() {
     throw new Error('INVALID_LANGUAGE');
   }
 
+  if (
+    !Number.isFinite(maxBudget) ||
+    maxBudget <= 0 ||
+    !Number.isSafeInteger(maxInputTokens) ||
+    maxInputTokens <= 0 ||
+    !Number.isSafeInteger(maxOutputTokens) ||
+    maxOutputTokens <= 0
+  ) {
+    throw new Error('INVALID_BUDGET_CONFIGURATION');
+  }
+
   const config = new ConfigService();
+
+  const generatorModel = config.get<string>(
+    'OPENAI_QUIZ_MODEL',
+    'gpt-4.1-mini',
+  );
+
+  const reviewerModel = config.get<string>(
+    'OPENAI_REVIEW_MODEL',
+    'gpt-4.1-mini',
+  );
+
+  let estimatedSpent = 0;
+  let reservedCost = 0;
+  let reservedInput = 0;
+  let reservedOutput = 0;
+
+  const usageLog = join(
+    process.cwd(),
+    'data',
+    'question-reviews',
+    'usage.jsonl',
+  );
   const prisma = new PrismaService(config);
 
   let calls = 0;
@@ -102,6 +176,45 @@ async function main() {
   let archived = 0;
   let revisionRequired = 0;
 
+  function reserveRequest(
+    model: string,
+    estimatedInput: number,
+    outputLimit: number,
+  ): boolean {
+    const cost = estimateCost(
+      model,
+      estimatedInput,
+      outputLimit,
+    );
+
+    if (
+      estimatedSpent + reservedCost + cost > maxBudget ||
+      inputTokens + reservedInput + estimatedInput > maxInputTokens ||
+      outputTokens + reservedOutput + outputLimit > maxOutputTokens
+    ) {
+      console.log('BUDGET LIMIT: request skipped');
+      return false;
+    }
+
+    appendFileSync(
+      usageLog,
+      JSON.stringify({
+        type: 'reservation',
+        timestamp: new Date().toISOString(),
+        model,
+        estimatedInput,
+        outputLimit,
+        estimatedCostUsd: cost,
+      }) + '\\n',
+    );
+
+    reservedCost += cost;
+    reservedInput += estimatedInput;
+    reservedOutput += outputLimit;
+
+    return true;
+  }
+
   function recordUsage(
     model: string,
     usage?: {
@@ -109,7 +222,35 @@ async function main() {
       output_tokens: number;
     },
   ) {
-    inputTokens += usage?.input_tokens ?? 0;
+    if (!usage) {
+      throw new Error('MISSING_API_USAGE');
+    }
+
+    const cost = estimateCost(
+      model,
+      usage.input_tokens,
+      usage.output_tokens,
+    );
+
+    estimatedSpent += cost;
+
+    appendFileSync(
+      usageLog,
+      JSON.stringify({
+        type: 'usage',
+        timestamp: new Date().toISOString(),
+        model,
+        inputTokens: usage.input_tokens,
+        outputTokens: usage.output_tokens,
+        estimatedCostUsd: cost,
+      }) + '\\n',
+    );
+
+    reservedCost = 0;
+    reservedInput = 0;
+    reservedOutput = 0;
+
+    inputTokens += usage.input_tokens;
     outputTokens += usage?.output_tokens ?? 0;
 
     const current = usageByModel.get(model) ?? {
@@ -229,6 +370,9 @@ async function main() {
 
     console.log('Target per combination:', target);
     console.log('API call limit:', maxCalls);
+    console.log('Estimated budget USD:', maxBudget);
+    console.log('Input token budget:', maxInputTokens);
+    console.log('Output token budget:', maxOutputTokens);
 
     if (!execute) {
       console.log(
@@ -296,6 +440,14 @@ async function main() {
           item.difficulty,
         );
 
+        const count = Math.min(20, item.missing);
+
+        if (!reserveRequest(
+          generatorModel,
+          8000,
+          600 + count * 500,
+        )) break;
+
         calls++;
 
         const result = await bank.generateAndSave({
@@ -348,6 +500,18 @@ async function main() {
         questions.length,
         'questions',
       );
+
+      const reviewInputEstimate =
+        8000 + Buffer.byteLength(
+          JSON.stringify(questions),
+          'utf8',
+        );
+
+      if (!reserveRequest(
+        reviewerModel,
+        reviewInputEstimate,
+        800 + questions.length * 600,
+      )) break;
 
       calls++;
 
@@ -451,6 +615,9 @@ async function main() {
       inputTokens,
       outputTokens,
       totalTokens: inputTokens + outputTokens,
+      estimatedCostUsd: estimatedSpent.toFixed(6),
+      unresolvedReservationUsd: reservedCost.toFixed(6),
+      estimatedBudgetUsd: maxBudget,
     }]);
 
     console.log('\\n=== USAGE BY MODEL ===\\n');

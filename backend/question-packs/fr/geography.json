@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "language": "fr",
+  "category": "geography",
+  "questions": [
+    {
+      "text": "Quelle est la capitale du Sénégal ?",
+      "difficulty": "EASY",
+      "explanation": "Dakar est la capitale du Sénégal.",
+      "options": [
+        {"text": "Dakar", "isCorrect": true},
+        {"text": "Thiès", "isCorrect": false},
+        {"text": "Saint-Louis", "isCorrect": false},
+        {"text": "Kaolack", "isCorrect": false}
+      ]
+    },
+    {
+      "text": "Sur quel continent se trouve le désert du Sahara ?",
+      "difficulty": "EASY",
+      "explanation": "Le Sahara s'étend sur une grande partie de l'Afrique du Nord.",
+      "options": [
+        {"text": "Asie", "isCorrect": false},
+        {"text": "Afrique", "isCorrect": true},
+        {"text": "Europe", "isCorrect": false},
+        {"text": "Océanie", "isCorrect": false}
+      ]
+    },
+    {
+      "text": "Quel détroit sépare la péninsule Ibérique du Maroc ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le détroit de Gibraltar relie la mer Méditerranée à l'océan Atlantique.",
+      "options": [
+        {"text": "Détroit de Béring", "isCorrect": false},
+        {"text": "Détroit de Malacca", "isCorrect": false},
+        {"text": "Détroit de Gibraltar", "isCorrect": true},
+        {"text": "Détroit d'Ormuz", "isCorrect": false}
+      ]
+    },
+    {
+      "text": "Dans quel pays se trouve le site historique du Machu Picchu ?",
+      "difficulty": "MEDIUM",
+      "explanation": "Le Machu Picchu est un ancien site inca situé dans les Andes péruviennes.",
+      "options": [
+        {"text": "Bolivie", "isCorrect": false},
+        {"text": "Chili", "isCorrect": false},
+        {"text": "Équateur", "isCorrect": false},
+        {"text": "Pérou", "isCorrect": true}
+      ]
+    },
+    {
+      "text": "Quel détroit sépare l'île de Tasmanie du continent australien ?",
+      "difficulty": "HARD",
+      "explanation": "Le détroit de Bass sépare la Tasmanie du sud-est de l'Australie continentale.",
+      "options": [
+        {"text": "Détroit de Torres", "isCorrect": false},
+        {"text": "Détroit de Bass", "isCorrect": true},
+        {"text": "Détroit de Cook", "isCorrect": false},
+        {"text": "Détroit de Sunda", "isCorrect": false}
+      ]
+    }
+  ]
+}
