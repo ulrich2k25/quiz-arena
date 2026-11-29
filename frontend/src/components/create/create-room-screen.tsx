@@ -15,6 +15,10 @@ import {
 
 import { Link, useRouter } from '@/i18n/navigation';
 import { ArenaLogo } from '@/components/ui/arena-logo';
+import {
+  AvatarSelector,
+  type HumanAvatar,
+} from '@/components/ui/avatar-selector';
 import { ArenaBackground } from '@/components/home/arena-background';
 import { LanguageSwitcher } from '@/components/layout/language-switcher';
 
@@ -136,6 +140,7 @@ export function CreateRoomScreen() {
     ?? modeLabels.fr;
 
   const [nickname, setNickname] = useState('');
+  const [avatar, setAvatar] = useState<HumanAvatar>('male');
 
   const [hostPlays, setHostPlays] =
     useState(false);
@@ -316,6 +321,7 @@ export function CreateRoomScreen() {
         const player = await api.joinRoom({
           code: room.code,
           nickname: nickname.trim(),
+          avatar,
         });
 
         saveSession({
@@ -477,13 +483,19 @@ export function CreateRoomScreen() {
                 disabled={loading}
                 required
                 minLength={2}
-                maxLength={24}
+                maxLength={20}
                 pattern=".*[^ ].*"
                 autoComplete="off"
                 onChange={event =>
                   setNickname(event.target.value)
                 }
                 className={fieldClass}
+              />
+
+              <AvatarSelector
+                value={avatar}
+                onChange={setAvatar}
+                disabled={loading}
               />
             </div>
           )}

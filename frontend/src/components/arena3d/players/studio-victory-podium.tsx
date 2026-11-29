@@ -125,6 +125,7 @@ export function StudioVictoryPodium({
               position={[0, height, 0]}
               rotation={0}
               isBot={player.type === 'BOT'}
+              avatar={player.avatar}
               state={
                 player.rank === 1
                   ? 'CELEBRATING'

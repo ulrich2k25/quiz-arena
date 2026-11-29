@@ -2,6 +2,7 @@ import {
   IsIn,
   IsInt,
   IsArray,
+  IsUUID,
   IsString,
   ArrayUnique,
   ArrayMaxSize,
@@ -15,7 +16,7 @@ export class CreateRoomDto {
   @IsArray()
   @ArrayUnique()
   @ArrayMaxSize(16)
-  @IsString({ each: true })
+  @IsUUID('all', { each: true })
   categoryIds: string[] = [];
 
   @ValidateIf((_, value) => value !== undefined)

@@ -5,7 +5,7 @@ import {
   NotFoundException,
 } from '@nestjs/common';
 
-import { randomInt } from 'node:crypto';
+import { randomInt, randomUUID } from 'node:crypto';
 
 import {
   PrismaService,
@@ -266,10 +266,24 @@ export class GameInitializationService {
 
       const gameQuestions = [];
 
+      const gameQuestionRows: {
+        id: string;
+        roomId: string;
+        matchId: string;
+        questionId: string;
+        position: number;
+        status: 'PENDING';
+      }[] = [];
+
+      const questionsById = new Map(
+        questions.map(question => [
+          question.id,
+          question,
+        ]),
+      );
+
       for (const [position, questionId] of selectedIds.entries()) {
-        const question = questions.find(
-          item => item.id === questionId,
-        )!;
+        const question = questionsById.get(questionId)!;
 
         if (
           question.options.length !== 4 ||
@@ -282,15 +296,16 @@ export class GameInitializationService {
           );
         }
 
-        const gameQuestion = await tx.gameQuestion.create({
-          data: {
-            roomId: room.id,
-            matchId: match.id,
-            questionId,
-            position,
-            status: 'PENDING',
-          },
-        });
+        const gameQuestion = {
+          id: randomUUID(),
+          roomId: room.id,
+          matchId: match.id,
+          questionId,
+          position,
+          status: 'PENDING' as const,
+        };
+
+        gameQuestionRows.push(gameQuestion);
 
         gameQuestions.push({
           id: question.id,
@@ -309,6 +324,10 @@ export class GameInitializationService {
           ),
         });
       }
+
+      await tx.gameQuestion.createMany({
+        data: gameQuestionRows,
+      });
 
       await tx.player.updateMany({
         where: {
@@ -339,7 +358,14 @@ export class GameInitializationService {
         tieBreak: null,
 
         reserveQuestions: this.shuffle(
-          reserveQuestions.map(question => ({
+          reserveQuestions
+            .filter(question =>
+              question.options.length === 4 &&
+              question.options.filter(
+                option => option.isCorrect,
+              ).length === 1,
+            )
+            .map(question => ({
             id: question.id,
             text: question.text,
             explanation: question.explanation,

@@ -74,6 +74,53 @@ export class RealtimeService {
     };
   }
 
+  async touchWaitingRoom(roomId: string) {
+    await this.prisma.gameRoom.updateMany({
+      where: {
+        id: roomId,
+        status: 'WAITING',
+      },
+      data: {
+        updatedAt: new Date(),
+      },
+    });
+  }
+
+  async expireUnusedRooms(
+    activeRoomIds: string[],
+  ): Promise<number> {
+    const cutoff = new Date(
+      Date.now() - 24 * 60 * 60 * 1000,
+    );
+
+    const result = await this.prisma.gameRoom.updateMany({
+      where: {
+        status: 'WAITING',
+        id: {
+          notIn: activeRoomIds,
+        },
+        updatedAt: {
+          lt: cutoff,
+        },
+        players: {
+          none: {
+            type: 'HUMAN',
+            OR: [
+              { isConnected: true },
+              { lastSeenAt: { gte: cutoff } },
+            ],
+          },
+        },
+      },
+      data: {
+        status: 'CANCELLED',
+        finishedAt: new Date(),
+      },
+    });
+
+    return result.count;
+  }
+
   async getLobbyState(roomId: string) {
     return this.prisma.gameRoom.findUnique({
       where: {

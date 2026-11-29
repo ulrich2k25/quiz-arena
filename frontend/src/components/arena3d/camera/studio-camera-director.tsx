@@ -178,22 +178,45 @@ export function StudioCameraDirector({
       }
 
       case 'INTRO': {
+        const progress = reducedMotion
+          ? 1
+          : THREE.MathUtils.clamp(
+              elapsed.current / 3,
+              0,
+              1,
+            );
+
+        const eased =
+          progress * progress * (3 - 2 * progress);
+
         const angle = reducedMotion
           ? 0
-          : Math.sin(
-              elapsed.current * 0.45,
-            ) * 0.6;
+          : THREE.MathUtils.lerp(
+              -0.45,
+              0,
+              eased,
+            );
+
+        const distance = THREE.MathUtils.lerp(
+          portrait ? 12.5 : 13,
+          portrait ? 12 : 10.5,
+          eased,
+        );
 
         targetPosition.set(
-          Math.sin(angle) * 11,
-          portrait ? 6.5 : 4.3,
-          Math.cos(angle) * 11,
+          Math.sin(angle) * distance,
+          THREE.MathUtils.lerp(
+            portrait ? 7.5 : 6,
+            portrait ? 6.5 : 3.8,
+            eased,
+          ),
+          Math.cos(angle) * distance,
         );
 
         targetLookAt.set(
           0,
           2.8,
-          -5,
+          -5.2,
         );
 
         break;

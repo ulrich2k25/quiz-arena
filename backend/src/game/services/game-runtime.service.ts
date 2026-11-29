@@ -81,6 +81,12 @@ export class GameRuntimeService {
   }
 
   getActiveGameCount(): number {
+    return [...this.games.values()].filter(
+      state => state.phase !== 'FINISHED',
+    ).length;
+  }
+
+  getStoredGameCount(): number {
     return this.games.size;
   }
 }

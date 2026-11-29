@@ -38,7 +38,59 @@ export class RoomsService {
   }
 
 
+  private readonly categoryCache = new Map<
+    string,
+    {
+      expiresAt: number;
+      data: Awaited<
+        ReturnType<RoomsService['loadCategories']>
+      >;
+    }
+  >();
+
+  private readonly categoryRequests = new Map<
+    string,
+    ReturnType<RoomsService['loadCategories']>
+  >();
+
   async getCategories(language: string) {
+    if (!['fr', 'en', 'de'].includes(language)) {
+      throw new BadRequestException(
+        'INVALID_LANGUAGE',
+      );
+    }
+
+    const cached = this.categoryCache.get(language);
+
+    if (cached && cached.expiresAt > Date.now()) {
+      return cached.data;
+    }
+
+    const pending = this.categoryRequests.get(language);
+
+    if (pending) {
+      return pending;
+    }
+
+    const request = this.loadCategories(language);
+
+    this.categoryRequests.set(language, request);
+
+    try {
+      const data = await request;
+
+      this.categoryCache.set(language, {
+        data,
+        expiresAt: Date.now() + 60_000,
+      });
+
+      return data;
+    } finally {
+      this.categoryRequests.delete(language);
+    }
+  }
+
+  private async loadCategories(language: string) {
     if (!['fr', 'en', 'de'].includes(language)) {
       throw new BadRequestException(
         'INVALID_LANGUAGE',
@@ -334,6 +386,7 @@ export class RoomsService {
           data: {
             roomId: room.id,
             nickname: dto.nickname,
+            avatar: dto.avatar ?? 'male',
             type: 'HUMAN',
             sessionTokenHash: this.hashToken(sessionToken),
             color: colors[room._count.players % colors.length],

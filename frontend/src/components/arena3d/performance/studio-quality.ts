@@ -2,7 +2,8 @@ export type StudioQuality =
   | 'LOW'
   | 'MEDIUM'
   | 'HIGH'
-  | 'ULTRA';
+  | 'ULTRA'
+  | 'CINEMA';
 
 export const QUALITY_SETTINGS = {
   LOW: {
@@ -25,6 +26,11 @@ export const QUALITY_SETTINGS = {
     shadows: true,
     spotlights: 6,
   },
+  CINEMA: {
+    dpr: 1.5,
+    shadows: true,
+    spotlights: 6,
+  },
 } as const;
 
 const levels: StudioQuality[] = [
@@ -32,6 +38,7 @@ const levels: StudioQuality[] = [
   'MEDIUM',
   'HIGH',
   'ULTRA',
+  'CINEMA',
 ];
 
 export function lowerQuality(
@@ -40,4 +47,17 @@ export function lowerQuality(
   const index = levels.indexOf(quality);
 
   return levels[Math.max(0, index - 1)];
+}
+
+export function higherQuality(
+  quality: StudioQuality,
+): StudioQuality {
+  const index = levels.indexOf(quality);
+
+  if (
+    quality === 'ULTRA' ||
+    quality === 'CINEMA'
+  ) return quality;
+
+  return levels[Math.min(2, index + 1)];
 }

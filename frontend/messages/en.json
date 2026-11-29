@@ -36,7 +36,12 @@
     "start": "Start game",
     "winner": "Winner",
     "gameOver": "Game over",
-    "playAgain": "Play again"
+    "playAgain": "Play again",
+    "graphicsFallback": "The 3D studio is temporarily unavailable. The game continues in lightweight mode.",
+    "enterFullscreen": "Fullscreen",
+    "exitFullscreen": "Exit fullscreen",
+    "fullscreenUnavailable": "Fullscreen is unavailable.",
+    "graphicsQuality": "Graphics quality"
   },
   "Room": {
     "code": "Game code",
@@ -122,5 +127,10 @@
     "interruptedTitle": "Game interrupted",
     "interruptedDescription": "This game was interrupted and cannot be resumed. You can create a new room.",
     "createNewRoom": "Create a new room"
+  },
+  "Avatar": {
+    "title": "Choose your character",
+    "male": "Male",
+    "female": "Female"
   }
 }

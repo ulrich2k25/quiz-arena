@@ -1,3 +1,4 @@
+import type { NestExpressApplication } from '@nestjs/platform-express';
 import { NestFactory } from '@nestjs/core';
 import { ValidationPipe } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
@@ -55,7 +56,7 @@ async function recoverInterruptedGames(
 }
 
 async function bootstrap() {
-  const app = await NestFactory.create(AppModule);
+  const app = await NestFactory.create<NestExpressApplication>(AppModule);
   const config = app.get(ConfigService);
 
   const port = Number(config.get('PORT') ?? 3001);
@@ -98,12 +99,43 @@ async function bootstrap() {
     }
   }
 
+  const trustProxyHops = Number(
+    config.get('TRUST_PROXY_HOPS') ?? 0,
+  );
+
+  if (
+    !Number.isInteger(trustProxyHops) ||
+    trustProxyHops < 0 ||
+    trustProxyHops > 5
+  ) {
+    throw new Error('INVALID_TRUST_PROXY_HOPS');
+  }
+
+  app.getHttpAdapter()
+    .getInstance()
+    .set('trust proxy', trustProxyHops);
+
+  app.useBodyParser('json', {
+    limit: '16kb',
+  });
+
+  app.useBodyParser('urlencoded', {
+    limit: '16kb',
+    extended: false,
+  });
+
   app.use(helmet({
     strictTransportSecurity:
       config.get('NODE_ENV') === 'production'
         ? undefined
         : false,
   }));
+
+  app.enableCors({
+    origin: allowedOrigins,
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  });
 
   app.use('/rooms', rateLimit({
     windowMs: 60_000,
@@ -128,11 +160,7 @@ async function bootstrap() {
     },
   }));
 
-  app.enableCors({
-    origin: allowedOrigins,
-    credentials: true,
-    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-  });
+
 
   app.useGlobalPipes(
     new ValidationPipe({

@@ -102,6 +102,7 @@ export function ArenaCanvas() {
         >
           <option value="AUTO">AUTO</option>
           <option value="ULTRA">ULTRA</option>
+          <option value="CINEMA">CINEMA</option>
           <option value="HIGH">HIGH</option>
           <option value="MEDIUM">MEDIUM</option>
           <option value="LOW">LOW</option>

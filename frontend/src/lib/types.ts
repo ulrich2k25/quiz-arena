@@ -71,6 +71,7 @@ export interface RoomDetails extends RoomSettings {
 }
 
 export interface JoinRoomInput {
+  avatar?: 'male' | 'female';
   code: string;
   nickname: string;
 }

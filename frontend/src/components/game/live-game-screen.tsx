@@ -14,6 +14,29 @@ import {
 import dynamic from 'next/dynamic';
 
 import {
+  Maximize,
+  Minimize,
+} from 'lucide-react';
+
+import {
+  useFullscreen,
+} from '@/hooks/use-fullscreen';
+
+
+import { useCallback } from 'react';
+
+import {
+  ArenaErrorBoundary,
+} from '@/components/arena3d/arena-error-boundary';
+
+import {
+  WebGLGuard,
+} from '@/components/arena3d/webgl-guard';
+
+import { useTranslations } from 'next-intl';
+
+
+import {
   Volume2,
   VolumeX,
   LogOut,
@@ -322,13 +345,35 @@ export function LiveGameScreen({
   const [immersive, setImmersive] =
     useState(true);
 
+  const gameTranslations = useTranslations('Game');
+
+  const {
+    supported: fullscreenSupported,
+    fullscreen,
+    failed: fullscreenFailed,
+    toggleFullscreen,
+  } = useFullscreen();
+
+
+  const [graphicsFailed, setGraphicsFailed] =
+    useState(false);
+
+  const handleGraphicsFailure = useCallback(() => {
+    setGraphicsFailed(true);
+    setImmersive(false);
+  }, []);
+
+
   const [metrics, setMetrics] =
     useState<StudioPerformanceMetrics | null>(
       null,
     );
 
-  const { quality } =
-    useStudioQuality(metrics);
+  const {
+    quality,
+    automatic,
+    selectQuality,
+  } = useStudioQuality(metrics);
 
   const currentPlayerId =
     session.role === 'PLAYER'
@@ -556,6 +601,15 @@ export function LiveGameScreen({
       className="qa-live relative isolate min-h-dvh bg-[#070B18] text-white"
     >
 
+      {graphicsFailed && (
+        <div
+          role="status"
+          className="fixed bottom-3 left-1/2 z-50 w-[90%] max-w-md -translate-x-1/2 rounded-xl border border-amber-400/30 bg-[#070B18]/95 p-3 text-center text-xs text-amber-200"
+        >
+          {gameTranslations('graphicsFallback')}
+        </div>
+      )}
+
       {/* Immersive environment */}
 
       <div
@@ -575,7 +629,13 @@ export function LiveGameScreen({
         />
 
         {immersive && (
-          <ArenaScene
+          <ArenaErrorBoundary
+            onFailure={handleGraphicsFailure}
+          >
+            <WebGLGuard
+              onFailure={handleGraphicsFailure}
+            >
+              <ArenaScene
             question={
               largeStudioScreen &&
               game.phase !== 'FINISHED' &&
@@ -643,6 +703,8 @@ export function LiveGameScreen({
             accentColor={studio.accentColor}
             onPerformanceUpdate={setMetrics}
           />
+            </WebGLGuard>
+          </ArenaErrorBoundary>
         )}
       </div>
 
@@ -698,9 +760,10 @@ export function LiveGameScreen({
 
           <button
             type="button"
-            onClick={() =>
-              setImmersive(value => !value)
-            }
+            onClick={() => {
+              setGraphicsFailed(false);
+              setImmersive(value => !value);
+            }}
             aria-label={
               immersive ? t.lightweight : t.immersive
             }
@@ -709,6 +772,59 @@ export function LiveGameScreen({
           >
             <Monitor size={20} />
           </button>
+
+          {immersive && (
+            <select
+              value={automatic ? 'AUTO' : quality}
+              onChange={event => {
+                const value = event.target.value;
+
+                if (
+                  value === 'AUTO' ||
+                  value === 'LOW' ||
+                  value === 'MEDIUM' ||
+                  value === 'HIGH' ||
+                  value === 'ULTRA' ||
+                  value === 'CINEMA'
+                ) {
+                  selectQuality(value);
+                }
+              }}
+              aria-label={gameTranslations('graphicsQuality')}
+              title={gameTranslations('graphicsQuality')}
+              className="h-11 max-w-28 shrink-0 rounded-xl border border-white/15 bg-[#11172B] px-2 text-xs font-bold text-cyan-200"
+            >
+              <option value="AUTO">AUTO</option>
+              <option value="LOW">LOW</option>
+              <option value="MEDIUM">MEDIUM</option>
+              <option value="HIGH">HIGH</option>
+              <option value="ULTRA">ULTRA</option>
+              <option value="CINEMA">CINEMA</option>
+            </select>
+          )}
+
+          {fullscreenSupported && (
+            <button
+              type="button"
+              onClick={() => void toggleFullscreen()}
+              aria-pressed={fullscreen}
+              aria-label={gameTranslations(
+                fullscreen
+                  ? 'exitFullscreen'
+                  : 'enterFullscreen'
+              )}
+              title={gameTranslations(
+                fullscreen
+                  ? 'exitFullscreen'
+                  : 'enterFullscreen'
+              )}
+              className="flex h-11 w-11 shrink-0 touch-manipulation items-center justify-center rounded-xl border border-white/15 bg-[#11172B]"
+            >
+              {fullscreen
+                ? <Minimize size={20} />
+                : <Maximize size={20} />}
+            </button>
+          )}
 
           <button
             type="button"
@@ -720,6 +836,15 @@ export function LiveGameScreen({
           </button>
         </div>
       </header>
+
+      {fullscreenFailed && (
+        <p
+          role="status"
+          className="relative z-10 bg-amber-950/90 p-2 text-center text-xs text-amber-200"
+        >
+          {gameTranslations('fullscreenUnavailable')}
+        </p>
+      )}
 
       {!connected && (
         <div

@@ -3,6 +3,17 @@
 import { Canvas } from '@react-three/fiber';
 
 import {
+  StudioCinemaEffects,
+} from './effects/studio-cinema-effects';
+
+
+import {
+  Environment,
+  Lightformer,
+} from '@react-three/drei';
+
+
+import {
   useMemo,
 } from 'react';
 
@@ -112,6 +123,9 @@ export function ArenaScene({
 
   const settings = QUALITY_SETTINGS[quality];
 
+  const cinematic = quality === 'CINEMA';
+
+
   const playerIndex = Math.max(
     0,
     players.findIndex(
@@ -175,7 +189,40 @@ export function ArenaScene({
           args={['#070B18', 25, 65]}
         />
 
-        <ambientLight intensity={0.7} />
+        {cinematic && (
+          <Environment
+            resolution={256}
+            frames={1}
+          >
+            <Lightformer
+              intensity={2}
+              color="#E0E7FF"
+              position={[0, 8, 0]}
+              rotation={[Math.PI / 2, 0, 0]}
+              scale={[12, 6, 1]}
+            />
+
+            <Lightformer
+              intensity={3}
+              color="#8B5CF6"
+              position={[-10, 4, 0]}
+              rotation={[0, Math.PI / 2, 0]}
+              scale={[8, 5, 1]}
+            />
+
+            <Lightformer
+              intensity={3}
+              color="#22D3EE"
+              position={[10, 4, 0]}
+              rotation={[0, -Math.PI / 2, 0]}
+              scale={[8, 5, 1]}
+            />
+          </Environment>
+        )}
+
+        <ambientLight
+          intensity={cinematic ? 0.45 : 0.7}
+        />
 
         <hemisphereLight
           args={['#C4B5FD', '#080B16', 1.5]}
@@ -188,6 +235,8 @@ export function ArenaScene({
           angle={0.65}
           penumbra={0.8}
           castShadow={settings.shadows}
+          shadow-mapSize-width={cinematic ? 2048 : 512}
+          shadow-mapSize-height={cinematic ? 2048 : 512}
         />
 
         <pointLight
@@ -204,7 +253,7 @@ export function ArenaScene({
           distance={30}
         />
 
-        <StudioFloor />
+        <StudioFloor cinematic={cinematic} />
 
         <StudioWalls />
 
@@ -246,6 +295,10 @@ export function ArenaScene({
           reducedMotion={Boolean(reducedMotion)}
           paused={paused}
         />
+
+        {cinematic && (
+          <StudioCinemaEffects />
+        )}
 
         {onPerformanceUpdate && (
           <StudioPerformanceMonitor

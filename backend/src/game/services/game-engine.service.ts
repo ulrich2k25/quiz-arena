@@ -67,6 +67,35 @@ import {
 export class GameEngineService implements OnModuleInit, OnModuleDestroy {
   private readonly events = new EventEmitter();
 
+  private readCapacity(
+    name: string,
+    fallback: number,
+  ): number {
+    const value = Number(
+      process.env[name] ?? fallback,
+    );
+
+    if (
+      !Number.isSafeInteger(value) ||
+      value < 1 ||
+      value > 10000
+    ) {
+      throw new Error(`INVALID_${name}`);
+    }
+
+    return value;
+  }
+
+  private readonly maxActiveGames =
+    this.readCapacity('MAX_ACTIVE_GAMES', 50);
+
+  private readonly maxConcurrentStarts =
+    this.readCapacity('MAX_CONCURRENT_STARTS', 5);
+
+  private readonly maxStoredGames =
+    this.readCapacity('MAX_STORED_GAMES', 200);
+
+
   private readonly logger = new Logger(
     GameEngineService.name,
   );
@@ -311,6 +340,30 @@ export class GameEngineService implements OnModuleInit, OnModuleDestroy {
 
     if (this.startingRooms.has(roomId)) {
       throw new Error('MATCH_START_IN_PROGRESS');
+    }
+
+    if (
+      this.startingRooms.size >=
+      this.maxConcurrentStarts
+    ) {
+      throw new Error('SERVER_BUSY');
+    }
+
+    if (
+      this.runtime.getActiveGameCount() +
+      this.startingRooms.size >=
+      this.maxActiveGames
+    ) {
+      throw new Error('SERVER_CAPACITY_REACHED');
+    }
+
+    if (
+      !this.runtime.has(roomId) &&
+      this.runtime.getStoredGameCount() +
+      this.startingRooms.size >=
+      this.maxStoredGames
+    ) {
+      throw new Error('SERVER_MEMORY_CAPACITY_REACHED');
     }
 
     this.startingRooms.add(roomId);

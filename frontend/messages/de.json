@@ -36,7 +36,12 @@
     "start": "Spiel starten",
     "winner": "Gewinner",
     "gameOver": "Spiel beendet",
-    "playAgain": "Erneut spielen"
+    "playAgain": "Erneut spielen",
+    "graphicsFallback": "Das 3D-Studio ist vorübergehend nicht verfügbar. Das Spiel wird im einfachen Modus fortgesetzt.",
+    "enterFullscreen": "Vollbild",
+    "exitFullscreen": "Vollbild beenden",
+    "fullscreenUnavailable": "Vollbild ist nicht verfügbar.",
+    "graphicsQuality": "Grafikqualität"
   },
   "Room": {
     "code": "Spielcode",
@@ -122,5 +127,10 @@
     "interruptedTitle": "Spiel unterbrochen",
     "interruptedDescription": "Dieses Spiel wurde unterbrochen und kann nicht fortgesetzt werden. Du kannst einen neuen Raum erstellen.",
     "createNewRoom": "Neuen Raum erstellen"
+  },
+  "Avatar": {
+    "title": "Wähle deine Spielfigur",
+    "male": "Männlich",
+    "female": "Weiblich"
   }
 }

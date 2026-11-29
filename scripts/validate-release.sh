@@ -30,6 +30,18 @@ echo "=== GAME LIFECYCLE TESTS ==="
   npx tsx scripts/test-game-lifecycle.ts
 )
 
+echo "=== RELEASE PROTECTION TESTS ==="
+(
+  cd backend
+  npx tsx scripts/test-release-protections.ts
+)
+
+echo "=== GAME ENGINE BENCHMARK ==="
+(
+  cd backend
+  npx tsx scripts/benchmark-game-engine.ts
+)
+
 echo "=== BACKEND UNIT TESTS ==="
 npm run test --workspace=backend
 

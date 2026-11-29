@@ -72,6 +72,7 @@ export function createStudioPlayers(
       score: player.score,
       color: player.color ?? '#8B5CF6',
       isBot: player.type === 'BOT',
+      avatar: player.avatar,
       isConnected: player.isConnected,
       avatarState,
     }];

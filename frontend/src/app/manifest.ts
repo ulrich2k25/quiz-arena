@@ -1,0 +1,27 @@
+import type { MetadataRoute } from 'next';
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    id: '/',
+    name: 'Quiz Arena',
+    short_name: 'Quiz Arena',
+    description: 'The ultimate multiplayer quiz experience.',
+    start_url: '/',
+    scope: '/',
+    display: 'standalone',
+    background_color: '#070B18',
+    theme_color: '#070B18',
+    icons: [
+      {
+        src: '/branding/icon-192.png',
+        sizes: '192x192',
+        type: 'image/png',
+      },
+      {
+        src: '/branding/icon-512.png',
+        sizes: '512x512',
+        type: 'image/png',
+      },
+    ],
+  };
+}

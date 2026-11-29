@@ -19,24 +19,50 @@ export function useGameTimer(
       return;
     }
 
-    let frameId: number;
+    const updateIntervalMs = 50;
+
+    let timer: ReturnType<typeof setTimeout> | undefined;
 
     const tick = () => {
       const currentTime = Date.now();
 
       setNow(currentTime);
 
-      if (
-        currentTime + serverOffset < phaseEndsAt
-      ) {
-        frameId = requestAnimationFrame(tick);
+      const remaining =
+        phaseEndsAt - (currentTime + serverOffset);
+
+      if (remaining > 0) {
+        timer = setTimeout(
+          tick,
+          Math.min(updateIntervalMs, remaining),
+        );
       }
     };
 
-    frameId = requestAnimationFrame(tick);
+    const synchronize = () => {
+      if (timer !== undefined) {
+        clearTimeout(timer);
+      }
+
+      tick();
+    };
+
+    synchronize();
+
+    document.addEventListener(
+      'visibilitychange',
+      synchronize,
+    );
 
     return () => {
-      cancelAnimationFrame(frameId);
+      if (timer !== undefined) {
+        clearTimeout(timer);
+      }
+
+      document.removeEventListener(
+        'visibilitychange',
+        synchronize,
+      );
     };
   }, [
     phaseStartedAt,

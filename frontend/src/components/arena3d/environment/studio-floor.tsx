@@ -2,7 +2,17 @@
 
 import type {} from '@react-three/fiber';
 
-export function StudioFloor() {
+import {
+  MeshReflectorMaterial,
+} from '@react-three/drei';
+
+interface StudioFloorProps {
+  cinematic?: boolean;
+}
+
+export function StudioFloor({
+  cinematic = false,
+}: StudioFloorProps) {
   return (
     <group>
 
@@ -57,6 +67,28 @@ export function StudioFloor() {
           roughness={0.2}
         />
       </mesh>
+
+      {cinematic && (
+        <mesh
+          rotation={[-Math.PI / 2, 0, 0]}
+          position={[0, 0.344, 0]}
+          receiveShadow
+        >
+          <circleGeometry args={[6.59, 128]} />
+
+          <MeshReflectorMaterial
+            color="#14182C"
+            metalness={0.5}
+            roughness={0.35}
+            resolution={512}
+            blur={[300, 100]}
+            mixBlur={1}
+            mixStrength={1.2}
+            mirror={0.5}
+            reflectorOffset={0.01}
+          />
+        </mesh>
+      )}
 
       {/* Main illuminated stage rings */}
 

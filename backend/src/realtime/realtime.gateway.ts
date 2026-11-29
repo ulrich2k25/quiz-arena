@@ -46,6 +46,33 @@ export class RealtimeGateway
 {
   private readonly logger = new Logger(RealtimeGateway.name);
 
+  private readonly maxSocketConnections = (() => {
+    const value = Number(
+      process.env.MAX_SOCKET_CONNECTIONS ?? 600,
+    );
+
+    if (
+      !Number.isSafeInteger(value) ||
+      value < 1 ||
+      value > 10000
+    ) {
+      throw new Error(
+        'INVALID_MAX_SOCKET_CONNECTIONS',
+      );
+    }
+
+    return value;
+  })();
+
+  private pendingAuthentications = 0;
+
+  private roomExpiryInterval?:
+    ReturnType<typeof setInterval>;
+
+  private roomExpiryRunning = false;
+
+
+
   constructor(
     private readonly realtimeService: RealtimeService,
     private readonly gameEngine: GameEngineService,
@@ -58,6 +85,18 @@ export class RealtimeGateway
 
   afterInit(server: Namespace) {
     server.use(async (socket, next) => {
+      if (
+        server.sockets.size +
+        this.pendingAuthentications >=
+        this.maxSocketConnections
+      ) {
+        return next(
+          new Error('SERVER_CAPACITY_REACHED'),
+        );
+      }
+
+      this.pendingAuthentications++;
+
       try {
         const origin = socket.handshake.headers.origin;
 
@@ -130,6 +169,8 @@ export class RealtimeGateway
         next();
       } catch {
         next(new Error('AUTHENTICATION_FAILED'));
+      } finally {
+        this.pendingAuthentications--;
       }
     });
 
@@ -144,6 +185,18 @@ export class RealtimeGateway
     this.logger.log('Game engine event bridge initialized');
 
     this.logger.log('Secure realtime gateway initialized');
+
+    this.roomExpiryInterval = setInterval(() => {
+      void this.expireUnusedRooms().catch(
+        error => this.logger.error(
+          'Waiting room expiration failed',
+          error,
+        ),
+      );
+    }, 5 * 60_000);
+
+    this.roomExpiryInterval.unref();
+
   }
 
   private readonly roomQueues = new Map<string, Promise<void>>();
@@ -170,6 +223,38 @@ export class RealtimeGateway
     });
 
     return current;
+  }
+
+  private async expireUnusedRooms(): Promise<void> {
+    if (
+      this.roomExpiryRunning ||
+      this.pendingAuthentications > 0
+    ) return;
+
+    this.roomExpiryRunning = true;
+
+    try {
+      const activeRoomIds = new Set<string>();
+
+      for (const socket of this.server.sockets.values()) {
+        const roomId = socket.data.participant?.roomId;
+
+        if (roomId) activeRoomIds.add(roomId);
+      }
+
+      const expired =
+        await this.realtimeService.expireUnusedRooms(
+          [...activeRoomIds],
+        );
+
+      if (expired > 0) {
+        this.logger.log(
+          `Expired waiting rooms: ${expired}`,
+        );
+      }
+    } finally {
+      this.roomExpiryRunning = false;
+    }
   }
 
   private async broadcastLobbyState(roomId: string) {
@@ -234,6 +319,10 @@ export class RealtimeGateway
           );
         }
 
+        await this.realtimeService.touchWaitingRoom(
+          participant.roomId,
+        );
+
         await this.broadcastLobbyState(participant.roomId);
       },
     );
@@ -270,6 +359,10 @@ export class RealtimeGateway
           );
         }
 
+        await this.realtimeService.touchWaitingRoom(
+          participant.roomId,
+        );
+
         await this.broadcastLobbyState(participant.roomId);
       },
     );
@@ -278,6 +371,10 @@ export class RealtimeGateway
   }
 
   onModuleDestroy(): void {
+    if (this.roomExpiryInterval) {
+      clearInterval(this.roomExpiryInterval);
+    }
+
     this.unsubscribeGameEvents?.();
   }
 

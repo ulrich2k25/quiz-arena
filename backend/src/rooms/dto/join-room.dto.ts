@@ -1,5 +1,7 @@
 import {
   IsString,
+  IsOptional,
+  IsIn,
   MinLength,
   MaxLength,
   Matches,
@@ -20,5 +22,10 @@ export class JoinRoomDto {
   @IsString()
   @MinLength(2)
   @MaxLength(20)
+  @Matches(/^[^\p{Cc}\p{Bidi_Control}]+$/u)
   nickname!: string;
+
+  @IsOptional()
+  @IsIn(['male', 'female'])
+  avatar?: 'male' | 'female';
 }

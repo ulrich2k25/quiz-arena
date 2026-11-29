@@ -36,7 +36,12 @@
     "start": "Commencer la partie",
     "winner": "Vainqueur",
     "gameOver": "Partie terminée",
-    "playAgain": "Rejouer"
+    "playAgain": "Rejouer",
+    "graphicsFallback": "Le studio 3D est temporairement indisponible. La partie continue en mode léger.",
+    "enterFullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran",
+    "fullscreenUnavailable": "Le plein écran est indisponible.",
+    "graphicsQuality": "Qualité graphique"
   },
   "Room": {
     "code": "Code de la partie",
@@ -122,5 +127,10 @@
     "interruptedTitle": "Partie interrompue",
     "interruptedDescription": "Cette partie a été interrompue et ne peut plus être reprise. Tu peux créer un nouveau salon.",
     "createNewRoom": "Créer un nouveau salon"
+  },
+  "Avatar": {
+    "title": "Choisir ton personnage",
+    "male": "Masculin",
+    "female": "Féminin"
   }
 }

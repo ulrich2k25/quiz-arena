@@ -17,6 +17,7 @@ interface PlayerAvatarProps {
   rotation?: number;
   state?: AvatarState;
   isBot?: boolean;
+  avatar?: string | null;
   reducedMotion?: boolean;
 }
 
@@ -26,8 +27,11 @@ export function PlayerAvatar({
   rotation = 0,
   state = 'IDLE',
   isBot = false,
+  avatar = null,
   reducedMotion = false,
 }: PlayerAvatarProps) {
+  const female = !isBot && avatar === 'female';
+
   const body = useRef<THREE.Group>(null);
   const head = useRef<THREE.Group>(null);
   const leftArm = useRef<THREE.Group>(null);
@@ -189,6 +193,35 @@ export function PlayerAvatar({
               roughness={isBot ? 0.25 : 0.75}
             />
           </RoundedBox>
+
+          {!isBot && (
+            <group>
+              <mesh
+                position={[0, 0.145, -0.025]}
+                scale={[1, 0.65, 1]}
+              >
+                <sphereGeometry args={[0.205, 16, 12]} />
+                <meshStandardMaterial
+                  color="#30251F"
+                  roughness={0.85}
+                />
+              </mesh>
+
+              {female && (
+                <mesh
+                  position={[0, -0.035, -0.135]}
+                >
+                  <capsuleGeometry
+                    args={[0.18, 0.32, 4, 12]}
+                  />
+                  <meshStandardMaterial
+                    color="#30251F"
+                    roughness={0.85}
+                  />
+                </mesh>
+              )}
+            </group>
+          )}
 
           {isBot ? (
             <RoundedBox

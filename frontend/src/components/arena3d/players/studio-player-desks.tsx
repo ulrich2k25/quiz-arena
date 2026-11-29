@@ -19,6 +19,7 @@ export interface StudioPlayer {
   score: number;
   color: string;
   isBot: boolean;
+  avatar?: string | null;
   isConnected?: boolean;
   avatarState?: AvatarState;
 }
@@ -86,6 +87,7 @@ export function StudioPlayerDesks({
                 position={slot.avatarPosition}
                 rotation={slot.rotation}
                 isBot={player.isBot}
+                avatar={player.avatar}
                 state={
                   player.avatarState ??
                   (isActive ? 'ACTIVE' : 'IDLE')
