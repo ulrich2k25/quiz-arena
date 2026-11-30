@@ -24,7 +24,10 @@
     "quitCancel": "Annuler",
     "closedTitle": "À bientôt dans l'arène !",
     "closedDescription": "Tu peux maintenant fermer cet onglet.",
-    "reopenApp": "Retour à Quiz Arena"
+    "reopenApp": "Retour à Quiz Arena",
+    "audioPrompt": "Activer le son ?",
+    "audioAccept": "Activer",
+    "audioDecline": "Sans son"
   },
   "Game": {
     "buzz": "BUZZ",

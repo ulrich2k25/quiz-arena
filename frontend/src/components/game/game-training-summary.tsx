@@ -63,7 +63,7 @@ export function GameTrainingSummary({
         {t.trainingSummary}
       </p>
 
-      <h1 className="break-words font-black text-white">
+      <h1 className="break-words font-black text-white min-[160rem]:!text-[64px]">
         {t.trainingFinished}
       </h1>
 
@@ -71,11 +71,11 @@ export function GameTrainingSummary({
         {player?.nickname}
       </p>
 
-      <div className="mx-auto my-3 flex w-full max-w-[140px] flex-col items-center justify-center">
+      <div className="mx-auto my-3 flex w-full max-w-[140px] min-[160rem]:!max-w-[340px] flex-col items-center justify-center">
 
         <svg
           viewBox="0 0 140 140"
-          className="w-full"
+          className="w-full min-[160rem]:!max-h-[340px]"
           role="img"
           aria-label={`${t.trainingAccuracy}: ${accuracy}%`}
         >
@@ -112,13 +112,13 @@ export function GameTrainingSummary({
           </text>
         </svg>
 
-        <span className="text-xs font-bold text-slate-300">
+        <span className="text-xs font-bold text-slate-300 min-[160rem]:!text-[30px]">
           {t.trainingAccuracy}
         </span>
 
       </div>
 
-      <div className="text-2xl font-black text-amber-300 sm:text-4xl">
+      <div className="text-2xl font-black text-amber-300 sm:text-4xl min-[160rem]:!text-[76px]">
         {player?.score ?? 0} {t.points}
       </div>
 
@@ -129,28 +129,28 @@ export function GameTrainingSummary({
       <div className="qa-training-stats mt-3 grid min-w-0 gap-2">
 
         <div className="min-w-0 rounded-xl bg-green-500/10 p-3">
-          <div className="text-2xl font-black text-green-300">
+          <div className="text-2xl font-black text-green-300 min-[160rem]:!text-[56px]">
             {correct}
           </div>
-          <div className="break-words text-xs text-slate-300">
+          <div className="break-words text-xs text-slate-300 min-[160rem]:!text-[30px]">
             {t.trainingCorrect}
           </div>
         </div>
 
         <div className="min-w-0 rounded-xl bg-red-500/10 p-3">
-          <div className="text-2xl font-black text-red-300">
+          <div className="text-2xl font-black text-red-300 min-[160rem]:!text-[56px]">
             {incorrect}
           </div>
-          <div className="break-words text-xs text-slate-300">
+          <div className="break-words text-xs text-slate-300 min-[160rem]:!text-[30px]">
             {t.trainingIncorrect}
           </div>
         </div>
 
         <div className="min-w-0 rounded-xl bg-slate-500/10 p-3">
-          <div className="text-2xl font-black text-slate-200">
+          <div className="text-2xl font-black text-slate-200 min-[160rem]:!text-[56px]">
             {unanswered}
           </div>
-          <div className="break-words text-xs text-slate-300">
+          <div className="break-words text-xs text-slate-300 min-[160rem]:!text-[30px]">
             {t.trainingUnanswered}
           </div>
         </div>

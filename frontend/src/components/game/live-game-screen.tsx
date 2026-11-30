@@ -319,7 +319,7 @@ export function LiveGameScreen({
     useState(false);
 
   const audioPreferenceKey =
-    `quiz-arena:audio:${game.roomCode}:${session.role}`;
+    'quiz-arena:global-audio';
 
   useEffect(() => {
     let active = true;
@@ -660,7 +660,17 @@ export function LiveGameScreen({
             activePlayerId={studio.activePlayerId}
             currentPlayerId={studio.currentPlayerId}
             cameraMode={
-              game.phase === 'BUZZ_OPEN'
+              game.mode === 'LOCAL' &&
+              isBroadcast &&
+              largeStudioScreen &&
+              game.phase !== 'FINISHED' &&
+              game.phase !== 'COUNTDOWN'
+                ? 'PROJECTION'
+                : game.mode === 'ONLINE' &&
+                  largeStudioScreen &&
+                  game.phase === 'BUZZ_OPEN'
+                  ? 'ONLINE_DESKTOP'
+                  : game.phase === 'BUZZ_OPEN'
                 ? game.tieBreak
                   ? 'FINALISTS'
                   : 'BROADCAST'
@@ -717,8 +727,14 @@ export function LiveGameScreen({
             QUIZ ARENA
           </p>
 
-          <p className="mt-1 text-xs text-slate-400">
-            {game.roomCode} · {studio.phaseLabel}
+          <p className="mt-1 bg-gradient-to-r from-white via-violet-200 to-amber-300 bg-clip-text text-sm font-bold tracking-wide text-transparent sm:text-base min-[120rem]:text-2xl min-[160rem]:text-3xl">
+            {({
+              SOLO_TRAINING: { fr: 'Entraînement solo', en: 'Solo training', de: 'Einzeltraining' },
+              SOLO_BATTLE: { fr: 'Compétition solo', en: 'Solo competition', de: 'Solo-Wettbewerb' },
+              HYBRID: { fr: 'Compétition hybride', en: 'Hybrid competition', de: 'Hybrid-Wettbewerb' },
+              LOCAL: { fr: 'En local', en: 'Local multiplayer', de: 'Lokaler Mehrspieler' },
+              ONLINE: { fr: 'En ligne', en: 'Online multiplayer', de: 'Online-Mehrspieler' },
+            } as const)[game.mode][language]}
           </p>
         </div>
 
@@ -861,7 +877,7 @@ export function LiveGameScreen({
           role="status"
           aria-live="polite"
           className={`qa-active-player relative z-10 rounded-2xl border bg-[#070B18]/90 text-center backdrop-blur-md ${
-            isBroadcast && immersive
+            isBroadcast && immersive && game.mode !== 'LOCAL'
               ? 'lg:hidden'
               : 'lg:mx-5 lg:max-w-sm'
           }`}
@@ -1178,6 +1194,13 @@ export function LiveGameScreen({
 
         <AnimatePresence>
           {result && (
+            game.mode !== 'LOCAL' ||
+            !isBroadcast ||
+            (
+              game.phase === 'ROUND_RESULT' &&
+              result.isCorrect === true
+            )
+          ) && (
             <motion.section
               key={question?.id}
               initial={{ opacity: 0 }}
@@ -1285,13 +1308,13 @@ export function LiveGameScreen({
                   )}
 
                   <span>
-                    <span className="block text-xl font-black">
+                    <span className="block text-xl font-black min-[160rem]:!text-[56px]">
                       {replaying
                         ? t.replayStarting
                         : t.replay}
                     </span>
                     {!replaying && (
-                      <span className="block text-xs text-violet-200">
+                      <span className="block text-xs text-violet-200 min-[160rem]:!text-[30px]">
                         {t.replayDescription}
                       </span>
                     )}
@@ -1342,6 +1365,7 @@ export function LiveGameScreen({
 
         {/* Live leaderboard */}
 
+        {(!isTraining || game.phase !== 'FINISHED') && (
         <section className={`qa-leaderboard rounded-3xl border border-violet-500/20 bg-[#070B18]/90 p-3 backdrop-blur-md ${
           isBroadcast && immersive && game.phase !== 'FINISHED'
             ? 'lg:hidden'
@@ -1352,7 +1376,29 @@ export function LiveGameScreen({
             {t.leaderboard}
           </h2>
 
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {(isTraining || game.mode === 'SOLO_BATTLE' || game.mode === 'HYBRID') && game.phase === 'ROUND_RESULT' && (
+            <div className="mt-2 flex flex-col gap-2 sm:hidden">
+              {game.leaderboard.map(player => (
+                <div
+                  key={player.playerId}
+                  className="flex items-center justify-between gap-3 rounded-xl border border-violet-400/20 bg-violet-500/10 px-3 py-2"
+                >
+                  <span className="min-w-0 truncate font-bold text-violet-200">
+                    {player.nickname}
+                  </span>
+                  <span className="shrink-0 font-black text-amber-300">
+                    {player.score} {t.points}
+                  </span>
+                </div>
+              ))}
+            </div>
+          )}
+
+          <div className={`grid grid-cols-2 gap-3 sm:grid-cols-4 ${
+            (isTraining || game.mode === 'SOLO_BATTLE' || game.mode === 'HYBRID') && game.phase === 'ROUND_RESULT'
+              ? 'hidden sm:grid'
+              : ''
+          }`}>
             {game.leaderboard.map(player => (
               <GamePlayerPodium
                 key={player.playerId}
@@ -1375,6 +1421,7 @@ export function LiveGameScreen({
             ))}
           </div>
         </section>
+        )}
 
       </section>
     </main>

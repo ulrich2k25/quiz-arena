@@ -14,6 +14,8 @@ export type StudioCameraMode =
   | 'FOCUS'
   | 'INTRO'
   | 'SCREEN'
+  | 'PROJECTION'
+  | 'ONLINE_DESKTOP'
   | 'RESULT'
   | 'FINALISTS'
   | 'VICTORY';
@@ -59,6 +61,63 @@ export function StudioCameraDirector({
   );
 
   useFrame(({ camera, size }, delta) => {
+    if (mode === 'ONLINE_DESKTOP' && size.width >= 1920) {
+      const onlineTV = camera instanceof THREE.PerspectiveCamera;
+
+      if (onlineTV) {
+        camera.position.set(0, 3.8, 10.5);
+        currentLookAt.set(
+          size.width >= 2560 ? 0.8 : 0,
+          2.8,
+          -5.2
+        );
+        camera.lookAt(currentLookAt);
+        camera.fov = playerCount <= 4 ? 46 : 56;
+        camera.updateProjectionMatrix();
+        return;
+      }
+
+      mode = 'BROADCAST';
+    }
+
+    if (mode === 'PROJECTION' || mode === 'ONLINE_DESKTOP') {
+      const onlineDesktop = mode === 'ONLINE_DESKTOP';
+      const aspect = size.width / Math.max(1, size.height);
+      const isTV = size.width >= 1920 && size.height >= 1000;
+      const scale = isTV ? 1.55 : 1.25;
+
+      const boardWidth = 12.4 * scale;
+      const boardHeight = 6.4 * scale;
+      const fov = 45;
+
+      const boardHeightRatio = isTV
+        ? playerCount <= 4 ? 0.68 : 0.60
+        : 0.58;
+
+      const heightRatio = onlineDesktop
+        ? (playerCount <= 4 ? 0.46 : 0.40)
+        : boardHeightRatio;
+
+      const widthRatio = onlineDesktop ? 0.55 : 0.80;
+
+      const distance = Math.max(
+        boardHeight / heightRatio,
+        boardWidth / (aspect * widthRatio),
+      ) / (2 * Math.tan(THREE.MathUtils.degToRad(fov / 2)));
+
+      camera.position.set(0, 4.2, -11.5 + distance + 0.5);
+      currentLookAt.set(0, 4.2, -11.5);
+      camera.lookAt(currentLookAt);
+
+      if (camera instanceof THREE.PerspectiveCamera) {
+        camera.fov = fov;
+        camera.updateProjectionMatrix();
+      }
+
+      previousMode.current = mode;
+      return;
+    }
+
     if (paused) return;
     if (previousMode.current !== mode) {
       elapsed.current = 0;

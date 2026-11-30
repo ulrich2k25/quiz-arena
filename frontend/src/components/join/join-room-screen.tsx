@@ -114,36 +114,37 @@ export function JoinRoomScreen() {
     <main className="relative flex min-h-dvh flex-col overflow-hidden">
       <ArenaBackground />
 
-      <header className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
-        <ArenaLogo />
+      <header className="relative z-10 mx-auto flex w-full max-w-7xl min-[120rem]:max-w-[94vw] items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
+        <div className="min-[120rem]:origin-left min-[120rem]:scale-125 min-[160rem]:scale-150"><ArenaLogo /></div>
         <LanguageSwitcher />
       </header>
 
-      <section className="relative z-10 mx-auto flex w-full max-w-lg flex-1 flex-col justify-center px-4 py-6 sm:px-6">
+      <section className="relative z-10 mx-auto flex w-full max-w-lg lg:max-w-7xl min-[120rem]:max-w-[90vw] flex-1 flex-col justify-center px-4 py-6 sm:px-6">
 
         <Link
           href="/"
-          className="mb-6 inline-flex items-center gap-2 text-sm text-slate-400 transition-colors hover:text-white"
+          className="mb-6 inline-flex items-center gap-2 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400 transition-colors hover:text-white"
         >
           <ArrowLeft size={18} aria-hidden="true" />
           {common('back')}
         </Link>
 
-        <div className="mb-7 text-center">
+        <div className="grid items-center gap-8 lg:grid-cols-2 min-[120rem]:gap-16">
+        <div className="mb-7 text-center lg:mb-0">
 
-          <div className="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-[28px] border border-violet-400/30 bg-violet-500/15 shadow-[0_0_60px_rgba(124,58,237,0.35)]">
+          <div className="mx-auto mb-5 flex h-20 w-20 min-[120rem]:h-32 min-[120rem]:w-32 min-[160rem]:h-48 min-[160rem]:w-48 items-center justify-center rounded-[28px] border border-violet-400/30 bg-violet-500/15 shadow-[0_0_60px_rgba(124,58,237,0.35)]">
             <Gamepad2
               size={42}
-              className="text-violet-300"
+              className="text-violet-300 min-[120rem]:h-20 min-[120rem]:w-20 min-[160rem]:h-28 min-[160rem]:w-28"
               aria-hidden="true"
             />
           </div>
 
-          <h1 className="bg-gradient-to-r from-white via-violet-200 to-amber-400 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-4xl">
+          <h1 className="bg-gradient-to-r from-white via-violet-200 to-amber-400 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-4xl lg:text-5xl min-[120rem]:text-7xl min-[160rem]:text-8xl">
             {t('title')}
           </h1>
 
-          <p className="mt-3 text-sm leading-relaxed text-slate-400 sm:text-base">
+          <p className="mt-3 text-sm leading-relaxed font-medium bg-gradient-to-r from-slate-200 via-violet-200 to-amber-200 bg-clip-text text-transparent sm:text-base min-[120rem]:text-2xl min-[160rem]:text-4xl">
             {t('subtitle')}
           </p>
         </div>
@@ -151,13 +152,13 @@ export function JoinRoomScreen() {
         <form
           onSubmit={handleSubmit}
           aria-busy={loading}
-          className="space-y-6 rounded-3xl border border-white/10 bg-slate-900/75 p-5 shadow-2xl backdrop-blur-xl sm:p-8"
+          className="space-y-6 rounded-3xl border border-white/10 bg-slate-900/75 p-5 shadow-2xl backdrop-blur-xl sm:p-8 min-[120rem]:p-10 min-[160rem]:p-16"
         >
 
           <div>
             <label
               htmlFor="room-code"
-              className="mb-3 flex items-center gap-2 text-sm font-semibold text-slate-300"
+              className="mb-3 flex items-center gap-2 text-sm font-bold text-violet-100 min-[120rem]:text-2xl min-[160rem]:text-3xl"
             >
               <Hash size={17} className="text-violet-400" />
               {t('code')}
@@ -184,12 +185,12 @@ export function JoinRoomScreen() {
                 );
                 setError(null);
               }}
-              className="w-full rounded-2xl border border-violet-400/25 bg-slate-950/80 px-3 py-5 text-center font-mono text-3xl font-extrabold uppercase tracking-[0.18em] text-white outline-none transition-all placeholder:text-slate-700 focus:border-violet-400 focus:shadow-[0_0_25px_rgba(124,58,237,0.2)]"
+              className="w-full rounded-2xl border border-violet-400/25 bg-slate-950/80 px-3 py-5 text-center font-mono text-3xl min-[120rem]:text-5xl min-[160rem]:text-7xl font-extrabold uppercase tracking-[0.18em] text-white outline-none transition-all placeholder:text-slate-700 focus:border-violet-400 focus:shadow-[0_0_25px_rgba(124,58,237,0.2)]"
             />
 
             <p
               id="code-hint"
-              className="mt-3 text-xs leading-relaxed text-slate-500"
+              className="mt-3 text-xs leading-relaxed text-slate-400 min-[120rem]:text-lg min-[160rem]:text-2xl"
             >
               {t('codeHint')}
             </p>
@@ -199,7 +200,7 @@ export function JoinRoomScreen() {
 
             <label
               htmlFor="nickname"
-              className="mb-3 flex items-center gap-2 text-sm font-semibold text-slate-300"
+              className="mb-3 flex items-center gap-2 text-sm font-bold text-violet-100 min-[120rem]:text-2xl min-[160rem]:text-3xl"
             >
               <UserRound size={17} className="text-cyan-400" />
               {t('nickname')}
@@ -219,10 +220,10 @@ export function JoinRoomScreen() {
                 setNickname(event.target.value);
                 setError(null);
               }}
-              className="w-full rounded-xl border border-white/10 bg-slate-950/80 px-4 py-4 text-base text-white outline-none transition-all placeholder:text-slate-600 focus:border-cyan-400"
+              className="w-full rounded-xl border border-white/10 bg-slate-950/80 px-4 py-4 text-base min-[120rem]:py-6 min-[120rem]:text-2xl min-[160rem]:text-4xl text-white outline-none transition-all placeholder:text-slate-600 focus:border-cyan-400"
             />
 
-            <div className="mt-2 text-right text-xs text-slate-500">
+            <div className="mt-2 text-right text-xs text-slate-400 min-[120rem]:text-lg min-[160rem]:text-2xl">
               {nickname.length}/20
             </div>
 
@@ -246,17 +247,18 @@ export function JoinRoomScreen() {
           <button
             type="submit"
             disabled={loading || !validCode || !validNickname}
-            className="flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-5 text-lg font-bold text-white shadow-[0_0_35px_rgba(124,58,237,0.35)] transition-all hover:brightness-125 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40"
+            className="flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-5 text-lg min-[120rem]:py-7 min-[120rem]:text-3xl min-[160rem]:text-4xl font-bold text-white shadow-[0_0_35px_rgba(124,58,237,0.35)] transition-all hover:brightness-125 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40"
           >
             {loading ? (
               <LoaderCircle size={22} className="animate-spin" />
             ) : (
-              <Zap size={24} className="text-amber-400" />
+              <Zap size={24} className="text-amber-400 min-[120rem]:h-10 min-[120rem]:w-10 min-[160rem]:h-14 min-[160rem]:w-14" />
             )}
 
             {loading ? t('joining') : t('join')}
           </button>
         </form>
+        </div>
 
         <div className="mt-6 flex items-center justify-center gap-2 text-xs text-slate-500">
           <Wifi size={15} className="text-cyan-400" />

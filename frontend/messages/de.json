@@ -24,7 +24,10 @@
     "quitCancel": "Abbrechen",
     "closedTitle": "Bis bald in der Arena!",
     "closedDescription": "Du kannst diesen Tab jetzt schließen.",
-    "reopenApp": "Zurück zu Quiz Arena"
+    "reopenApp": "Zurück zu Quiz Arena",
+    "audioPrompt": "Ton aktivieren?",
+    "audioAccept": "Aktivieren",
+    "audioDecline": "Ohne Ton"
   },
   "Game": {
     "buzz": "BUZZ",

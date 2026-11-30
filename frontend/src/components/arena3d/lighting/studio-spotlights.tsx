@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef, useMemo } from 'react';
-import { useFrame } from '@react-three/fiber';
+import { useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 
 interface MovingSpotlightProps {
@@ -15,6 +15,10 @@ function MovingSpotlight({
   index,
   color,
 }: MovingSpotlightProps) {
+  const width = useThree(state => state.size.width);
+  const height = useThree(state => state.size.height);
+  const isTV = width >= 1920 && height >= 1000;
+
   const beamRef = useRef<THREE.Group>(null);
   const lightRef = useRef<THREE.SpotLight>(null);
 
@@ -109,7 +113,7 @@ function MovingSpotlight({
           <meshBasicMaterial
             color={color}
             transparent
-            opacity={0.045}
+            opacity={isTV ? 0.015 : 0.045}
             side={THREE.DoubleSide}
             depthWrite={false}
             blending={THREE.AdditiveBlending}
@@ -126,7 +130,7 @@ function MovingSpotlight({
           <meshBasicMaterial
             color={color}
             transparent
-            opacity={0.035}
+            opacity={isTV ? 0.012 : 0.035}
             side={THREE.DoubleSide}
             depthWrite={false}
             blending={THREE.AdditiveBlending}

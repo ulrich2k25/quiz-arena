@@ -14,7 +14,8 @@ import {
   Wifi,
   WifiOff,
   LoaderCircle,
-  LogOut,
+  Power,
+  Minimize,
   Maximize,
   Globe2,
   Layers,
@@ -69,6 +70,46 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
   const [initialized, setInitialized] = useState(false);
   const [origin, setOrigin] = useState('');
   const [copied, setCopied] = useState(false);
+  const [fullscreenAvailable, setFullscreenAvailable] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [confirmLeave, setConfirmLeave] = useState(false);
+
+  const leaveLabels = {
+    fr: {
+      title: 'Quitter le salon ?',
+      description: 'Tu vas quitter cette partie.',
+      cancel: 'Annuler',
+      confirm: 'Quitter',
+    },
+    en: {
+      title: 'Leave the lobby?',
+      description: 'You are about to leave this game.',
+      cancel: 'Cancel',
+      confirm: 'Leave',
+    },
+    de: {
+      title: 'Lobby verlassen?',
+      description: 'Du verlässt dieses Spiel.',
+      cancel: 'Abbrechen',
+      confirm: 'Verlassen',
+    },
+  }[locale as Language];
+
+  useEffect(() => {
+    setFullscreenAvailable(Boolean(document.fullscreenEnabled));
+
+    function syncFullscreen() {
+      setIsFullscreen(Boolean(document.fullscreenElement));
+    }
+
+    syncFullscreen();
+    document.addEventListener('fullscreenchange', syncFullscreen);
+
+    return () => {
+      document.removeEventListener('fullscreenchange', syncFullscreen);
+    };
+  }, []);
+
 
   const {
     lobby,
@@ -244,8 +285,8 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
       <main className="relative min-h-dvh overflow-hidden">
         <ArenaBackground />
 
-        <header className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
-          <ArenaLogo />
+        <header className="relative z-10 mx-auto flex w-full max-w-7xl min-[120rem]:max-w-[94vw] items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6 lg:max-2xl:py-3">
+          <div className="min-w-0 min-[120rem]:origin-left min-[120rem]:scale-125 min-[160rem]:scale-150"><ArenaLogo /></div>
           <LanguageSwitcher />
         </header>
 
@@ -338,15 +379,46 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
   }
 
   return (
-    <main className="relative min-h-dvh overflow-hidden">
+    <main data-mode={lobby?.mode} className="qa-lobby relative min-h-dvh overflow-hidden">
       <ArenaBackground />
 
-      <header className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
-        <ArenaLogo />
-        <LanguageSwitcher />
+      <header className="relative z-10 mx-auto flex w-full max-w-7xl min-[120rem]:max-w-[94vw] items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6 lg:max-2xl:py-3">
+        <div className="min-w-0 min-[120rem]:origin-left min-[120rem]:scale-125 min-[160rem]:scale-150"><ArenaLogo /></div>
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
+          <LanguageSwitcher />
+
+          {fullscreenAvailable && (
+            <button
+              type="button"
+              onClick={toggleFullscreen}
+              aria-label={t('fullscreen')}
+              aria-pressed={isFullscreen}
+              title={t('fullscreen')}
+              className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 transition-all hover:border-violet-400/50 hover:bg-violet-500/15 focus-visible:outline-2 focus-visible:outline-violet-400 2xl:h-12 2xl:w-12 min-[120rem]:h-[60px] min-[120rem]:w-[60px] min-[160rem]:h-20 min-[160rem]:w-20"
+            >
+              {isFullscreen ? (
+                <Minimize className="h-5 w-5 min-[120rem]:h-8 min-[120rem]:w-8 min-[160rem]:h-10 min-[160rem]:w-10" />
+              ) : (
+                <Maximize className="h-5 w-5 min-[120rem]:h-8 min-[120rem]:w-8 min-[160rem]:h-10 min-[160rem]:w-10" />
+              )}
+            </button>
+          )}
+
+          {session && (
+            <button
+              type="button"
+              onClick={() => setConfirmLeave(true)}
+              aria-label={t('leave')}
+              title={t('leave')}
+              className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 transition-all hover:border-red-400/40 hover:bg-red-500/10 hover:text-red-300 focus-visible:outline-2 focus-visible:outline-red-400 2xl:h-12 2xl:w-12 min-[120rem]:h-[60px] min-[120rem]:w-[60px] min-[160rem]:h-20 min-[160rem]:w-20"
+            >
+              <Power className="h-5 w-5 min-[120rem]:h-8 min-[120rem]:w-8 min-[160rem]:h-10 min-[160rem]:w-10" />
+            </button>
+          )}
+        </div>
       </header>
 
-      <section className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 pt-4 sm:px-8">
+      <section className="relative z-10 mx-auto w-full max-w-6xl xl:max-w-7xl min-[120rem]:max-w-[94vw] px-4 pb-12 pt-4 sm:px-8 lg:max-2xl:pb-4 lg:max-2xl:pt-1">
 
         {!initialized ? (
           <div className="flex min-h-[50vh] items-center justify-center">
@@ -373,9 +445,9 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
         ) : (
           <>
 
-            <div className="mb-8 text-center">
+            <div className="qa-lobby-intro mb-8 text-center md:max-lg:mb-5 md:max-lg:portrait:mb-8 lg:max-2xl:mb-5">
 
-              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold">
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs min-[120rem]:text-lg min-[160rem]:text-2xl font-bold">
 
                 {connected ? (
                   <>
@@ -399,11 +471,11 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
 
               </div>
 
-              <h1 className="bg-gradient-to-r from-white via-violet-200 to-amber-400 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">
+              <h1 className="bg-gradient-to-r from-white via-violet-200 to-amber-400 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl min-[120rem]:text-7xl min-[160rem]:text-8xl">
                 {t('title')}
               </h1>
 
-              <p className="mt-3 text-slate-400">
+              <p className="mt-3 font-medium bg-gradient-to-r from-slate-200 via-violet-200 to-amber-200 bg-clip-text text-transparent min-[120rem]:text-2xl min-[160rem]:text-4xl">
                 {t('subtitle')}
               </p>
 
@@ -412,7 +484,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
             {error && (
               <div
                 role="alert"
-                className="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-center text-sm text-red-300"
+                className="mb-5 rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-center text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-red-300"
               >
                 {error === 'UNAUTHORIZED'
                   ? t('invalidSession')
@@ -420,70 +492,63 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
               </div>
             )}
 
-            <div className={`grid gap-5 ${
-              isHost ? 'lg:grid-cols-[320px_1fr]' : ''
+            <div className={`qa-lobby-layout grid gap-5 ${
+              isHost ? 'md:landscape:grid-cols-[260px_minmax(0,1fr)] lg:grid-cols-[320px_minmax(0,1fr)] min-[120rem]:grid-cols-[28%_minmax(0,1fr)]' : ''
             }`}>
 
               {isHost && (
-                <aside className="space-y-4">
+                <aside className="qa-lobby-invite space-y-4">
 
-                  <div className="rounded-3xl border border-violet-400/20 bg-slate-900/75 p-6 text-center backdrop-blur-xl">
+                  <div className="rounded-3xl border border-violet-400/20 bg-slate-900/75 p-6 text-center backdrop-blur-xl md:max-lg:portrait:grid md:max-lg:portrait:grid-cols-2 md:max-lg:portrait:items-center md:max-lg:portrait:gap-x-6 md:max-lg:portrait:gap-y-3">
 
-                    <p className="text-xs font-bold uppercase tracking-widest text-slate-400">
+                    <p className="text-xs min-[120rem]:text-lg min-[160rem]:text-2xl font-bold uppercase tracking-widest text-slate-400">
                       {t('code')}
                     </p>
 
-                    <div className="my-5 font-mono text-4xl font-black tracking-[0.12em] text-amber-400">
+                    <div className="my-5 lg:max-2xl:my-3 md:max-lg:portrait:my-2 md:max-lg:portrait:text-5xl font-mono text-4xl min-[120rem]:text-6xl min-[160rem]:text-8xl font-black tracking-[0.12em] text-amber-400">
                       {code}
                     </div>
 
                     <button
                       type="button"
                       onClick={() => copyValue(code)}
-                      className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold text-violet-300 hover:bg-white/10"
+                      className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold text-violet-300 hover:bg-white/10"
                     >
                       {copied ? <Check size={17} /> : <Copy size={17} />}
                       {copied ? t('copied') : t('copyCode')}
                     </button>
 
                     {origin && (
-                      <div className="mx-auto mt-6 w-fit rounded-2xl bg-white p-4">
+                      <div className="mx-auto mt-6 lg:max-2xl:mt-4 md:max-lg:portrait:col-start-2 md:max-lg:portrait:row-start-1 md:max-lg:portrait:row-span-4 md:max-lg:portrait:mt-0 w-fit rounded-2xl bg-white p-4">
                         <QRCodeSVG
                           value={inviteUrl}
                           size={176}
+                          className="h-auto w-44 min-[120rem]:w-72 min-[160rem]:w-[420px]"
                           level="M"
                           marginSize={4}
                         />
                       </div>
                     )}
 
-                    <p className="mt-4 text-sm text-slate-400">
+                    <p className="mt-4 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400">
                       {t('scanQr')}
                     </p>
 
                     <button
                       type="button"
                       onClick={() => copyValue(inviteUrl)}
-                      className="mt-5 w-full rounded-xl border border-cyan-400/20 bg-cyan-400/5 px-4 py-3 text-sm font-semibold text-cyan-300 hover:bg-cyan-400/10"
+                      className="mt-5 lg:max-2xl:mt-3 md:max-lg:portrait:col-span-2 md:max-lg:portrait:mt-0 w-full rounded-xl border border-cyan-400/20 bg-cyan-400/5 px-4 py-3 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold text-cyan-300 hover:bg-cyan-400/10"
                     >
                       {t('copyLink')}
                     </button>
 
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={toggleFullscreen}
-                    className="hidden w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-300 sm:flex"
-                  >
-                    <Maximize size={17} />
-                    {t('fullscreen')}
-                  </button>
 
                 </aside>
               )}
 
-              <div className="space-y-5">
+              <div className="qa-lobby-content space-y-5 lg:max-2xl:space-y-3">
 
                 <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-5 backdrop-blur-xl sm:p-7">
 
@@ -491,18 +556,18 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
 
                     <div className="flex items-center gap-3">
                       <Users size={23} className="text-violet-400" />
-                      <h2 className="text-xl font-bold">
+                      <h2 className="text-xl min-[120rem]:text-3xl min-[160rem]:text-4xl font-bold">
                         {t('players')}
                       </h2>
                     </div>
 
-                    <span className="font-mono text-xl font-bold text-cyan-300">
+                    <span className="font-mono text-xl min-[120rem]:text-3xl min-[160rem]:text-4xl font-bold text-cyan-300">
                       {connectedPlayers}/{lobby?.maxPlayers ?? '—'}
                     </span>
 
                   </div>
 
-                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-4">
+                  <div className="qa-lobby-players grid grid-cols-2 gap-3 sm:grid-cols-3 md:max-lg:landscape:grid-cols-2 md:max-lg:portrait:grid-cols-4 xl:grid-cols-4">
 
                     <AnimatePresence>
 
@@ -512,14 +577,14 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                           initial={false}
                           animate={{ opacity: player.isConnected ? 1 : 0.5 }}
                           layout
-                          className="min-w-0 rounded-2xl border bg-white/5 p-4 text-center"
+                          className="qa-lobby-player min-w-0 rounded-2xl border bg-white/5 p-4 text-center"
                           style={{
                             borderColor: player.color ?? '#475569',
                           }}
                         >
 
                           <div
-                            className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full text-xl font-black text-slate-950"
+                            className="mx-auto mb-3 flex h-14 w-14 min-[120rem]:h-24 min-[120rem]:w-24 min-[160rem]:h-32 min-[160rem]:w-32 items-center justify-center rounded-full text-xl font-black text-slate-950"
                             style={{
                               backgroundColor: player.color ?? '#94A3B8',
                             }}
@@ -527,17 +592,17 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                             {player.nickname.charAt(0).toUpperCase()}
                           </div>
 
-                          <div className="truncate font-bold text-white">
+                          <div className="truncate font-bold text-white min-[120rem]:text-2xl min-[160rem]:text-4xl">
                             {player.nickname}
                           </div>
 
                           {(playerSession ?? session).playerId === player.id && (
-                            <div className="mt-1 text-xs text-violet-300">
+                            <div className="mt-1 text-xs min-[120rem]:text-lg min-[160rem]:text-2xl text-violet-300">
                               {t('you')}
                             </div>
                           )}
 
-                          <div className={`mt-3 text-xs ${
+                          <div className={`mt-3 text-xs min-[120rem]:text-lg min-[160rem]:text-2xl ${
                             player.isConnected
                               ? 'text-emerald-400'
                               : 'text-slate-500'
@@ -561,14 +626,14 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                     }).map((_, index) => (
                       <div
                         key={`empty-${index}`}
-                        className="flex min-h-36 flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-white/10 bg-white/[0.02] p-3"
+                        className="qa-lobby-empty flex min-h-36 flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-white/10 bg-white/[0.02] p-3"
                       >
                         <UserPlus
                           size={27}
                           className="text-slate-600"
                         />
 
-                        <span className="text-center text-xs text-slate-500">
+                        <span className="text-center text-xs min-[120rem]:text-lg min-[160rem]:text-2xl text-slate-500">
                           {t('emptySlot')}
                         </span>
                       </div>
@@ -578,25 +643,25 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                 </div>
 
                 {lobby && (
-                  <div className="grid grid-cols-3 gap-3">
+                  <div className="qa-lobby-settings grid grid-cols-3 gap-3">
 
                     <div className="rounded-2xl border border-white/10 bg-slate-900/70 p-4 text-center">
-                      <Globe2 size={22} className="mx-auto mb-2 text-cyan-400" />
-                      <span className="text-xs font-semibold sm:text-sm">
+                      <Globe2 size={22} className="mx-auto mb-2 min-[120rem]:h-10 min-[120rem]:w-10 min-[160rem]:h-14 min-[160rem]:w-14 text-cyan-400" />
+                      <span className="text-xs min-[120rem]:text-lg min-[160rem]:text-2xl font-bold sm:text-sm min-[120rem]:text-2xl min-[160rem]:text-3xl bg-gradient-to-r from-white via-violet-200 to-amber-200 bg-clip-text text-transparent">
                         {languageNames[lobby.language]}
                       </span>
                     </div>
 
                     <div className="rounded-2xl border border-white/10 bg-slate-900/70 p-4 text-center">
-                      <Layers size={22} className="mx-auto mb-2 text-violet-400" />
-                      <span className="text-xs font-semibold sm:text-sm">
+                      <Layers size={22} className="mx-auto mb-2 min-[120rem]:h-10 min-[120rem]:w-10 min-[160rem]:h-14 min-[160rem]:w-14 text-violet-400" />
+                      <span className="text-xs min-[120rem]:text-lg min-[160rem]:text-2xl font-bold sm:text-sm min-[120rem]:text-2xl min-[160rem]:text-3xl bg-gradient-to-r from-white via-violet-200 to-amber-200 bg-clip-text text-transparent">
                         {t('questions', { count: lobby.questionCount })}
                       </span>
                     </div>
 
                     <div className="rounded-2xl border border-white/10 bg-slate-900/70 p-4 text-center">
-                      <Flame size={22} className="mx-auto mb-2 text-amber-400" />
-                      <span className="text-xs font-semibold sm:text-sm">
+                      <Flame size={22} className="mx-auto mb-2 min-[120rem]:h-10 min-[120rem]:w-10 min-[160rem]:h-14 min-[160rem]:w-14 text-amber-400" />
+                      <span className="text-xs min-[120rem]:text-lg min-[160rem]:text-2xl font-bold sm:text-sm min-[120rem]:text-2xl min-[160rem]:text-3xl bg-gradient-to-r from-white via-violet-200 to-amber-200 bg-clip-text text-transparent">
                         {difficultyLabel}
                       </span>
                     </div>
@@ -611,7 +676,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                       type="button"
                       disabled={!canStart}
                       onClick={handleStartGame}
-                      className="flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-5 text-lg font-bold text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-50"
+                      className="flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-5 text-lg min-[120rem]:text-3xl min-[160rem]:text-4xl font-bold text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-50"
                     >
                       {starting ? (
                         <LoaderCircle
@@ -625,7 +690,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                     </button>
 
                     {!enoughPlayers && (
-                      <p className="text-center text-xs text-slate-400">
+                      <p className="text-center text-xs min-[120rem]:text-lg min-[160rem]:text-2xl text-slate-400">
                         {t('minimumPlayers')}
                       </p>
                     )}
@@ -633,7 +698,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                     {startError && (
                       <p
                         role="alert"
-                        className="rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-center text-sm text-red-300"
+                        className="rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-center text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-red-300"
                       >
                         {startError}
                       </p>
@@ -645,7 +710,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
 
                     <LoaderCircle size={21} className="shrink-0 animate-spin" />
 
-                    <span className="text-sm font-semibold">
+                    <span className="text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold">
                       {t('waiting')}
                     </span>
 
@@ -655,19 +720,58 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
               </div>
             </div>
 
-            <button
-              type="button"
-              onClick={leaveRoom}
-              className="mx-auto mt-8 flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm text-slate-400 transition-colors hover:text-red-400"
-            >
-              <LogOut size={17} />
-              {t('leave')}
-            </button>
 
           </>
         )}
 
       </section>
+    {confirmLeave && (
+        <div
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-[#070B18]/80 p-4 backdrop-blur-md"
+          onKeyDown={event => {
+            if (event.key === 'Escape') setConfirmLeave(false);
+          }}
+        >
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="leave-room-title"
+            className="w-full max-w-md rounded-3xl border border-white/15 bg-[#10162A] p-6 text-center shadow-2xl min-[120rem]:max-w-2xl min-[120rem]:p-10 min-[160rem]:max-w-4xl"
+          >
+            <Power className="mx-auto mb-4 h-9 w-9 text-slate-300 min-[120rem]:h-14 min-[120rem]:w-14" />
+
+            <h2 id="leave-room-title" className="text-2xl font-black text-white min-[120rem]:text-4xl min-[160rem]:text-5xl">
+              {leaveLabels.title}
+            </h2>
+
+            <p className="mt-3 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400 min-[120rem]:text-2xl">
+              {leaveLabels.description}
+            </p>
+
+            <div className="mt-6 grid grid-cols-2 gap-3">
+              <button
+                type="button"
+                autoFocus
+                onClick={() => setConfirmLeave(false)}
+                className="min-h-12 rounded-xl border border-white/15 px-3 py-3 font-bold text-white min-[120rem]:py-5 min-[120rem]:text-2xl"
+              >
+                {leaveLabels.cancel}
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setConfirmLeave(false);
+                  leaveRoom();
+                }}
+                className="min-h-12 rounded-xl border border-red-400/30 bg-red-500/15 px-3 py-3 font-bold text-red-300 min-[120rem]:py-5 min-[120rem]:text-2xl"
+              >
+                {leaveLabels.confirm}
+              </button>
+            </div>
+          </section>
+        </div>
+      )}
     </main>
   );
 }

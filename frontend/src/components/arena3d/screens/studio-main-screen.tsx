@@ -1,6 +1,6 @@
 'use client';
 
-import type {} from '@react-three/fiber';
+import { useThree } from '@react-three/fiber';
 import { Text } from '@react-three/drei';
 
 import {
@@ -26,8 +26,14 @@ export function StudioMainScreen({
   subtitle = 'ENTER THE ARENA',
   accentColor = '#22D3EE',
 }: StudioMainScreenProps) {
+  const width = useThree(state => state.size.width);
+  const height = useThree(state => state.size.height);
+
+  const isTV = width >= 1920 && height >= 1000;
+  const screenScale = isTV ? 1.55 : 1.25;
+
   return (
-    <group position={[0, 5.1, -11.5]}>
+    <group position={[0, 5.6, -11.5]} scale={screenScale}>
 
       {/* Main structural support */}
 

@@ -53,10 +53,10 @@ export function StudioQuestionDisplay({
         const y = 0.15 - index * 0.66;
 
         const fontSize = Math.min(
-          0.29,
+          0.40,
           Math.max(
-            0.14,
-            19 / Math.max(1, option.text.length),
+            0.18,
+            25 / Math.max(1, option.text.length),
           ),
         );
 
@@ -66,24 +66,24 @@ export function StudioQuestionDisplay({
             position={[0, y, 0.39]}
           >
             <mesh>
-              <planeGeometry args={[10.6, 0.56]} />
+              <planeGeometry args={[10.6, 0.60]} />
               <meshBasicMaterial
                 color={
                   isCorrect
                     ? '#14532D'
-                    : '#1C2142'
+                    : '#25294D'
                 }
               />
             </mesh>
 
             <mesh position={[-4.95, 0, 0.015]}>
-              <planeGeometry args={[0.42, 0.42]} />
+              <planeGeometry args={[0.48, 0.48]} />
               <meshBasicMaterial color={color} />
             </mesh>
 
             <Text
               position={[-4.95, 0, 0.03]}
-              fontSize={0.25}
+              fontSize={0.32}
               anchorX="center"
               anchorY="middle"
               color="#070B18"

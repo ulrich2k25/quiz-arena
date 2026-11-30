@@ -7,6 +7,7 @@ import {
   Globe2,
   Zap,
   ArrowLeft,
+  ChevronDown,
   LoaderCircle,
   UserRound,
   Bot,
@@ -123,10 +124,10 @@ const categoryLabels = {
 } as const;
 
 const fieldClass =
-  'w-full rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white outline-none transition-colors focus:border-violet-400';
+  'w-full rounded-xl border border-white/10 bg-slate-900 px-4 py-3 min-[120rem]:py-5 min-[120rem]:text-2xl min-[160rem]:text-3xl text-white outline-none transition-colors focus:border-violet-400';
 
 const labelClass =
-  'mb-3 block text-sm font-semibold text-slate-300';
+  'mb-3 block text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold text-slate-300';
 
 export function CreateRoomScreen() {
   const t = useTranslations('CreateRoom');
@@ -149,6 +150,8 @@ export function CreateRoomScreen() {
     useState<BotProfileId[]>(['nova']);
 
   const [mode, setMode] = useState<GameMode>('LOCAL');
+  const [modesOpen, setModesOpen] = useState(false);
+
   const [language, setLanguage] = useState<Language>(
     locale as Language,
   );
@@ -373,6 +376,9 @@ export function CreateRoomScreen() {
     },
   ];
 
+  const activeMode = modes.find(item => item.value === mode) ?? modes[0];
+  const ActiveModeIcon = activeMode.icon;
+
   const difficulties = [
     { value: 'EASY', label: difficultyT('easy') },
     { value: 'MEDIUM', label: difficultyT('medium') },
@@ -384,27 +390,27 @@ export function CreateRoomScreen() {
     <main className="relative min-h-dvh overflow-hidden">
       <ArenaBackground />
 
-      <header className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
-        <ArenaLogo />
+      <header className="relative z-10 mx-auto flex w-full max-w-7xl min-[120rem]:max-w-[94vw] items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
+        <div className="min-[120rem]:origin-left min-[120rem]:scale-125 min-[160rem]:scale-150"><ArenaLogo /></div>
         <LanguageSwitcher />
       </header>
 
-      <section className="relative z-10 mx-auto w-full max-w-3xl px-4 pb-12 pt-4 sm:px-6">
+      <section className="relative z-10 mx-auto w-full max-w-3xl lg:max-w-7xl min-[120rem]:max-w-[94vw] px-4 pb-12 pt-4 sm:px-6">
 
         <Link
           href="/"
-          className="mb-6 inline-flex items-center gap-2 text-sm text-slate-400 transition-colors hover:text-white"
+          className="mb-6 inline-flex items-center gap-2 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400 transition-colors hover:text-white"
         >
           <ArrowLeft size={18} />
           {common('back')}
         </Link>
 
         <div className="mb-8">
-          <h1 className="bg-gradient-to-r from-white via-violet-200 to-amber-400 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl">
+          <h1 className="bg-gradient-to-r from-white via-violet-200 to-amber-400 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl min-[120rem]:text-7xl min-[160rem]:text-8xl">
             {t('title')}
           </h1>
 
-          <p className="mt-3 text-slate-400">
+          <p className="mt-3 font-medium bg-gradient-to-r from-slate-200 via-violet-200 to-amber-200 bg-clip-text text-transparent min-[120rem]:text-2xl min-[160rem]:text-4xl">
             {t('subtitle')}
           </p>
         </div>
@@ -420,14 +426,41 @@ export function CreateRoomScreen() {
               {t('mode')}
             </legend>
 
-            <div className="grid grid-cols-2 gap-3">
+            <button
+              type="button"
+              aria-expanded={modesOpen}
+              onClick={() => setModesOpen(value => !value)}
+              className="flex w-full items-center gap-3 rounded-xl border border-violet-400/50 bg-violet-500/15 p-4 text-left sm:hidden"
+            >
+              <ActiveModeIcon size={28} className="shrink-0 text-violet-300" />
+              <span className="min-w-0 flex-1">
+                <span className="block font-bold text-white">
+                  {activeMode.label}
+                </span>
+                <span className="mt-1 block text-xs text-slate-300">
+                  {activeMode.description}
+                </span>
+              </span>
+              <ChevronDown
+                className={`shrink-0 text-violet-300 transition-transform ${
+                  modesOpen ? 'rotate-180' : ''
+                }`}
+              />
+            </button>
+
+            <div className={`grid-cols-2 gap-3 sm:grid md:grid-cols-3 lg:grid-cols-5 min-[120rem]:gap-6 ${
+              modesOpen ? 'mt-3 grid sm:mt-0' : 'hidden'
+            }`}>
               {modes.map(({ value, icon: Icon, label, description }) => (
                 <button
                   key={value}
                   type="button"
                   aria-pressed={mode === value}
-                  onClick={() => setMode(value)}
-                  className={`flex flex-col items-center gap-3 rounded-2xl border p-4 text-center transition-all sm:p-6 ${
+                  onClick={() => {
+                    setMode(value);
+                    setModesOpen(false);
+                  }}
+                  className={`flex flex-col items-center gap-3 rounded-2xl border p-4 text-center transition-all sm:p-6 min-[120rem]:p-8 ${
                     mode === value
                       ? 'border-violet-400 bg-violet-500/15 shadow-[0_0_25px_rgba(124,58,237,0.2)]'
                       : 'border-white/10 bg-white/5 hover:border-white/30'
@@ -435,17 +468,20 @@ export function CreateRoomScreen() {
                 >
                   <Icon
                     size={30}
-                    className={mode === value
-                      ? 'text-violet-300'
-                      : 'text-slate-400'}
+                    style={{ flexShrink: 0 }}
+                    className={`min-[120rem]:h-12 min-[120rem]:w-12 min-[160rem]:h-16 min-[160rem]:w-16 ${
+                      mode === value
+                        ? 'text-violet-300'
+                        : 'text-slate-400'
+                    }`}
                     aria-hidden="true"
                   />
 
-                  <span className="font-bold text-white">
+                  <span className="font-bold bg-gradient-to-r from-white via-violet-200 to-amber-200 bg-clip-text text-transparent min-[120rem]:text-2xl min-[160rem]:text-3xl">
                     {label}
                   </span>
 
-                  <span className="text-xs leading-relaxed text-slate-400 sm:text-sm">
+                  <span className="text-xs min-[120rem]:text-lg min-[160rem]:text-2xl leading-relaxed text-slate-400 sm:text-sm">
                     {description}
                   </span>
                 </button>
@@ -523,7 +559,7 @@ export function CreateRoomScreen() {
                       {bot.name}
                     </span>
 
-                    <span className="mt-2 block text-xs text-slate-400">
+                    <span className="mt-2 block text-xs min-[120rem]:text-lg min-[160rem]:text-2xl text-slate-400">
                       {labels.levels[bot.level - 1]}
                     </span>
                   </button>
@@ -532,6 +568,8 @@ export function CreateRoomScreen() {
             </fieldset>
           )}
 
+          <div className="grid min-w-0 gap-6 lg:grid-cols-2 min-[120rem]:gap-10">
+            <div className="min-w-0 space-y-6">
           <div>
             <label htmlFor="game-language" className={labelClass}>
               {t('language')}
@@ -611,7 +649,7 @@ export function CreateRoomScreen() {
                   type="button"
                   aria-pressed={difficulty === value}
                   onClick={() => setDifficulty(value)}
-                  className={`rounded-xl border px-3 py-3 text-sm font-semibold transition-all ${
+                  className={`rounded-xl border px-3 py-3 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold transition-all ${
                     difficulty === value
                       ? 'border-violet-400 bg-violet-600 text-white'
                       : 'border-white/10 bg-white/5 text-slate-400 hover:text-white'
@@ -623,18 +661,21 @@ export function CreateRoomScreen() {
             </div>
           </fieldset>
 
+            </div>
+
+            <div className="min-w-0 space-y-6">
           <fieldset disabled={loading}>
             <legend className={labelClass}>
               {categoryT.title}
             </legend>
 
             {categoriesLoading ? (
-              <p className="text-sm text-slate-400">
+              <p className="text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400">
                 {categoryT.loading}
               </p>
             ) : categoriesError ? (
               <div className="space-y-3">
-                <p className="text-sm text-red-300">
+                <p className="text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-red-300">
                   {categoryT.error}
                 </p>
 
@@ -650,6 +691,18 @@ export function CreateRoomScreen() {
               </div>
             ) : (
               <div className="space-y-4">
+                <details className="group rounded-xl border border-violet-400/40 bg-violet-500/10">
+                  <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-4 font-bold text-violet-100 min-[120rem]:text-2xl [&::-webkit-details-marker]:hidden">
+                    <span>
+                      {selectedCategories.length === 0
+                        ? categoryT.all
+                        : `${categoryT.title}: ${selectedCategories.length} / ${categories.length}`}
+                    </span>
+                    <ChevronDown className="shrink-0 transition-transform group-open:rotate-180 min-[120rem]:h-8 min-[120rem]:w-8" />
+                  </summary>
+
+                  <div className="space-y-3 border-t border-white/10 p-3">
+
                 <button
                   type="button"
                   aria-pressed={
@@ -692,11 +745,11 @@ export function CreateRoomScreen() {
                             : 'border-white/10 bg-white/5'
                         }`}
                       >
-                        <span className="block text-sm font-bold">
+                        <span className="block text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-bold">
                           {category.name}
                         </span>
 
-                        <span className="mt-2 block text-xs text-slate-400">
+                        <span className="mt-2 block text-xs min-[120rem]:text-lg min-[160rem]:text-2xl text-slate-400">
                           {count} / {categoryT.available.toLowerCase()}
                         </span>
                       </button>
@@ -704,13 +757,16 @@ export function CreateRoomScreen() {
                   })}
                 </div>
 
+                  </div>
+                </details>
+
                 <div className={`rounded-xl border p-4 ${
                   configurationReady
                     ? 'border-green-500/30 bg-green-500/10'
                     : 'border-amber-500/30 bg-amber-500/10'
                 }`}>
                   <div className="flex items-center justify-between gap-3">
-                    <span className="text-sm">
+                    <span className="text-sm min-[120rem]:text-xl min-[160rem]:text-2xl">
                       {categoryT.available}
                     </span>
 
@@ -720,7 +776,7 @@ export function CreateRoomScreen() {
                   </div>
 
                   {!configurationReady && (
-                    <p className="mt-2 text-xs text-amber-300">
+                    <p className="mt-2 text-xs min-[120rem]:text-lg min-[160rem]:text-2xl text-amber-300">
                       {categoryT.insufficient}
                     </p>
                   )}
@@ -731,7 +787,7 @@ export function CreateRoomScreen() {
 
           <div className="border-t border-white/10 pt-6">
             <div className="mb-3 flex items-center justify-between gap-3">
-              <label htmlFor="buzz-time" className="text-sm font-semibold text-slate-300">
+              <label htmlFor="buzz-time" className="text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold text-slate-300">
                 {t('buzzTime')}
               </label>
 
@@ -755,7 +811,7 @@ export function CreateRoomScreen() {
 
           <div>
             <div className="mb-3 flex items-center justify-between gap-3">
-              <label htmlFor="answer-time" className="text-sm font-semibold text-slate-300">
+              <label htmlFor="answer-time" className="text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold text-slate-300">
                 {t('answerTime')}
               </label>
 
@@ -777,10 +833,13 @@ export function CreateRoomScreen() {
             />
           </div>
 
+            </div>
+          </div>
+
           {error && (
             <div
               role="alert"
-              className="rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-sm text-red-300"
+              className="rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-red-300"
             >
               {error}
             </div>
@@ -789,7 +848,7 @@ export function CreateRoomScreen() {
           <button
             type="submit"
             disabled={loading || !configurationReady}
-            className="flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-5 text-lg font-bold text-white shadow-[0_0_35px_rgba(124,58,237,0.35)] transition-all hover:brightness-125 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
+            className="flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-5 text-lg min-[120rem]:text-2xl min-[160rem]:text-4xl font-bold text-white shadow-[0_0_35px_rgba(124,58,237,0.35)] transition-all hover:brightness-125 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
           >
             {loading ? (
               <LoaderCircle size={22} className="animate-spin" />

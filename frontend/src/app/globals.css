@@ -1138,3 +1138,5912 @@ button, a, input, select {
     transition: none !important;
   }
 }
+
+/* SOLO TRAINING — MOBILE BEFORE BUZZ */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block;
+    order: 3;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-answer-grid button {
+    min-height: 48px;
+    padding: 8px;
+    font-size: 14px;
+    opacity: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 16dvh, 140px);
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.65;
+  }
+}
+
+@media (max-width: 639px) {
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"][data-broadcast="false"]
+  .qa-answer-slot {
+    display: block;
+    order: 3;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+}
+
+/* SOLO TRAINING — COMPACT MOBILE VIEW */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-live-header {
+    padding-block: 6px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-round-status {
+    padding: 4px 8px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-question-content {
+    padding-block: 8px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 14dvh, 125px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    padding: 8px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5;
+  }
+}
+
+/* SOLO TRAINING — MOBILE AFTER BUZZ */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid button {
+    min-height: 48px;
+    padding: 8px;
+    overflow-wrap: anywhere;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-accepted-buzzer {
+    display: none;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    padding: 8px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-leaderboard > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 0.5;
+  }
+}
+
+/* SOLO TRAINING — COMPACT MOBILE PHASES */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-training="true"]:is(
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) {
+    --qa-gap: 6px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-training="true"]:is(
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) .qa-round {
+    gap: 6px;
+  }
+
+  .qa-live[data-training="true"]:is(
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-training="true"]:is(
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) .qa-accepted-buzzer {
+    display: none !important;
+  }
+
+  .qa-live[data-training="true"]:is(
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) .qa-leaderboard article {
+    zoom: 0.5;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 10px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    margin-top: 6px;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+
+/* SOLO TRAINING — MOBILE CORRECT ANSWER */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result:has(.text-amber-300) {
+    padding: 8px 12px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result:has(.text-amber-300) h2 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    margin-top: 4px;
+    font-size: 24px;
+    line-height: 1.1;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result:has(.text-amber-300) p:not(.text-amber-300) {
+    margin-top: 6px;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+}
+
+/* SOLO TRAINING — ADAPTIVE MOBILE RESULT */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"] {
+    --qa-gap: clamp(6px, 1.2dvh, 12px);
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round {
+    gap: clamp(6px, 1.2dvh, 12px);
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid button {
+    min-block-size: clamp(48px, 6.8dvh, 64px);
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result:has(.text-amber-300) {
+    padding: clamp(8px, 2dvh, 20px) 12px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result:has(.text-amber-300) h2 {
+    font-size: clamp(20px, 3.2dvh, 30px);
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: clamp(22px, 4dvh, 36px) !important;
+    margin-top: 6px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result:has(.text-amber-300) p:not(.text-amber-300) {
+    font-size: clamp(13px, 1.9dvh, 17px);
+    line-height: 1.4;
+    margin-top: 8px;
+  }
+}
+
+/* SOLO TRAINING — MOBILE FULL HEIGHT RESULT */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"] {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round {
+    gap: clamp(8px, 1.4dvh, 14px);
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 16px 12px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 24px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-round-result p:not(.text-amber-300) {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+
+/* SOLO TRAINING — MOBILE BEFORE BUZZ FIT */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"] {
+    --qa-gap: 4px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    padding: 4px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+}
+
+/* SOLO TRAINING — ADAPTIVE TABLET LAYOUT */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (pointer: coarse),
+(min-width: 640px) and (max-width: 1099px) {
+
+  .qa-live[data-training="true"] {
+    --qa-gap: clamp(6px, 1.2dvh, 16px);
+    --qa-padding: clamp(12px, 2vw, 24px);
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-training="true"] .qa-game-panel {
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+    justify-content: space-evenly;
+  }
+
+  .qa-live[data-training="true"] .qa-round {
+    gap: var(--qa-gap);
+  }
+
+  .qa-live[data-training="true"] .qa-question-content {
+    padding: clamp(10px, 1.6dvh, 24px);
+  }
+
+  .qa-live[data-training="true"] .qa-question-text {
+    font-size: clamp(20px, 3vw, 36px);
+    line-height: 1.25;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block;
+    order: 3;
+  }
+
+  .qa-live[data-training="true"] .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: var(--qa-gap);
+  }
+
+  .qa-live[data-training="true"] .qa-answer-grid button {
+    min-block-size: clamp(48px, 6dvh, 76px);
+    padding: 10px;
+  }
+
+  .qa-live[data-training="true"] .qa-answer-text {
+    font-size: clamp(16px, 2vw, 24px);
+    line-height: 1.3;
+  }
+
+  .qa-live[data-training="true"] .qa-ready-buzzer {
+    order: 4;
+  }
+
+  .qa-live[data-training="true"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(110px, 17dvh, 210px);
+  }
+
+  .qa-live[data-training="true"] .qa-accepted-buzzer {
+    display: none;
+  }
+
+  .qa-live[data-training="true"] .qa-leaderboard {
+    padding: 10px;
+  }
+
+  .qa-live[data-training="true"] .qa-leaderboard article {
+    zoom: 0.6;
+  }
+
+  .qa-live[data-training="true"] .qa-round-result {
+    padding: clamp(10px, 2dvh, 24px);
+  }
+
+  .qa-live[data-training="true"] .qa-round-result h2 {
+    font-size: clamp(22px, 3dvh, 36px);
+  }
+
+  .qa-live[data-training="true"] .qa-round-result p {
+    margin-top: 6px;
+    font-size: clamp(16px, 2dvh, 22px);
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: clamp(12px, 2dvh, 24px);
+  }
+}
+
+/* SOLO TRAINING — TABLET VIEWPORT FIT */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (pointer: coarse),
+(min-width: 640px) and (max-width: 1099px) {
+
+  .qa-live[data-training="true"] {
+    --qa-gap: clamp(4px, 0.8dvh, 10px);
+    --qa-padding: clamp(8px, 1.2vw, 16px);
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-training="true"] .qa-live-header {
+    padding-block: 6px;
+  }
+
+  .qa-live[data-training="true"] .qa-round {
+    gap: var(--qa-gap);
+  }
+
+  .qa-live[data-training="true"] .qa-question-content {
+    padding: clamp(8px, 1.2dvh, 16px);
+  }
+
+  .qa-live[data-training="true"] .qa-answer-grid button {
+    min-block-size: clamp(48px, 5.5dvh, 64px);
+    padding: 8px;
+  }
+
+  .qa-live[data-training="true"] .qa-ready-buzzer {
+    padding: 6px;
+  }
+
+  .qa-live[data-training="true"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 13dvh, 170px);
+  }
+
+  .qa-live[data-training="true"] .qa-leaderboard {
+    padding: 8px;
+  }
+
+  .qa-live[data-training="true"] .qa-leaderboard article {
+    zoom: 0.5;
+  }
+
+  .qa-live[data-training="true"] .qa-round-result {
+    padding: clamp(8px, 1.4dvh, 16px);
+  }
+
+  .qa-live[data-training="true"] .qa-training-summary svg {
+    max-block-size: clamp(70px, 11dvh, 120px);
+  }
+}
+
+/* SOLO TRAINING — TABLET LANDSCAPE IMMERSIVE */
+
+@media (min-width: 1100px) and (max-width: 1366px)
+and (orientation: landscape) and (pointer: coarse) {
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
+  .qa-answer-slot {
+    display: none;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .qa-live[data-training="true"] .qa-answer-text {
+    font-size: 16px;
+    line-height: 1.3;
+    overflow-wrap: break-word;
+  }
+}
+
+/* SOLO TRAINING — LANDSCAPE BEFORE BUZZ */
+
+@media (min-width: 1100px) and (max-width: 1366px)
+and (orientation: landscape) {
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"][data-immersive="true"][data-large-studio="true"]
+  .qa-answer-slot {
+    display: none !important;
+  }
+}
+
+/* SOLO TRAINING — LARGE SCREEN FINAL RESULT */
+
+@media (min-width: 1920px) and (min-height: 1000px) {
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-player-panel {
+    width: 65vw;
+    max-width: 65vw;
+    max-inline-size: 65vw;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 2dvh 2vw;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-result h2 {
+    font-size: clamp(32px, 2.2vw, 84px);
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-result p {
+    font-size: clamp(20px, 1.3vw, 48px);
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary svg {
+    max-block-size: 20dvh;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-stats {
+    gap: 1vw;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 6dvh;
+    font-size: clamp(22px, 1.5vw, 56px);
+  }
+}
+
+/* SOLO TRAINING — LARGE SCREEN BEFORE BUZZ */
+
+@media (min-width: 1920px) and (min-height: 1000px) {
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"][data-immersive="true"][data-large-studio="true"] {
+    --live-sidebar: clamp(440px, 25vw, 960px);
+    --live-score-width: clamp(260px, 16vw, 600px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
+  .qa-question-text {
+    font-size: clamp(26px, 1.65vw, 60px);
+    line-height: 1.3;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-round {
+    gap: clamp(12px, 1.5dvh, 30px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-round-status {
+    padding: clamp(12px, 1vw, 36px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-status-title {
+    font-size: clamp(24px, 1.5vw, 56px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-timer-sm {
+    inline-size: clamp(100px, 7vw, 260px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(200px, 21dvh, 440px);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
+  .qa-leaderboard article {
+    zoom: 0.85;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard h2 {
+    font-size: clamp(24px, 1.5vw, 56px);
+  }
+}
+
+@media (min-width: 1920px) and (min-height: 1000px) {
+
+  .qa-live[data-training="true"] .qa-leaderboard {
+    text-align: center;
+  }
+
+  .qa-live[data-training="true"] .qa-leaderboard > div {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+  }
+
+  .qa-live[data-training="true"] .qa-leaderboard article {
+    margin-inline: auto;
+  }
+}
+
+@media (min-width: 1920px) and (min-height: 1000px) {
+
+  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard > div {
+    grid-template-columns: minmax(0, 1fr) !important;
+    justify-items: center !important;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard article {
+    justify-self: center;
+    margin-inline: auto;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard h2 {
+    text-align: center;
+  }
+}
+
+@media (min-width: 1920px) and (min-height: 1000px) {
+
+  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard > div {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard article {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    margin-inline: auto;
+  }
+}
+
+/* SOLO TRAINING — 4K PANEL BALANCE */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-training="true"][data-immersive="true"][data-large-studio="true"][data-phase="BUZZ_OPEN"] {
+    --live-sidebar: 24vw !important;
+    --live-score-width: 15vw !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-game-panel {
+    zoom: 1 !important;
+    width: 24vw !important;
+    inline-size: 24vw !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+  }
+}
+
+/* SOLO TRAINING — 4K INNER CONTENT */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(240px, 10vw, 380px) !important;
+    max-inline-size: 100%;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    inline-size: 60px;
+    block-size: 60px;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 30px !important;
+  }
+}
+
+/* SOLO TRAINING — 4K BUZZER SIZE */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    width: 500px !important;
+    inline-size: 500px !important;
+    max-inline-size: 100% !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring > button {
+    width: 78% !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 42px !important;
+  }
+}
+
+/* SOLO TRAINING — 4K AFTER BUZZ */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+    zoom: 1 !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid button {
+    min-block-size: 110px;
+    padding: 20px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 110px;
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    font-size: 32px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    width: 15vw !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+}
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 18px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 140px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 48px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+}
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-training="true"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+}
+
+/* SOLO TRAINING — 4K FINAL PERFORMANCE */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary {
+    padding: 40px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary h1 {
+    font-size: 64px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary > p {
+    font-size: 36px !important;
+    margin-block: 16px;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary > div:has(> svg) {
+    max-width: 340px !important;
+    margin-block: 24px;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary svg {
+    width: 100% !important;
+    max-block-size: 340px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary span {
+    font-size: 30px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-summary > .text-amber-300 {
+    font-size: 76px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-stats > div {
+    padding: 24px;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-stats > div > div:first-child {
+    font-size: 56px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-training-stats > div > div:last-child {
+    font-size: 30px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 120px !important;
+    font-size: 40px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xl {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xs {
+    font-size: 28px !important;
+  }
+
+  .qa-live[data-training="true"][data-phase="FINISHED"]
+  .qa-final-actions button svg {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+
+/* SOLO BATTLE — DESKTOP BOT TURN */
+
+@media (min-width: 1100px) and (orientation: landscape) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-active-player,
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-ready-buzzer {
+    display: none !important;
+  }
+}
+
+/* SOLO BATTLE — MOBILE BEFORE BUZZ */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-round-status {
+    order: 0;
+    padding: 4px 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-question-content {
+    padding-block: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4;
+    padding: 4px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px);
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-broadcast="false"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+/* SOLO BATTLE — MOBILE AFTER BUZZ */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-accepted-buzzer,
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-ready-buzzer,
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-active-player {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+/* SOLO BATTLE — MOBILE SINGLE SCREEN */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round {
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-live-header {
+    padding-block: 4px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 44px;
+    padding: 8px !important;
+    font-size: 15px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    padding: 4px !important;
+  }
+}
+
+/* SOLO BATTLE — MOBILE RESULT SINGLE SCREEN */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer {
+    min-block-size: 44px;
+    padding: 6px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-text {
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  :is(.qa-active-player, .qa-ready-buzzer, .qa-accepted-buzzer) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 20px !important;
+    line-height: 1.2;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 24px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+}
+
+/* SOLO BATTLE — MOBILE FINAL RESULT FIT */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 3px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-status {
+    padding: 3px 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-game-panel {
+    gap: 4px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div {
+    margin-top: 4px !important;
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div > div {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 6px 8px !important;
+  }
+}
+
+/* SOLO BATTLE — MOBILE FINAL SCREEN */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result h1 {
+    font-size: 20px !important;
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result h2 {
+    font-size: 22px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px !important;
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.4 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    max-height: 25dvh !important;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    height: 20dvh !important;
+    max-height: 20dvh !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 3px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions > button {
+    margin-top: 4px !important;
+    min-height: 44px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    padding-top: 4px !important;
+    zoom: 0.35 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+}
+
+/* SOLO BATTLE — TABLET SINGLE SCREEN */
+
+@media (min-width: 640px) and (max-width: 1099px),
+(min-width: 640px) and (max-width: 1366px)
+and (pointer: coarse) {
+
+  .qa-live[data-mode="SOLO_BATTLE"] {
+    --qa-gap: clamp(4px, 0.8dvh, 10px);
+    --qa-padding: clamp(8px, 1.2vw, 16px);
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"] .qa-live-header {
+    padding-block: 6px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"] .qa-round {
+    gap: var(--qa-gap);
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"] .qa-question-content {
+    padding: clamp(8px, 1.2dvh, 16px);
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"] .qa-answer {
+    min-block-size: clamp(48px, 5.5dvh, 64px);
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 13dvh, 170px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  :is(.qa-accepted-buzzer, .qa-ready-buzzer, .qa-active-player) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"] .qa-leaderboard {
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"] .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"] .qa-round-result {
+    padding: clamp(8px, 1.4dvh, 16px);
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 28dvh !important;
+    max-height: 28dvh !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 10px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px;
+    padding: 8px;
+  }
+}
+
+/* SOLO BATTLE — TABLET VIEWPORT FIT */
+
+@media (min-width: 640px) and (max-width: 1099px),
+(min-width: 640px) and (max-width: 1366px)
+and (pointer: coarse) {
+
+  .qa-live[data-mode="SOLO_BATTLE"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-answer-grid {
+    gap: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-answer {
+    min-block-size: 44px !important;
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 11dvh, 145px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-leaderboard article {
+    padding-top: 6px !important;
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 24dvh !important;
+    max-height: 24dvh !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 4px !important;
+  }
+}
+
+/* SOLO BATTLE — TABLET ANSWER PREVIEW */
+
+@media (min-width: 640px) and (max-width: 1366px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-broadcast="false"][data-large-studio="false"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+}
+
+/* SOLO BATTLE — TABLET PORTRAIT BALANCE */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="SOLO_BATTLE"] {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:not([data-phase="FINISHED"])
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]:not([data-phase="FINISHED"])
+  .qa-round {
+    gap: clamp(8px, 1.2dvh, 16px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(150px, 15dvh, 200px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-buzzer-label {
+    white-space: nowrap;
+    font-size: 20px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-leaderboard article {
+    zoom: 0.6 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 35dvh !important;
+    max-height: 35dvh !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+}
+
+/* SOLO BATTLE — TABLET PORTRAIT FINAL FIT */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 40dvh !important;
+    max-height: 40dvh !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    flex: 1 0 auto !important;
+    justify-content: space-evenly !important;
+    gap: 12px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.65 !important;
+  }
+}
+
+/* SOLO BATTLE — TABLET LANDSCAPE FINAL RESTORE */
+
+@media (min-width: 1100px) and (max-width: 1366px)
+and (orientation: landscape) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 0;
+    align-self: stretch;
+  }
+}
+
+/* SOLO BATTLE — TABLET LANDSCAPE FINAL STUDIO */
+
+@media (min-width: 1100px) and (max-width: 1366px)
+and (orientation: landscape) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"] {
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    z-index: -10 !important;
+  }
+}
+
+/* SOLO BATTLE — TV FINAL ACTIONS */
+
+@media (min-width: 1920px) and (min-height: 1000px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: clamp(12px, 1vw, 36px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: clamp(64px, 7dvh, 150px) !important;
+    font-size: clamp(20px, 1.3vw, 48px) !important;
+    padding: 12px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xl {
+    font-size: clamp(24px, 1.5vw, 56px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xs {
+    font-size: clamp(14px, 0.9vw, 32px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions button svg {
+    width: clamp(24px, 1.5vw, 56px);
+    height: clamp(24px, 1.5vw, 56px);
+    flex-shrink: 0;
+  }
+}
+
+@media (min-width: 1920px) and (min-height: 1000px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions {
+    width: 18vw !important;
+    max-width: 18vw !important;
+    padding: 16px !important;
+    justify-self: end;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button {
+    min-height: 8dvh !important;
+    font-size: clamp(24px, 1.5vw, 58px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button .text-xl {
+    font-size: clamp(30px, 1.8vw, 70px) !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button .text-xs {
+    font-size: clamp(16px, 1vw, 38px) !important;
+  }
+}
+
+/* SOLO BATTLE — 4K BEFORE BUZZ */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 24vw !important;
+    inline-size: 24vw !important;
+    zoom: 1 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    width: 500px !important;
+    inline-size: 500px !important;
+    max-inline-size: 100% !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring > button {
+    width: 78% !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 42px !important;
+  }
+}
+
+/* SOLO BATTLE — 4K PANEL BALANCE */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-immersive="true"][data-large-studio="true"][data-phase="BUZZ_OPEN"] {
+    --live-sidebar: 24vw !important;
+    --live-score-width: 15vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-game-panel {
+    zoom: 1 !important;
+    width: 24vw !important;
+    inline-size: 24vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+  }
+}
+
+/* SOLO BATTLE — 4K INNER CONTENT */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(240px, 10vw, 380px) !important;
+    max-inline-size: 100%;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    inline-size: 60px;
+    block-size: 60px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 30px !important;
+  }
+}
+
+/* SOLO BATTLE — 4K BUZZER SIZE */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    width: 500px !important;
+    inline-size: 500px !important;
+    max-inline-size: 100% !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring > button {
+    width: 78% !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 42px !important;
+  }
+}
+
+/* SOLO BATTLE — 4K AFTER BUZZ */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+    zoom: 1 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid button {
+    min-block-size: 110px;
+    padding: 20px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 110px;
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    font-size: 32px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    width: 15vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+}
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 18px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 140px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 48px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+}
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+}
+
+
+/* SOLO BATTLE — 4K ANSWERING CORRECTION */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+    min-block-size: 170px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+}
+
+/* SOLO BATTLE — 4K ROUND RESULT */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    gap: 18px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid > button {
+    min-block-size: 110px !important;
+    padding: 16px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 24px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    font-size: 32px !important;
+    line-height: 1.4;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 56px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard {
+    width: 15vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+}
+
+/* SOLO BATTLE — 4K RESULT CORRECTION */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+    min-block-size: 170px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+}
+
+/* HYBRID — MOBILE RESPONSIVE */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-round-status {
+    order: 0;
+    padding: 4px 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-question-content {
+    padding-block: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4;
+    padding: 4px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px);
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"][data-broadcast="false"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-accepted-buzzer,
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-ready-buzzer,
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-active-player {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round {
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-live-header {
+    padding-block: 4px;
+  }
+
+  .qa-live[data-mode="HYBRID"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 44px;
+    padding: 8px !important;
+    font-size: 15px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    padding: 4px !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer {
+    min-block-size: 44px;
+    padding: 6px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-text {
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  :is(.qa-active-player, .qa-ready-buzzer, .qa-accepted-buzzer) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 20px !important;
+    line-height: 1.2;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 24px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 3px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-status {
+    padding: 3px 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-game-panel {
+    gap: 4px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div {
+    margin-top: 4px !important;
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div > div {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 6px 8px !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result h1 {
+    font-size: 20px !important;
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result h2 {
+    font-size: 22px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px !important;
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.4 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    max-height: 25dvh !important;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    height: 20dvh !important;
+    max-height: 20dvh !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 3px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions > button {
+    margin-top: 4px !important;
+    min-height: 44px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    padding-top: 4px !important;
+    zoom: 0.35 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+}
+
+/* HYBRID — TABLET PORTRAIT */
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+
+  .qa-live[data-mode="HYBRID"] {
+    --qa-gap: clamp(4px, 0.8dvh, 10px);
+    --qa-padding: clamp(8px, 1.2vw, 16px);
+  }
+
+  .qa-live[data-mode="HYBRID"] .qa-live-header {
+    padding-block: 6px;
+  }
+
+  .qa-live[data-mode="HYBRID"] .qa-round {
+    gap: var(--qa-gap);
+  }
+
+  .qa-live[data-mode="HYBRID"] .qa-question-content {
+    padding: clamp(8px, 1.2dvh, 16px);
+  }
+
+  .qa-live[data-mode="HYBRID"] .qa-answer {
+    min-block-size: clamp(48px, 5.5dvh, 64px);
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 13dvh, 170px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  :is(.qa-accepted-buzzer, .qa-ready-buzzer, .qa-active-player) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="HYBRID"] .qa-leaderboard {
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"] .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"] .qa-round-result {
+    padding: clamp(8px, 1.4dvh, 16px);
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 28dvh !important;
+    max-height: 28dvh !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 10px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px;
+    padding: 8px;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-answer-grid {
+    gap: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-answer {
+    min-block-size: 44px !important;
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 11dvh, 145px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-leaderboard article {
+    padding-top: 6px !important;
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 24dvh !important;
+    max-height: 24dvh !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 4px !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"] {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-mode="HYBRID"]:not([data-phase="FINISHED"])
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+  .qa-live[data-mode="HYBRID"]:not([data-phase="FINISHED"])
+  .qa-round {
+    gap: clamp(8px, 1.2dvh, 16px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(150px, 15dvh, 200px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-buzzer-label {
+    white-space: nowrap;
+    font-size: 20px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"]
+  .qa-leaderboard article {
+    zoom: 0.6 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 35dvh !important;
+    max-height: 35dvh !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 40dvh !important;
+    max-height: 40dvh !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    flex: 1 0 auto !important;
+    justify-content: space-evenly !important;
+    gap: 12px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.65 !important;
+  }
+
+}
+
+/* HYBRID — TABLET PORTRAIT IMMERSIVE FINAL */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    z-index: -10 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    display: grid !important;
+    grid-template-columns: 24% minmax(0, 1fr) 26%;
+    grid-template-rows: 1fr;
+    max-width: 100% !important;
+    flex: 1;
+    align-items: center;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-result {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-leaderboard > div {
+    grid-template-columns: 1fr;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    z-index: 0 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-game-panel {
+    position: relative;
+    z-index: 10;
+    background: transparent !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-live-header {
+    z-index: 20;
+  }
+}
+
+/* SOLO BATTLE — TABLET PORTRAIT IMMERSIVE FINAL */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    z-index: -10 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    display: grid !important;
+    grid-template-columns: 24% minmax(0, 1fr) 26%;
+    grid-template-rows: 1fr;
+    max-width: 100% !important;
+    flex: 1;
+    align-items: center;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-result {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-leaderboard > div {
+    grid-template-columns: 1fr;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-final-actions {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    z-index: 0 !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-game-panel {
+    position: relative;
+    z-index: 10;
+    background: transparent !important;
+  }
+
+  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live-header {
+    z-index: 20;
+  }
+}
+
+/* HYBRID — 4K RESPONSIVE COMPLETE */
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: clamp(12px, 1vw, 36px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: clamp(64px, 7dvh, 150px) !important;
+    font-size: clamp(20px, 1.3vw, 48px) !important;
+    padding: 12px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xl {
+    font-size: clamp(24px, 1.5vw, 56px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xs {
+    font-size: clamp(14px, 0.9vw, 32px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"]
+  .qa-final-actions button svg {
+    width: clamp(24px, 1.5vw, 56px);
+    height: clamp(24px, 1.5vw, 56px);
+    flex-shrink: 0;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions {
+    width: 18vw !important;
+    max-width: 18vw !important;
+    padding: 16px !important;
+    justify-self: end;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button {
+    min-height: 8dvh !important;
+    font-size: clamp(24px, 1.5vw, 58px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button .text-xl {
+    font-size: clamp(30px, 1.8vw, 70px) !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button .text-xs {
+    font-size: clamp(16px, 1vw, 38px) !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 24vw !important;
+    inline-size: 24vw !important;
+    zoom: 1 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    width: 500px !important;
+    inline-size: 500px !important;
+    max-inline-size: 100% !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring > button {
+    width: 78% !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 42px !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-immersive="true"][data-large-studio="true"][data-phase="BUZZ_OPEN"] {
+    --live-sidebar: 24vw !important;
+    --live-score-width: 15vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-game-panel {
+    zoom: 1 !important;
+    width: 24vw !important;
+    inline-size: 24vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(240px, 10vw, 380px) !important;
+    max-inline-size: 100%;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    inline-size: 60px;
+    block-size: 60px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 30px !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    width: 500px !important;
+    inline-size: 500px !important;
+    max-inline-size: 100% !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring > button {
+    width: 78% !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 42px !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+    zoom: 1 !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid button {
+    min-block-size: 110px;
+    padding: 20px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 110px;
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    font-size: 32px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    width: 15vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 18px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 140px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 48px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+    min-block-size: 170px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    gap: 18px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid > button {
+    min-block-size: 110px !important;
+    padding: 16px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 24px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    font-size: 32px !important;
+    line-height: 1.4;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 56px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard {
+    width: 15vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+    min-block-size: 170px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+  .qa-live[data-mode="HYBRID"][data-phase="ROUND_RESULT"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+
+}
+
+/* LOCAL — MOBILE PLAYER RESPONSIVE COMPLETE */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-round-status {
+    order: 0;
+    padding: 4px 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-question-content {
+    padding-block: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4;
+    padding: 4px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px) !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-accepted-buzzer,
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-ready-buzzer,
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-active-player {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round {
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-live-header {
+    padding-block: 4px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 44px;
+    padding: 8px !important;
+    font-size: 15px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    padding: 4px !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-answer {
+    min-block-size: 44px;
+    padding: 6px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-answer-text {
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  :is(.qa-active-player, .qa-ready-buzzer, .qa-accepted-buzzer) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 20px !important;
+    line-height: 1.2;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 24px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 3px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-status {
+    padding: 3px 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-game-panel {
+    gap: 4px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div {
+    margin-top: 4px !important;
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div > div {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 6px 8px !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result h1 {
+    font-size: 20px !important;
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result h2 {
+    font-size: 22px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px !important;
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.4 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    max-height: 25dvh !important;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    height: 20dvh !important;
+    max-height: 20dvh !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 3px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions > button {
+    margin-top: 4px !important;
+    min-height: 44px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    padding-top: 4px !important;
+    zoom: 0.35 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+}
+
+/* LOCAL — MOBILE PLAYER SINGLE SCREEN */
+@media (max-width: 639px) {
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] {
+    --qa-gap: 3px !important;
+    --qa-padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-live-header {
+    padding-block: 3px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-game-panel {
+    gap: 3px !important;
+    padding-block: 3px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-round {
+    gap: 3px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-leaderboard {
+    padding: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-leaderboard > div {
+    margin-top: 3px !important;
+    gap: 3px !important;
+  }
+}
+
+/* LOCAL — TABLET PLAYER RESPONSIVE COMPLETE */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] {
+    --qa-gap: clamp(4px, 0.8dvh, 10px);
+    --qa-padding: clamp(8px, 1.2vw, 16px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] .qa-live-header {
+    padding-block: 6px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] .qa-round {
+    gap: var(--qa-gap);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] .qa-question-content {
+    padding: clamp(8px, 1.2dvh, 16px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] .qa-answer {
+    min-block-size: clamp(48px, 5.5dvh, 64px);
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 13dvh, 170px) !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="ANSWERING"]
+  :is(.qa-accepted-buzzer, .qa-ready-buzzer, .qa-active-player) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] .qa-leaderboard {
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] .qa-round-result {
+    padding: clamp(8px, 1.4dvh, 16px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 28dvh !important;
+    max-height: 28dvh !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 10px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px;
+    padding: 8px;
+  }
+
+
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-answer-grid {
+    gap: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-answer {
+    min-block-size: 44px !important;
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 11dvh, 145px) !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-leaderboard article {
+    padding-top: 6px !important;
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 24dvh !important;
+    max-height: 24dvh !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 4px !important;
+  }
+
+
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+
+
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"] {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:not([data-phase="FINISHED"])
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]:not([data-phase="FINISHED"])
+  .qa-round {
+    gap: clamp(8px, 1.2dvh, 16px) !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(150px, 15dvh, 200px) !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-buzzer-label {
+    white-space: nowrap;
+    font-size: 20px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"]
+  .qa-leaderboard article {
+    zoom: 0.6 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 35dvh !important;
+    max-height: 35dvh !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 40dvh !important;
+    max-height: 40dvh !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    flex: 1 0 auto !important;
+    justify-content: space-evenly !important;
+    gap: 12px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.65 !important;
+  }
+
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    z-index: -10 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    display: grid !important;
+    grid-template-columns: 24% minmax(0, 1fr) 26%;
+    grid-template-rows: 1fr;
+    max-width: 100% !important;
+    flex: 1;
+    align-items: center;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard > div {
+    grid-template-columns: 1fr;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    z-index: 0 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-game-panel {
+    position: relative;
+    z-index: 10;
+    background: transparent !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-live-header {
+    z-index: 20;
+  }
+}
+
+/* LOCAL — DESKTOP BROADCAST */
+@media (min-width: 1100px) and (max-width: 1919px) {
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  :is(.qa-question-slot, .qa-answer-slot) {
+    display: none !important;
+  }
+}
+
+/* LOCAL — RESPONSIVE BROADCAST EVENTS */
+@media (min-width: 1100px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  :is(.qa-active-player, .qa-round-result) {
+    display: block !important;
+    position: fixed !important;
+    top: 12dvh;
+    left: 1vw;
+    right: auto;
+    width: 18vw !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 1vw !important;
+    z-index: 20;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-active-name {
+    font-size: clamp(24px, 2.5vw, 100px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-active-player p:not(.qa-active-name) {
+    font-size: clamp(13px, 1vw, 40px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-round-result h2 {
+    color: #4ade80;
+    font-size: clamp(22px, 2vw, 80px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-round-result p {
+    font-size: clamp(14px, 1.1vw, 44px);
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-round-result p.text-amber-300 {
+    font-size: clamp(30px, 3vw, 120px);
+  }
+}
+
+/* LOCAL — BROADCAST SIDE PANEL SPACING */
+@media (min-width: 1100px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  :is(
+    .qa-active-player,
+    .qa-round-result
+  ) {
+    width: 18vw !important;
+    max-width: 18vw !important;
+    left: 0.8vw !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  :is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"],
+    [data-phase="ROUND_RESULT"]
+  ) {
+    --live-sidebar: 18vw !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]:not([data-phase="FINISHED"])
+  .qa-game-panel {
+    width: 18vw !important;
+    inline-size: 18vw !important;
+    padding-inline: 0.8vw !important;
+  }
+}
+
+/* LOCAL — TABLET LANDSCAPE BROADCAST SPACING */
+@media (min-width: 1100px) and (max-width: 1366px)
+  and (orientation: landscape) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  :is(.qa-active-player, .qa-round-result) {
+    width: 11vw !important;
+    max-width: 11vw !important;
+    left: 0.5vw !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]:not([data-phase="FINISHED"])
+  .qa-game-panel {
+    width: 11vw !important;
+    inline-size: 11vw !important;
+    padding-inline: 0.5vw !important;
+  }
+}
+
+/* LOCAL — TABLET PORTRAIT BROADCAST FINAL */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    z-index: -10 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    display: grid !important;
+    grid-template-columns: 24% minmax(0, 1fr) 26%;
+    grid-template-rows: 1fr;
+    max-width: 100% !important;
+    flex: 1;
+    align-items: center;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-result {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-leaderboard > div {
+    grid-template-columns: 1fr;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    z-index: 0 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-game-panel {
+    position: relative;
+    z-index: 10;
+    background: transparent !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live-header {
+    z-index: 20;
+  }
+}
+
+/* LOCAL — TV BROADCAST */
+@media (min-width: 1920px) {
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-immersive="true"]
+  :is(.qa-question-slot, .qa-answer-slot) {
+    display: none !important;
+  }
+}
+
+/* LOCAL — FULL HD BROADCAST FINAL */
+@media (min-width: 1920px) and (max-width: 2559px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions {
+    width: 18vw !important;
+    max-width: 18vw !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 8dvh !important;
+    font-size: 24px !important;
+    padding: 14px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button span.block.text-xl {
+    font-size: 32px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button span.block.text-xs {
+    font-size: 18px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.85 !important;
+  }
+}
+
+/* LOCAL — FULL HD FINAL ACTIONS ALIGNMENT */
+@media (min-width: 1920px) and (max-width: 2559px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions {
+    width: 15vw !important;
+    max-width: 15vw !important;
+    min-width: 0 !important;
+    justify-self: end !important;
+    margin-right: 1.5vw !important;
+    box-sizing: border-box;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    width: 100% !important;
+    min-width: 0 !important;
+    white-space: normal !important;
+  }
+}
+
+/* LOCAL — 4K BROADCAST COMPLETE */
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live-header {
+    zoom: 2;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-round-status {
+    zoom: 2;
+    padding: 16px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  :is(.qa-active-player, .qa-round-result) {
+    width: 15vw !important;
+    max-width: 15vw !important;
+    padding: 32px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-active-name {
+    font-size: 64px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-round-result h2 {
+    font-size: 56px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-round-result p {
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 80px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 1.7 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions {
+    width: 15vw !important;
+    max-width: 15vw !important;
+    min-width: 0 !important;
+    justify-self: end !important;
+    margin-right: 1.5vw !important;
+    box-sizing: border-box;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 8dvh !important;
+    font-size: 46px !important;
+    padding: 28px !important;
+    white-space: normal !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button span.block.text-xl {
+    font-size: 64px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button span.block.text-xs {
+    font-size: 36px !important;
+  }
+}
+
+/* ONLINE — RESPONSIVE SINGLE SCREEN LOBBY */
+
+.qa-lobby[data-mode="ONLINE"] {
+  --lobby-gap: clamp(5px, 1dvh, 24px);
+  --lobby-padding: clamp(6px, 1.2dvh, 28px);
+}
+
+.qa-lobby[data-mode="ONLINE"] > header {
+  padding-block: 0.8dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] > section {
+  padding-block: 0.6dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-intro {
+  margin-bottom: 1.5dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-intro > div {
+  margin-bottom: 0.8dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-intro h1 {
+  font-size: clamp(22px, 4.5dvh, 96px);
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-intro p {
+  margin-top: 0.5dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-layout,
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-players {
+  gap: var(--lobby-gap) !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lobby-gap);
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-content > * {
+  margin-block: 0 !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-content > div,
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-invite > div {
+  padding: var(--lobby-padding) !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-player,
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-empty {
+  min-height: 0 !important;
+  padding: var(--lobby-padding) !important;
+  gap: 0.5dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-player > div:first-child {
+  width: clamp(30px, 6dvh, 130px) !important;
+  height: clamp(30px, 6dvh, 130px) !important;
+  margin-bottom: 0.5dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-player > div {
+  margin-top: 0.4dvh !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-invite img {
+  width: clamp(90px, 20dvh, 420px) !important;
+}
+
+.qa-lobby[data-mode="ONLINE"] .qa-lobby-settings > div {
+  padding: var(--lobby-padding) !important;
+}
+
+@media (min-width: 640px) {
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-players {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-intro h1 {
+    font-size: 24px !important;
+  }
+
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-intro p {
+    font-size: 12px;
+  }
+
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-invite > div {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 4px;
+  }
+
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-invite img {
+    width: clamp(65px, 11dvh, 100px) !important;
+  }
+
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-player,
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-empty {
+    padding: 5px !important;
+    font-size: 12px;
+  }
+
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-players {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .qa-lobby[data-mode="ONLINE"] .qa-lobby-settings > div {
+    padding: 5px !important;
+  }
+}
+
+/* ONLINE — PLAYER CONTROLLER RESPONSIVE COMPLETE */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-round-status {
+    order: 0;
+    padding: 4px 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-question-content {
+    padding-block: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4;
+    padding: 4px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px);
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(96px, 12dvh, 115px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-round {
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 48px;
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-accepted-buzzer,
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-ready-buzzer,
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-active-player {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    padding: 6px 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round {
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-live-header {
+    padding-block: 4px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:is(
+    [data-phase="BUZZ_OPEN"],
+    [data-phase="ANSWERING"]
+  ) .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 44px;
+    padding: 8px !important;
+    font-size: 15px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    padding: 4px !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-answer {
+    min-block-size: 44px;
+    padding: 6px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-answer-text {
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  :is(.qa-active-player, .qa-ready-buzzer, .qa-accepted-buzzer) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 20px !important;
+    line-height: 1.2;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 24px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard article {
+    zoom: 0.45 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"] {
+    --qa-gap: 3px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-status {
+    padding: 3px 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-game-panel {
+    gap: 4px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div {
+    margin-top: 4px !important;
+    gap: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard > div > div {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 6px 8px !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result h1 {
+    font-size: 20px !important;
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result h2 {
+    font-size: 22px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px !important;
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.4 !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 25dvh !important;
+    min-height: 0 !important;
+    max-height: 25dvh !important;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    height: 20dvh !important;
+    max-height: 20dvh !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 3px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions > button {
+    margin-top: 4px !important;
+    min-height: 44px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    padding-top: 4px !important;
+    zoom: 0.35 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+}
+
+@media (max-width: 639px) {
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] {
+    --qa-gap: 3px !important;
+    --qa-padding: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-live-header {
+    padding-block: 3px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-game-panel {
+    gap: 3px !important;
+    padding-block: 3px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-round {
+    gap: 3px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-leaderboard {
+    padding: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-leaderboard > div {
+    margin-top: 3px !important;
+    gap: 3px !important;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] {
+    --qa-gap: clamp(4px, 0.8dvh, 10px);
+    --qa-padding: clamp(8px, 1.2vw, 16px);
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] .qa-live-header {
+    padding-block: 6px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] .qa-round {
+    gap: var(--qa-gap);
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] .qa-question-content {
+    padding: clamp(8px, 1.2dvh, 16px);
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] .qa-answer {
+    min-block-size: clamp(48px, 5.5dvh, 64px);
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 13dvh, 170px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="ANSWERING"]
+  :is(.qa-accepted-buzzer, .qa-ready-buzzer, .qa-active-player) {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] .qa-leaderboard {
+    padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] .qa-round-result {
+    padding: clamp(8px, 1.4dvh, 16px);
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 28dvh !important;
+    max-height: 28dvh !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 10px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px;
+    padding: 8px;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] {
+    --qa-gap: 4px;
+    --qa-padding: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-live-header {
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-game-panel {
+    gap: 5px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-round {
+    gap: 5px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-round-status {
+    padding: 4px 8px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-question-content {
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-answer-grid {
+    gap: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-answer {
+    min-block-size: 44px !important;
+    padding-block: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(100px, 11dvh, 145px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-leaderboard article {
+    padding-top: 6px !important;
+    zoom: 0.45 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-round-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-round-result p {
+    margin-top: 4px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 24dvh !important;
+    max-height: 24dvh !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result :is(h1, h2, p, div) {
+    margin-top: 4px !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-slot {
+    display: block !important;
+    order: 3 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-answer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-question-slot {
+    order: 2 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-ready-buzzer {
+    order: 4 !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"] {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:not([data-phase="FINISHED"])
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]:not([data-phase="FINISHED"])
+  .qa-round {
+    gap: clamp(8px, 1.2dvh, 16px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(150px, 15dvh, 200px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-buzzer-label {
+    white-space: nowrap;
+    font-size: 20px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"]
+  .qa-leaderboard article {
+    zoom: 0.6 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 35dvh !important;
+    max-height: 35dvh !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-game-panel {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 40dvh !important;
+    max-height: 40dvh !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    flex: 1 0 auto !important;
+    justify-content: space-evenly !important;
+    gap: 12px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.65 !important;
+  }
+
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    z-index: -10 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-game-panel {
+    display: grid !important;
+    grid-template-columns: 24% minmax(0, 1fr) 26%;
+    grid-template-rows: 1fr;
+    max-width: 100% !important;
+    flex: 1;
+    align-items: center;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-result {
+    display: none !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-leaderboard > div {
+    grid-template-columns: 1fr;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-final-actions {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-studio-background {
+    z-index: 0 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-game-panel {
+    position: relative;
+    z-index: 10;
+    background: transparent !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-broadcast="false"][data-phase="FINISHED"]
+  .qa-live-header {
+    z-index: 20;
+  }
+}
+
+/* ONLINE — TV RESPONSIVE COMPLETE */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: clamp(12px, 1vw, 36px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: clamp(64px, 7dvh, 150px) !important;
+    font-size: clamp(20px, 1.3vw, 48px) !important;
+    padding: 12px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xl {
+    font-size: clamp(24px, 1.5vw, 56px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button .text-xs {
+    font-size: clamp(14px, 0.9vw, 32px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button svg {
+    width: clamp(24px, 1.5vw, 56px);
+    height: clamp(24px, 1.5vw, 56px);
+    flex-shrink: 0;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions {
+    width: 18vw !important;
+    max-width: 18vw !important;
+    padding: 16px !important;
+    justify-self: end;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button {
+    min-height: 8dvh !important;
+    font-size: clamp(24px, 1.5vw, 58px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button .text-xl {
+    font-size: clamp(30px, 1.8vw, 70px) !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-final-actions button .text-xs {
+    font-size: clamp(16px, 1vw, 38px) !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 24vw !important;
+    inline-size: 24vw !important;
+    zoom: 1 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    width: 500px !important;
+    inline-size: 500px !important;
+    max-inline-size: 100% !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring > button {
+    width: 78% !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 42px !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-immersive="true"][data-large-studio="true"][data-phase="BUZZ_OPEN"] {
+    --live-sidebar: 24vw !important;
+    --live-score-width: 15vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-game-panel {
+    zoom: 1 !important;
+    width: 24vw !important;
+    inline-size: 24vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    inline-size: clamp(240px, 10vw, 380px) !important;
+    max-inline-size: 100%;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    inline-size: 60px;
+    block-size: 60px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 30px !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring {
+    width: 500px !important;
+    inline-size: 500px !important;
+    max-inline-size: 100% !important;
+    flex-shrink: 0;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-ring > button {
+    width: 78% !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-icon {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
+  .qa-ready-buzzer .qa-buzzer-label {
+    font-size: 42px !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+    zoom: 1 !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid button {
+    min-block-size: 110px;
+    padding: 20px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 110px;
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-your-turn {
+    font-size: 32px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    width: 15vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 18px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer {
+    min-block-size: 140px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-text {
+    font-size: 48px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+    min-block-size: 170px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ANSWERING"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    gap: 18px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid > button {
+    min-block-size: 110px !important;
+    padding: 16px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-answer-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-round-result {
+    padding: 24px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-round-result h2 {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-round-result p {
+    font-size: 32px !important;
+    line-height: 1.4;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-round-result p.text-amber-300 {
+    font-size: 56px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard {
+    width: 15vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-leaderboard article {
+    zoom: 1.2 !important;
+  }
+
+
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-game-panel {
+    width: 25vw !important;
+    inline-size: 25vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-question-text {
+    font-size: 48px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid {
+    gap: 24px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid > button {
+    min-height: 170px !important;
+    min-block-size: 170px !important;
+    padding: 20px !important;
+    gap: 24px;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-answer-grid .qa-answer-text {
+    font-size: 56px !important;
+    line-height: 1.25;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-answer-letter {
+    width: 76px !important;
+    height: 76px !important;
+    font-size: 38px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="ROUND_RESULT"]
+  .qa-confirm {
+    min-height: 140px !important;
+    font-size: 46px !important;
+  }
+
+}
+
+/* ONLINE — FULL HD FINAL PODIUM */
+
+@media (min-width: 1920px) and (max-width: 2559px) {
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions {
+    width: 18vw !important;
+    max-width: 18vw !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 8dvh !important;
+    font-size: 24px !important;
+    padding: 14px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button span.block.text-xl {
+    font-size: 32px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button span.block.text-xs {
+    font-size: 18px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 0.85 !important;
+  }
+}
+
+@media (min-width: 1920px) and (max-width: 2559px) {
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions {
+    width: 15vw !important;
+    max-width: 15vw !important;
+    min-width: 0 !important;
+    justify-self: end !important;
+    margin-right: 1.5vw !important;
+    box-sizing: border-box;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    width: 100% !important;
+    min-width: 0 !important;
+    white-space: normal !important;
+  }
+}
+
+/* ONLINE — 4K FINAL LEADERBOARD */
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-leaderboard {
+    width: 15vw !important;
+    inline-size: 15vw !important;
+    max-width: 15vw !important;
+    padding: 24px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-leaderboard h2 {
+    font-size: 36px !important;
+  }
+
+  .qa-live[data-mode="ONLINE"][data-phase="FINISHED"]
+  .qa-leaderboard article {
+    zoom: 1.7 !important;
+  }
+}

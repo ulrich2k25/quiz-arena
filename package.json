@@ -26,5 +26,8 @@
   },
   "overrides": {
     "effect": "3.22.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
   }
 }

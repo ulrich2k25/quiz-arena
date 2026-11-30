@@ -66,6 +66,15 @@ export function StudioPlayerDesks({
             ? '#64748B'
             : player.color;
 
+        const deskColor =
+          player.isConnected === false || !isFinalist
+            ? color
+            : player.avatarState === 'CELEBRATING'
+              ? '#22C55E'
+              : player.avatarState === 'DISAPPOINTED' && isCurrentPlayer
+                ? '#EF4444'
+                : color;
+
         const hideAvatar =
           firstPerson && isCurrentPlayer;
 
@@ -75,7 +84,7 @@ export function StudioPlayerDesks({
             <PlayerDesk
               nickname={player.nickname}
               score={player.score}
-              color={color}
+              color={deskColor}
               position={slot.deskPosition}
               rotation={slot.rotation}
               isActive={isActive}

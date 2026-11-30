@@ -31,6 +31,84 @@ class ArenaAudioEngine {
     gain: GainNode;
   }[] = [];
 
+  private backgroundAudio: {
+    source: AudioBufferSourceNode;
+    gain: GainNode;
+  } | null = null;
+
+  startBackgroundAmbience(): void {
+    if (
+      !this.context ||
+      !this.masterGain ||
+      this.context.state !== 'running' ||
+      this.muted ||
+      this.backgroundAudio
+    ) return;
+
+    const ctx = this.context;
+    const duration = 16;
+    const rate = ctx.sampleRate;
+    const buffer = ctx.createBuffer(1, rate * duration, rate);
+    const data = buffer.getChannelData(0);
+
+    for (let i = 0; i < data.length; i++) {
+      const t = i / rate;
+
+      const pulse = Math.pow(
+        (1 + Math.cos(2 * Math.PI * 0.75 * t)) / 2,
+        2,
+      );
+
+      const movement =
+        0.75 + 0.25 * Math.sin(2 * Math.PI * 0.125 * t);
+
+      const bass = Math.sin(2 * Math.PI * 130.8125 * t);
+      const harmony = Math.sin(2 * Math.PI * 196 * t);
+      const texture = Math.sin(2 * Math.PI * 261.625 * t);
+
+      data[i] = movement * (
+        bass * (0.08 + 0.12 * pulse) +
+        harmony * 0.06 +
+        texture * 0.025
+      );
+    }
+
+    const source = ctx.createBufferSource();
+    const gain = ctx.createGain();
+
+    source.buffer = buffer;
+    source.loop = true;
+
+    gain.gain.setValueAtTime(0, ctx.currentTime);
+    gain.gain.linearRampToValueAtTime(
+      0.18, ctx.currentTime + 1.2,
+    );
+
+    source.connect(gain);
+    gain.connect(this.masterGain);
+    source.start();
+
+    this.backgroundAudio = { source, gain };
+  }
+
+  stopBackgroundAmbience(): void {
+    if (!this.context || !this.backgroundAudio) return;
+
+    const { source, gain } = this.backgroundAudio;
+    const now = this.context.currentTime;
+
+    gain.gain.cancelScheduledValues(now);
+    gain.gain.setTargetAtTime(0, now, 0.08);
+
+    source.onended = () => {
+      source.disconnect();
+      gain.disconnect();
+    };
+
+    source.stop(now + 0.5);
+    this.backgroundAudio = null;
+  }
+
   async initialize(): Promise<boolean> {
     if (typeof window === 'undefined') {
       return false;
@@ -367,6 +445,7 @@ class ArenaAudioEngine {
   }
 
   async dispose(): Promise<void> {
+    this.stopBackgroundAmbience();
     this.stopSuspense();
 
     if (

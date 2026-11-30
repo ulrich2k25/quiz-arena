@@ -60,6 +60,8 @@ const contentSecurityPolicy = [
 ].join('; ');
 
 const nextConfig: NextConfig = {
+  allowedDevOrigins: ['192.168.178.50'],
+
   poweredByHeader: false,
 
   async headers() {

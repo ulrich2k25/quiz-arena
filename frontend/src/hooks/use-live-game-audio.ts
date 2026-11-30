@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { arenaAudio } from '@/lib/audio/arena-audio-engine';
 
 import {
   arenaAudioDirector,
@@ -54,6 +55,25 @@ export function useLiveGameAudio({
     arenaAudioDirector.setLanguage(language);
     arenaAudioDirector.setEnabled(audible);
   }, [language, audible]);
+
+  const finished = game.phase === 'FINISHED';
+
+  useEffect(() => {
+    if (finished) {
+      arenaAudio.stopBackgroundAmbience();
+      return;
+    }
+
+    if (audible) {
+      arenaAudio.startBackgroundAmbience();
+    } else if (
+      sessionStorage.getItem('quiz-arena:global-audio') !== 'enabled'
+      || game.isPaused
+      || !connected
+    ) {
+      arenaAudio.stopBackgroundAmbience();
+    }
+  }, [audible, finished, connected, game.isPaused]);
 
   useEffect(() => {
     const before = previous.current;
