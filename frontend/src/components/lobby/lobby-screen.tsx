@@ -176,8 +176,15 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
     }
   })();
 
+  const canStartParticipant =
+    session?.role === 'HOST' ||
+    (
+      session?.role === 'PLAYER' &&
+      lobby?.mode === 'LOCAL'
+    );
+
   const canStart =
-    isHost &&
+    canStartParticipant &&
     connected &&
     enoughPlayers &&
     (!playerSession || playerConnection.connected) &&
@@ -649,7 +656,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
                   </div>
                 )}
 
-                {isHost ? (
+                {canStartParticipant ? (
                   <div className="space-y-3">
 
                     <button

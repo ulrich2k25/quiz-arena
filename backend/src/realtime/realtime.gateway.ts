@@ -384,14 +384,33 @@ export class RealtimeGateway
   ) {
     const participant = client.data.participant;
 
-    if (!participant || participant.role !== 'HOST') {
+    if (
+      !participant ||
+      (
+        participant.role !== 'HOST' &&
+        participant.role !== 'PLAYER'
+      )
+    ) {
       return {
         success: false,
-        error: 'HOST_PERMISSION_REQUIRED',
+        error: 'PARTICIPANT_PERMISSION_REQUIRED',
       };
     }
 
     try {
+      if (participant.role === 'PLAYER') {
+        const lobby = await this.realtimeService.getLobbyState(
+          participant.roomId,
+        );
+
+        if (!lobby || lobby.mode !== 'LOCAL') {
+          return {
+            success: false,
+            error: 'HOST_PERMISSION_REQUIRED',
+          };
+        }
+      }
+
       const state = await this.gameEngine.start(
         participant.roomId,
       );
