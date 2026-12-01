@@ -265,6 +265,7 @@ export function ArenaScene({
         />
 
         <StudioMainScreen
+          onlineWideScreen={cameraMode === 'ONLINE_DESKTOP'}
           question={question}
           correctOptionId={correctOptionId}
           title={title}

@@ -12,6 +12,7 @@ import type {
 } from '@/lib/types';
 
 interface StudioMainScreenProps {
+  onlineWideScreen?: boolean;
   question?: PublicGameQuestion | null;
   correctOptionId?: string | null;
   title?: string;
@@ -20,6 +21,7 @@ interface StudioMainScreenProps {
 }
 
 export function StudioMainScreen({
+  onlineWideScreen = false,
   question,
   correctOptionId,
   title = 'QUIZ ARENA',
@@ -30,10 +32,16 @@ export function StudioMainScreen({
   const height = useThree(state => state.size.height);
 
   const isTV = width >= 1920 && height >= 1000;
-  const screenScale = isTV ? 1.55 : 1.25;
+  const adjustOnline =
+    onlineWideScreen && width >= 2560 && height >= 1440;
+
+  const screenScale = (isTV ? 1.55 : 1.25) *
+    (adjustOnline ? 0.95 : 1);
+
+  const screenX = adjustOnline ? -0.5 : 0;
 
   return (
-    <group position={[0, 5.6, width >= 1370 ? -10 : -11.5]} scale={width >= 1370
+    <group position={[screenX, 5.6, width >= 1370 ? -10 : -11.5]} scale={width >= 1370
       ? [screenScale * 1.20, screenScale * 1.15, screenScale]
       : screenScale}>
 

@@ -6610,15 +6610,15 @@ and (orientation: portrait) {
 
   .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
   .qa-game-panel {
-    width: 24vw !important;
-    inline-size: 24vw !important;
+    width: 22vw !important;
+    inline-size: 22vw !important;
     zoom: 1 !important;
   }
 
   .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard {
-    width: 15vw !important;
-    inline-size: 15vw !important;
+    width: 13vw !important;
+    inline-size: 13vw !important;
   }
 
   .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
@@ -6657,21 +6657,21 @@ and (orientation: portrait) {
 
 
   .qa-live[data-mode="ONLINE"][data-immersive="true"][data-large-studio="true"][data-phase="BUZZ_OPEN"] {
-    --live-sidebar: 24vw !important;
-    --live-score-width: 15vw !important;
+    --live-sidebar: 22vw !important;
+    --live-score-width: 13vw !important;
   }
 
   .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
   .qa-game-panel {
     zoom: 1 !important;
-    width: 24vw !important;
-    inline-size: 24vw !important;
+    width: 22vw !important;
+    inline-size: 22vw !important;
   }
 
   .qa-live[data-mode="ONLINE"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard {
-    width: 15vw !important;
-    inline-size: 15vw !important;
+    width: 13vw !important;
+    inline-size: 13vw !important;
   }
 
 
@@ -7771,4 +7771,53 @@ main:has(> header button[aria-expanded="true"]) {
   .qa-create form .space-y-6 > * {
     margin-block: 0 !important;
   }
+}
+
+
+/* QUIZ ARENA — 4K SINGLE SCREEN LAYOUT */
+
+@media (min-width: 2560px) and (min-height: 1440px) {
+
+  .qa-live[data-mode][data-phase] .qa-game-panel {
+    gap: 12px !important;
+    padding-block: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-round {
+    gap: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-question-content {
+    padding-block: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-answer-grid {
+    gap: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-answer-grid > button {
+    min-height: 120px !important;
+    min-block-size: 120px !important;
+    padding-block: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-confirm {
+    min-height: 100px !important;
+    min-block-size: 100px !important;
+    padding-block: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-round-result {
+    padding-block: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-final-result {
+    padding-block: 12px !important;
+  }
+
+  .qa-live[data-mode][data-phase] .qa-final-actions {
+    padding-block: 12px !important;
+    gap: 10px !important;
+  }
+
 }
