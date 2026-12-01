@@ -15,6 +15,43 @@ class ArenaVoiceEngine {
   private activeUtterance:
     SpeechSynthesisUtterance | null = null;
 
+  private iPhoneVoiceUnlocked = false;
+  private iPhoneUnlockUtterance: SpeechSynthesisUtterance | null = null;
+
+  unlockIPhoneVoice(): void {
+    if (
+      !this.isSupported() ||
+      !/iPhone/i.test(navigator.userAgent) ||
+      this.iPhoneVoiceUnlocked ||
+      this.iPhoneUnlockUtterance
+    ) return;
+
+    const synthesis = window.speechSynthesis;
+    const utterance = new SpeechSynthesisUtterance(' ');
+
+    utterance.volume = 0;
+    this.iPhoneUnlockUtterance = utterance;
+
+    utterance.onstart = () => {
+      this.iPhoneVoiceUnlocked = true;
+    };
+
+    utterance.onend = () => {
+      this.iPhoneUnlockUtterance = null;
+    };
+
+    utterance.onerror = () => {
+      this.iPhoneVoiceUnlocked = false;
+      this.iPhoneUnlockUtterance = null;
+    };
+
+    try {
+      synthesis.speak(utterance);
+    } catch {
+      this.iPhoneUnlockUtterance = null;
+    }
+  }
+
   initialize(): void {
     if (!this.isSupported()) return;
 

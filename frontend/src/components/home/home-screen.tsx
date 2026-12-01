@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { arenaVoice } from '@/lib/audio/arena-voice-engine';
 
 import {
   arenaAudioDirector,
@@ -35,6 +36,12 @@ export function HomeScreen() {
     if (sessionStorage.getItem('quiz-arena:global-audio') === null) {
       setAudioDestination(destination);
     } else {
+      if (
+        sessionStorage.getItem('quiz-arena:global-audio') === 'enabled'
+      ) {
+        arenaVoice.unlockIPhoneVoice();
+      }
+
       router.push(destination);
     }
   }
@@ -42,6 +49,10 @@ export function HomeScreen() {
   async function chooseAudio(enabled: boolean) {
     const destination = audioDestination;
     setAudioDestination(null);
+
+    if (enabled) {
+      arenaVoice.unlockIPhoneVoice();
+    }
 
     const success = enabled
       ? await arenaAudioDirector.initialize()
