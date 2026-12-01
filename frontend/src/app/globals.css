@@ -7461,3 +7461,129 @@ and (max-height: 1200px) {
     gap: 8px !important;
   }
 }
+
+/* CREATE — COMPACT DESKTOP HEIGHT */
+
+@media (min-width: 1370px) and (max-width: 1800px)
+and (max-height: 950px) {
+
+  .qa-create > section > div {
+    margin-bottom: 8px !important;
+  }
+
+  .qa-create form {
+    gap: 8px !important;
+  }
+
+  .qa-create form .space-y-6 > * + * {
+    margin-top: 6px !important;
+  }
+
+  .qa-create form fieldset:first-child button {
+    padding-block: 6px !important;
+  }
+
+  .qa-create form .border-t {
+    padding-top: 6px !important;
+  }
+}
+
+/* CREATE — DESKTOP PLAYER AND BOT LAYOUT */
+
+@media (min-width: 1370px) and (max-width: 1800px)
+and (max-height: 950px) {
+
+  .qa-create form > div:has(> #host-nickname) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+    align-items: end;
+  }
+
+  .qa-create form > div:has(> #host-nickname) > label {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .qa-create #host-nickname {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .qa-create form > div:has(> #host-nickname) > :last-child {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin-top: 0 !important;
+  }
+
+  .qa-create form > fieldset:has(button.min-h-20) > div {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 8px !important;
+  }
+}
+
+/* CREATE — COMPACT DESKTOP BOT MODES */
+
+@media (min-width: 1370px) and (max-width: 1800px)
+and (max-height: 950px) {
+
+  .qa-create form:has(button.min-h-20) {
+    gap: 6px !important;
+  }
+
+  .qa-create form:has(button.min-h-20)
+  fieldset:first-child button {
+    padding-block: 4px !important;
+    gap: 4px !important;
+  }
+
+  .qa-create form button.min-h-20 {
+    min-height: 48px !important;
+    padding: 5px !important;
+  }
+
+  .qa-create form button.min-h-20 span:last-child {
+    margin-top: 2px !important;
+  }
+
+  .qa-create form:has(button.min-h-20)
+  .space-y-6 > * + * {
+    margin-top: 4px !important;
+  }
+}
+
+/* CREATE — FINAL DESKTOP BOT SPACING */
+
+@media (min-width: 1370px) and (max-width: 1800px)
+and (max-height: 950px) {
+
+  .qa-create:has(form button.min-h-20) > header {
+    padding-block: 4px !important;
+  }
+
+  .qa-create:has(form button.min-h-20) > section {
+    padding-block: 2px !important;
+  }
+
+  .qa-create:has(form button.min-h-20) > section > div > p {
+    margin-top: 2px !important;
+  }
+
+  .qa-create form:has(button.min-h-20) {
+    padding: 8px !important;
+    gap: 4px !important;
+  }
+
+  .qa-create form:has(button.min-h-20) legend {
+    margin-bottom: 2px !important;
+  }
+
+  .qa-create form:has(button.min-h-20) > .grid {
+    row-gap: 4px !important;
+  }
+
+  .qa-create form:has(button.min-h-20) summary {
+    min-height: 44px !important;
+    padding-block: 6px !important;
+  }
+}

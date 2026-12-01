@@ -542,7 +542,18 @@ export function CreateRoomScreen() {
                 {labels.bots} — {botCount}/7
               </legend>
 
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <details className="group rounded-xl border border-white/10 bg-white/5">
+                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-2 font-semibold text-slate-200 [&::-webkit-details-marker]:hidden">
+                  <span>
+                    {botProfiles
+                      .filter(bot => selectedBots.includes(bot.id))
+                      .map(bot => bot.name)
+                      .join(', ')}
+                  </span>
+                  <ChevronDown className="shrink-0 transition-transform group-open:rotate-180" />
+                </summary>
+
+                <div className="grid grid-cols-2 gap-3 p-3 sm:grid-cols-4">
                 {botProfiles.map(bot => (
                   <button
                     key={bot.id}
@@ -565,6 +576,7 @@ export function CreateRoomScreen() {
                   </button>
                 ))}
               </div>
+            </details>
             </fieldset>
           )}
 

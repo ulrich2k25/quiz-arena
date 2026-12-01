@@ -33,7 +33,9 @@ export function StudioMainScreen({
   const screenScale = isTV ? 1.55 : 1.25;
 
   return (
-    <group position={[0, 5.6, -11.5]} scale={screenScale}>
+    <group position={[0, 5.6, width >= 1370 ? -10 : -11.5]} scale={width >= 1370
+      ? [screenScale * 1.20, screenScale * 1.15, screenScale]
+      : screenScale}>
 
       {/* Main structural support */}
 
