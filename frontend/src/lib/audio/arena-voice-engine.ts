@@ -79,6 +79,15 @@ class ArenaVoiceEngine {
   ): SpeechSynthesisVoice | null {
     const voices = this.getVoices(language);
 
+    if (language === 'en') {
+      const karen = voices.find(voice =>
+        /\bkaren\b/i.test(voice.name)
+      );
+
+      return karen ?? null;
+    }
+
+
     const preferred = voices.find(voice =>
       /premium|enhanced|natural/i.test(
         voice.name,
@@ -119,6 +128,8 @@ class ArenaVoiceEngine {
     }
 
     const voice = this.selectVoice(language);
+
+    if (language === 'en' && !voice) return false;
 
     const synthesis = window.speechSynthesis;
 

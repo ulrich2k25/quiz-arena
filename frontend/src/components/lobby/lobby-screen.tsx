@@ -33,6 +33,7 @@ import {
   clearSession,
 } from '@/lib/session';
 import { useLobby } from '@/hooks/use-lobby';
+import { useFullscreen } from '@/hooks/use-fullscreen';
 
 import type {
   GameSession,
@@ -70,8 +71,11 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
   const [initialized, setInitialized] = useState(false);
   const [origin, setOrigin] = useState('');
   const [copied, setCopied] = useState(false);
-  const [fullscreenAvailable, setFullscreenAvailable] = useState(false);
-  const [isFullscreen, setIsFullscreen] = useState(false);
+  const {
+    supported: fullscreenAvailable,
+    fullscreen: isFullscreen,
+    toggleFullscreen,
+  } = useFullscreen();
   const [confirmLeave, setConfirmLeave] = useState(false);
 
   const leaveLabels = {
@@ -95,20 +99,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
     },
   }[locale as Language];
 
-  useEffect(() => {
-    setFullscreenAvailable(Boolean(document.fullscreenEnabled));
 
-    function syncFullscreen() {
-      setIsFullscreen(Boolean(document.fullscreenElement));
-    }
-
-    syncFullscreen();
-    document.addEventListener('fullscreenchange', syncFullscreen);
-
-    return () => {
-      document.removeEventListener('fullscreenchange', syncFullscreen);
-    };
-  }, []);
 
 
   const {
@@ -248,17 +239,6 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
     }
   }
 
-  async function toggleFullscreen() {
-    try {
-      if (document.fullscreenElement) {
-        await document.exitFullscreen();
-      } else {
-        await document.documentElement.requestFullscreen?.();
-      }
-    } catch {
-      // Fullscreen may not be available on every device.
-    }
-  }
 
   function leaveRoom() {
     clearSession(code);

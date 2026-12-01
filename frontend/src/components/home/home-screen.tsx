@@ -55,9 +55,10 @@ export function HomeScreen() {
     );
 
     if (success) {
-      arenaAudio.startBackgroundAmbience();
+      void arenaAudio.startLobbyMusic();
     } else {
-      arenaAudio.stopBackgroundAmbience();
+      arenaAudio.stopLobbyMusic();
+    arenaAudio.stopBackgroundAmbience();
     }
 
     if (destination) router.push(destination);
@@ -85,7 +86,7 @@ export function HomeScreen() {
       ) return;
 
       arenaAudioDirector.setEnabled(true);
-      arenaAudio.startBackgroundAmbience();
+      void arenaAudio.startLobbyMusic();
 
       window.removeEventListener('click', resumeAudio);
       window.removeEventListener('keydown', resumeAudio);
@@ -105,6 +106,7 @@ export function HomeScreen() {
 
 
   function exitApplication() {
+    arenaAudio.stopLobbyMusic();
     arenaAudio.stopBackgroundAmbience();
     arenaAudioDirector.setEnabled(false);
     arenaAudioDirector.reset();

@@ -7688,3 +7688,87 @@ main:has(> header button[aria-expanded="true"]) {
 .qa-lobby .qa-lobby-settings {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+
+/* LOBBY — FULLSCREEN RESPONSIVE SAFETY */
+
+:fullscreen .qa-lobby {
+  width: 100%;
+  min-height: 100dvh;
+  height: auto;
+  overflow: visible;
+}
+
+:fullscreen .qa-lobby-layout {
+  width: 100%;
+  min-width: 0;
+  align-items: start;
+}
+
+:fullscreen .qa-lobby-layout > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+:fullscreen .qa-lobby-invite .bg-white {
+  width: fit-content;
+  max-width: 100% !important;
+}
+
+:fullscreen .qa-lobby-invite svg.h-auto {
+  display: block;
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+:fullscreen .qa-lobby-invite .font-mono {
+  font-size: clamp(16px, 9cqw, 80px) !important;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1024px) {
+  :fullscreen .qa-lobby-layout:has(> .qa-lobby-invite) {
+    grid-template-columns: minmax(0, 30%) minmax(0, 1fr) !important;
+  }
+}
+
+/* CREATE — LARGE SCREEN COMPACT LAYOUT */
+
+@media (min-width: 1370px) {
+
+  .qa-create form > div:has(> #host-nickname) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+    align-items: end;
+  }
+
+  .qa-create form > div:has(> #host-nickname) > label {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .qa-create #host-nickname {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .qa-create form > div:has(> #host-nickname) > :last-child {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin-top: 0 !important;
+  }
+
+  .qa-create form details:has(button.min-h-20) > div {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+
+  .qa-create form .space-y-6 {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(6px, 0.8dvh, 18px);
+  }
+
+  .qa-create form .space-y-6 > * {
+    margin-block: 0 !important;
+  }
+}

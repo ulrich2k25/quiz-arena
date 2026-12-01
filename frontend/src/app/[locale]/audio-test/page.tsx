@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 
 export default function AudioTestPage() {
   const [status, setStatus] =
@@ -14,6 +14,46 @@ export default function AudioTestPage() {
 
   const audioRef =
     useRef<AudioContext | null>(null);
+
+  const [englishVoices, setEnglishVoices] =
+    useState<SpeechSynthesisVoice[]>([]);
+
+  useEffect(() => {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+
+    const refresh = () => {
+      setEnglishVoices(
+        synth.getVoices().filter(v =>
+          v.lang.toLowerCase().startsWith('en')
+        )
+      );
+    };
+
+    refresh();
+    synth.addEventListener('voiceschanged', refresh);
+
+    return () =>
+      synth.removeEventListener('voiceschanged', refresh);
+  }, []);
+
+  const previewVoice = (voice: SpeechSynthesisVoice) => {
+    window.speechSynthesis.cancel();
+
+    const utterance = new SpeechSynthesisUtterance(
+      'Welcome to Quiz Arena! Get ready for the next question. Congratulations, that is the correct answer!'
+    );
+
+    utterance.voice = voice;
+    utterance.lang = voice.lang;
+    utterance.rate = 0.95;
+    utterance.pitch = 0.95;
+    utterance.volume = 0.8;
+
+    utteranceRef.current = utterance;
+    setStatus(voice.name);
+    window.speechSynthesis.speak(utterance);
+  };
 
   const testVoice = () => {
     setStatus('Voice button clicked');
@@ -106,6 +146,24 @@ export default function AudioTestPage() {
 
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center gap-5 bg-[#070B18] p-6 text-white">
+
+      <div className="w-full max-w-xl space-y-3">
+        <h2 className="text-xl font-bold">
+          English voices: {englishVoices.length}
+        </h2>
+
+        {englishVoices.map(voice => (
+          <button
+            key={voice.voiceURI}
+            type="button"
+            onClick={() => previewVoice(voice)}
+            className="w-full rounded-xl border border-cyan-400/40 bg-cyan-400/10 p-4 text-left"
+          >
+            ▶ {voice.name} — {voice.lang}
+            {voice.localService ? ' (Local)' : ' (Remote)'}
+          </button>
+        ))}
+      </div>
 
       <h1 className="text-2xl font-black">
         QUIZ ARENA AUDIO TEST

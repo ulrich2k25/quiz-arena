@@ -274,7 +274,7 @@ class ArenaAudioDirector {
 
       case 'VICTORY':
         arenaAudio.stopSuspense();
-        this.playSound('VICTORY');
+
         this.announce('VICTORY', context);
         break;
     }

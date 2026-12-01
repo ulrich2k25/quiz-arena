@@ -56,24 +56,47 @@ export function useLiveGameAudio({
     arenaAudioDirector.setEnabled(audible);
   }, [language, audible]);
 
-  const finished = game.phase === 'FINISHED';
+  useEffect(() => {
+    if (
+      !enabled ||
+      !connected ||
+      game.isPaused ||
+      game.phase !== 'FINISHED'
+    ) {
+      arenaAudio.stopFinalMusic();
+      return;
+    }
+
+    void arenaAudio.startFinalMusic(prefix);
+
+    return () => {
+      arenaAudio.stopFinalMusic();
+    };
+
+  }, [
+    enabled,
+    connected,
+    game.isPaused,
+    game.phase,
+    prefix,
+  ]);
+
 
   useEffect(() => {
-    if (finished) {
+    if (
+      !audible ||
+      game.phase === 'FINISHED' ||
+      game.phase === 'ANSWERING' ||
+      game.phase === 'ROUND_RESULT'
+    ) {
+      arenaAudio.stopLobbyMusic();
       arenaAudio.stopBackgroundAmbience();
       return;
     }
 
-    if (audible) {
-      arenaAudio.startBackgroundAmbience();
-    } else if (
-      sessionStorage.getItem('quiz-arena:global-audio') !== 'enabled'
-      || game.isPaused
-      || !connected
-    ) {
-      arenaAudio.stopBackgroundAmbience();
-    }
-  }, [audible, finished, connected, game.isPaused]);
+    arenaAudio.startBackgroundAmbience();
+
+  }, [audible, game.phase]);
 
   useEffect(() => {
     const before = previous.current;
@@ -112,9 +135,7 @@ export function useLiveGameAudio({
         },
       );
 
-      arenaAudioDirector.handleEvent(
-        'SUSPENSE_START',
-      );
+
 
       return;
     }
@@ -266,6 +287,58 @@ export function useLiveGameAudio({
     game.phaseEndsAt,
     serverOffset,
     prefix,
+  ]);
+
+  useEffect(() => {
+    if (
+      !audible ||
+      game.phase !== 'ANSWERING' ||
+      game.phaseEndsAt === null
+    ) {
+      arenaAudio.stopSuspense();
+      return;
+    }
+
+    const deadline = game.phaseEndsAt;
+    const duration = Math.max(
+      1,
+      game.answerTimeSeconds * 1000
+    );
+
+    const tick = () => {
+      const remaining =
+        deadline - (Date.now() + serverOffset);
+
+      if (remaining <= 0) {
+        arenaAudio.stopSuspense();
+        return;
+      }
+
+      const progress = Math.max(
+        0,
+        Math.min(1, 1 - remaining / duration)
+      );
+
+      arenaAudio.updateHeartbeat(progress);
+    };
+
+    tick();
+
+    const timer = window.setInterval(tick, 100);
+
+    return () => {
+      window.clearInterval(timer);
+      arenaAudio.stopSuspense();
+    };
+
+  }, [
+    audible,
+    game.phase,
+    game.phaseEndsAt,
+    game.answerTimeSeconds,
+    game.activePlayerId,
+    game.question?.id,
+    serverOffset,
   ]);
 
   useEffect(() => {
