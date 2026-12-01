@@ -38,7 +38,11 @@ export function StudioMainScreen({
   const screenScale = (isTV ? 1.55 : 1.25) *
     (adjustOnline ? 0.95 : 1);
 
-  const screenX = adjustOnline ? -0.5 : 0;
+  const screenX = adjustOnline
+    ? -0.5
+    : onlineWideScreen && width >= 1370 && width < 1920
+      ? -0.8
+      : 0;
 
   return (
     <group position={[screenX, 5.6, width >= 1370 ? -10 : -11.5]} scale={width >= 1370
