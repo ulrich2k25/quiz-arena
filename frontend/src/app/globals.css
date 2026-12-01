@@ -7587,3 +7587,59 @@ and (max-height: 950px) {
     padding-block: 6px !important;
   }
 }
+
+/* GLOBAL — LANGUAGE MENU AND EXPANDABLE PANELS */
+
+main > header:has(button[aria-expanded]) {
+  position: relative;
+  z-index: 100 !important;
+  overflow: visible;
+}
+
+main:has(> header button[aria-expanded="true"]) {
+  overflow: visible !important;
+}
+
+.qa-create {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.qa-create > section,
+.qa-create form,
+.qa-create form fieldset,
+.qa-create form details {
+  min-width: 0;
+  max-height: none;
+  overflow: visible !important;
+}
+
+.qa-create form details[open] {
+  height: auto !important;
+}
+
+.qa-create form > * {
+  flex-shrink: 0;
+}
+
+/* CREATE — SAFE EXPANDABLE LAYOUT */
+
+.qa-create form fieldset,
+.qa-create form details,
+.qa-create form details > div {
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  overflow-wrap: anywhere;
+}
+
+.qa-create form details[open] {
+  position: relative;
+  overflow: visible;
+}
+
+.qa-create form > .grid {
+  align-items: start;
+}
