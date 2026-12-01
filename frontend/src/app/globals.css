@@ -7047,3 +7047,417 @@ and (orientation: portrait) {
     zoom: 1.7 !important;
   }
 }
+
+/* RESPONSIVE AUDIT — TABLET LANDSCAPE OPPONENT TURN */
+
+@media (min-width: 1100px) and (max-width: 1366px)
+and (orientation: landscape) {
+
+  .qa-live:is(
+    [data-mode="HYBRID"],
+    [data-mode="LOCAL"],
+    [data-mode="ONLINE"]
+  )[data-broadcast="false"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-game-panel {
+    gap: 6px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live:is(
+    [data-mode="HYBRID"],
+    [data-mode="LOCAL"],
+    [data-mode="ONLINE"]
+  )[data-broadcast="false"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-round {
+    gap: 6px !important;
+  }
+
+  .qa-live:is(
+    [data-mode="HYBRID"],
+    [data-mode="LOCAL"],
+    [data-mode="ONLINE"]
+  )[data-broadcast="false"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-answer-grid {
+    gap: 6px !important;
+  }
+}
+
+/* RESPONSIVE AUDIT — TABLET LANDSCAPE INACTIVE BUZZER */
+
+@media (min-width: 1100px) and (max-width: 1366px)
+and (orientation: landscape) {
+
+  .qa-live:is(
+    [data-mode="HYBRID"],
+    [data-mode="LOCAL"],
+    [data-mode="ONLINE"]
+  )[data-broadcast="false"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-ready-buzzer {
+    display: none !important;
+  }
+}
+
+/* RESPONSIVE AUDIT — LOCAL MOBILE BROADCAST */
+
+@media (max-width: 639px) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"] {
+    --qa-gap: 4px !important;
+    --qa-padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-game-panel {
+    gap: 4px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-leaderboard {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-leaderboard article {
+    zoom: 0.5 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-studio-background {
+    height: 18dvh !important;
+    max-height: 18dvh !important;
+    min-height: 0 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-result {
+    padding: 8px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions {
+    padding: 6px !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-final-actions button {
+    min-height: 44px !important;
+    padding: 6px !important;
+  }
+}
+
+/* RESPONSIVE AUDIT — LOCAL TABLET PORTRAIT BROADCAST */
+
+@media (min-width: 640px) and (max-width: 1366px)
+and (orientation: portrait) {
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="ANSWERING"]
+  .qa-leaderboard article {
+    zoom: 0.6 !important;
+  }
+
+  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="ANSWERING"]
+  .qa-leaderboard {
+    padding: 8px !important;
+  }
+}
+
+/* RESPONSIVE AUDIT — COMPACT LOBBIES */
+
+@media (max-width: 1366px) {
+
+  .qa-lobby {
+    --lobby-gap: 8px;
+    --lobby-padding: 10px;
+  }
+
+  .qa-lobby > header {
+    padding-block: 8px !important;
+  }
+
+  .qa-lobby > section {
+    padding-block: 6px !important;
+  }
+
+  .qa-lobby .qa-lobby-intro {
+    margin-bottom: 10px !important;
+  }
+
+  .qa-lobby .qa-lobby-intro > div {
+    margin-bottom: 6px !important;
+    padding-block: 4px !important;
+  }
+
+  .qa-lobby .qa-lobby-intro h1 {
+    font-size: clamp(24px, 4dvh, 42px) !important;
+  }
+
+  .qa-lobby .qa-lobby-intro p {
+    margin-top: 4px !important;
+  }
+
+  .qa-lobby .qa-lobby-layout,
+  .qa-lobby .qa-lobby-players,
+  .qa-lobby .qa-lobby-settings {
+    gap: 8px !important;
+  }
+
+  .qa-lobby .qa-lobby-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px !important;
+    min-width: 0;
+  }
+
+  .qa-lobby .qa-lobby-content > * {
+    margin-block: 0 !important;
+  }
+
+  .qa-lobby .qa-lobby-content > div,
+  .qa-lobby .qa-lobby-invite > div {
+    padding: 10px !important;
+  }
+
+  .qa-lobby .qa-lobby-content > div:first-child > div:first-child {
+    margin-bottom: 8px !important;
+  }
+
+  .qa-lobby .qa-lobby-player,
+  .qa-lobby .qa-lobby-empty {
+    min-height: 0 !important;
+    padding: 6px !important;
+    gap: 4px !important;
+  }
+
+  .qa-lobby .qa-lobby-player > div:first-child {
+    width: 36px !important;
+    height: 36px !important;
+    margin-bottom: 4px !important;
+  }
+
+  .qa-lobby .qa-lobby-player > div {
+    margin-top: 3px !important;
+  }
+
+  .qa-lobby .qa-lobby-invite svg.h-auto {
+    width: clamp(100px, 14dvh, 160px) !important;
+    height: auto !important;
+  }
+
+  .qa-lobby .qa-lobby-invite .font-mono {
+    margin-block: 5px !important;
+    font-size: 30px !important;
+  }
+
+  .qa-lobby .qa-lobby-invite .bg-white {
+    margin-block: 4px !important;
+    padding: 6px !important;
+  }
+
+  .qa-lobby .qa-lobby-invite button,
+  .qa-lobby .qa-lobby-content button {
+    min-height: 44px;
+    padding-block: 8px !important;
+  }
+
+  .qa-lobby .qa-lobby-settings > div {
+    padding: 8px !important;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-lobby .qa-lobby-invite > div {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 6px !important;
+  }
+
+  .qa-lobby .qa-lobby-invite .bg-white {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+  }
+
+  .qa-lobby .qa-lobby-invite button:last-child {
+    grid-column: 1 / -1;
+    margin-top: 4px !important;
+  }
+
+  .qa-lobby .qa-lobby-invite p {
+    margin-top: 0 !important;
+    font-size: 12px;
+  }
+
+  .qa-lobby .qa-lobby-players {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .qa-lobby .qa-lobby-intro p {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1366px) {
+
+  .qa-lobby .qa-lobby-players {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+
+/* RESPONSIVE AUDIT — MOBILE MULTIPLAYER LOBBY */
+
+@media (max-width: 639px) {
+
+  .qa-lobby:is(
+    [data-mode="HYBRID"],
+    [data-mode="LOCAL"],
+    [data-mode="ONLINE"]
+  ) .qa-lobby-players {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+
+  .qa-lobby .qa-lobby-player,
+  .qa-lobby .qa-lobby-empty {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .qa-lobby .qa-lobby-invite svg.h-auto {
+    width: 100px !important;
+  }
+
+  .qa-lobby .qa-lobby-settings svg {
+    margin-bottom: 4px !important;
+  }
+}
+
+/* RESPONSIVE AUDIT — FULL HD HYBRID LOBBY */
+
+@media (min-width: 1800px) and (max-width: 2559px)
+and (max-height: 1200px) {
+
+  .qa-lobby[data-mode="HYBRID"] .qa-lobby-intro {
+    margin-bottom: 12px !important;
+  }
+
+  .qa-lobby[data-mode="HYBRID"] > section {
+    padding-block: 8px !important;
+  }
+
+  .qa-lobby[data-mode="HYBRID"] .qa-lobby-empty {
+    min-height: 110px !important;
+  }
+}
+
+/* RESPONSIVE AUDIT — CREATE AND JOIN FORMS */
+
+@media (max-width: 2559px) {
+
+  .qa-create > header,
+  .qa-join > header {
+    padding-block: 10px !important;
+  }
+
+  .qa-create > section,
+  .qa-join > section {
+    padding-block: 8px !important;
+  }
+
+  .qa-create > section > a,
+  .qa-join > section > a {
+    margin-bottom: 10px !important;
+  }
+
+  .qa-create > section > div {
+    margin-bottom: 14px !important;
+  }
+
+  .qa-create h1,
+  .qa-join h1 {
+    font-size: clamp(26px, 4dvh, 52px) !important;
+  }
+
+  .qa-create form,
+  .qa-join form {
+    padding: 14px !important;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .qa-create form > *,
+  .qa-join form > * {
+    margin-block: 0 !important;
+    min-width: 0;
+  }
+
+  .qa-create form legend,
+  .qa-create form label,
+  .qa-join form label {
+    margin-bottom: 6px !important;
+  }
+
+  .qa-create form .space-y-6 > * + * {
+    margin-top: 12px !important;
+  }
+
+  .qa-create form select,
+  .qa-create form input:not([type="range"]):not([type="checkbox"]),
+  .qa-join form input {
+    min-height: 44px;
+    padding-block: 8px !important;
+  }
+
+  .qa-create form button,
+  .qa-join form button {
+    min-height: 44px;
+    padding-block: 8px !important;
+  }
+
+  .qa-create form fieldset:first-child button {
+    gap: 6px !important;
+    padding: 10px !important;
+  }
+
+  .qa-create form .border-t,
+  .qa-join form .border-t {
+    padding-top: 10px !important;
+  }
+
+  .qa-create form .min-h-20 {
+    min-height: 58px !important;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .qa-join > section > .grid {
+    gap: 12px !important;
+  }
+
+  .qa-join > section > .grid > div:first-child {
+    margin-bottom: 0 !important;
+  }
+
+  .qa-join > section > .grid > div:first-child > div {
+    width: 52px !important;
+    height: 52px !important;
+    margin-bottom: 8px !important;
+  }
+
+  .qa-join > section > .grid > div:first-child > div svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .qa-create form fieldset:first-child > div {
+    gap: 6px !important;
+  }
+
+  .qa-create form .grid-cols-1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px !important;
+  }
+}

@@ -111,7 +111,7 @@ export function JoinRoomScreen() {
   }
 
   return (
-    <main className="relative flex min-h-dvh flex-col overflow-hidden">
+    <main className="qa-join relative flex min-h-dvh flex-col overflow-hidden">
       <ArenaBackground />
 
       <header className="relative z-10 mx-auto flex w-full max-w-7xl min-[120rem]:max-w-[94vw] items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
