@@ -1,9 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { useLocale } from 'next-intl';
+import { useInterfaceLocale } from '@/components/providers/locale-provider';
 import { ChevronDown, Check } from 'lucide-react';
-import { usePathname, useRouter } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
 
 const languageNames = {
@@ -19,9 +18,7 @@ const languageLabels = {
 };
 
 export function LanguageSwitcher() {
-  const locale = useLocale() as keyof typeof languageNames;
-  const pathname = usePathname();
-  const router = useRouter();
+  const { locale, changeLocale } = useInterfaceLocale();
 
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -82,7 +79,7 @@ export function LanguageSwitcher() {
                 setOpen(false);
                 buttonRef.current?.focus();
                 if (locale !== language) {
-                  router.replace(pathname, { locale: language });
+                  changeLocale(language);
                 }
               }}
               className={`flex min-h-11 w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm min-[120rem]:min-h-[60px] min-[120rem]:text-[22px] min-[160rem]:min-h-20 min-[160rem]:text-3xl font-semibold ${
