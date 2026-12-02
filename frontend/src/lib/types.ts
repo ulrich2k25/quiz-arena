@@ -43,6 +43,12 @@ export interface CreateRoomInput {
   difficulty: DifficultySelection;
 }
 
+export type RoomConfigurationInput = CreateRoomInput & {
+  categoryIds: string[];
+  botCount: number;
+  botProfileIds: BotProfileId[];
+};
+
 export interface RoomSettings {
   code: string;
   mode: GameMode;
@@ -97,6 +103,7 @@ export interface JoinRoomResponse {
 }
 
 export interface LobbyState extends RoomSettings {
+  categories?: { categoryId: string }[];
   players: Player[];
   serverTime: number;
 }

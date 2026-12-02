@@ -34,6 +34,7 @@ import type {
   Language,
   DifficultySelection,
   BotProfileId,
+  RoomConfigurationInput,
 } from '@/lib/types';
 
 const botProfiles: {
@@ -93,6 +94,33 @@ const modeLabels = {
   },
 } as const;
 
+const reconfigurationLabels = {
+  fr: {
+    title: 'Nouvelle configuration',
+    subtitle: 'Ajuste les paramètres sans quitter la session.',
+    start: 'Démarrer la nouvelle partie',
+    starting: 'Démarrage en cours...',
+    back: 'Retour aux résultats',
+    error: 'Impossible de démarrer la nouvelle partie. Réessaie.',
+  },
+  en: {
+    title: 'New configuration',
+    subtitle: 'Adjust the settings without leaving the session.',
+    start: 'Start the new game',
+    starting: 'Starting game...',
+    back: 'Back to results',
+    error: 'Unable to start the new game. Please try again.',
+  },
+  de: {
+    title: 'Neue Konfiguration',
+    subtitle: 'Passe die Einstellungen an, ohne die Sitzung zu verlassen.',
+    start: 'Neue Partie starten',
+    starting: 'Partie wird gestartet...',
+    back: 'Zurück zu den Ergebnissen',
+    error: 'Die neue Partie konnte nicht gestartet werden. Bitte erneut versuchen.',
+  },
+} as const;
+
 const categoryLabels = {
   fr: {
     title: 'Catégories',
@@ -129,13 +157,30 @@ const fieldClass =
 const labelClass =
   'mb-3 block text-sm min-[120rem]:text-xl min-[160rem]:text-2xl font-semibold text-slate-300';
 
-export function CreateRoomScreen() {
+interface CreateRoomScreenProps {
+  reconfiguration?: {
+    initial: RoomConfigurationInput;
+    humanCount: number;
+    onSubmit: (configuration: RoomConfigurationInput) => Promise<void>;
+    onCancel: () => void;
+  };
+}
+
+export function CreateRoomScreen({
+  reconfiguration,
+}: CreateRoomScreenProps = {}) {
+  const initial = reconfiguration?.initial;
+  const isReconfiguration = Boolean(reconfiguration);
   const t = useTranslations('CreateRoom');
   const common = useTranslations('Common');
   const difficultyT = useTranslations('Difficulty');
 
   const locale = useLocale();
   const router = useRouter();
+
+  const reconfigurationT =
+    reconfigurationLabels[locale as Language]
+    ?? reconfigurationLabels.fr;
 
   const labels = modeLabels[locale as Language]
     ?? modeLabels.fr;
@@ -147,20 +192,20 @@ export function CreateRoomScreen() {
     useState(false);
 
   const [selectedBots, setSelectedBots] =
-    useState<BotProfileId[]>(['nova']);
+    useState<BotProfileId[]>(initial?.botProfileIds ?? ['nova']);
 
-  const [mode, setMode] = useState<GameMode>('LOCAL');
+  const [mode, setMode] = useState<GameMode>(initial?.mode ?? 'LOCAL');
   const [modesOpen, setModesOpen] = useState(false);
 
   const [language, setLanguage] = useState<Language>(
-    locale as Language,
+    initial?.language ?? (locale as Language),
   );
-  const [maxPlayers, setMaxPlayers] = useState(8);
-  const [questionCount, setQuestionCount] = useState(10);
+  const [maxPlayers, setMaxPlayers] = useState(initial?.maxPlayers ?? 8);
+  const [questionCount, setQuestionCount] = useState(initial?.questionCount ?? 10);
   const [difficulty, setDifficulty] =
-    useState<DifficultySelection>('MIXED');
-  const [buzzTimeSeconds, setBuzzTimeSeconds] = useState(15);
-  const [answerTimeSeconds, setAnswerTimeSeconds] = useState(10);
+    useState<DifficultySelection>(initial?.difficulty ?? 'MIXED');
+  const [buzzTimeSeconds, setBuzzTimeSeconds] = useState(initial?.buzzTimeSeconds ?? 15);
+  const [answerTimeSeconds, setAnswerTimeSeconds] = useState(initial?.answerTimeSeconds ?? 10);
 
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -175,7 +220,7 @@ export function CreateRoomScreen() {
     useState<AvailableCategory[]>([]);
 
   const [selectedCategories, setSelectedCategories] =
-    useState<string[]>([]);
+    useState<string[]>(initial?.categoryIds ?? []);
 
   const [loadedLanguage, setLoadedLanguage] =
     useState<Language | null>(null);
@@ -196,7 +241,6 @@ export function CreateRoomScreen() {
     setCategoriesError(false);
     setLoadedLanguage(null);
     setCategories([]);
-    setSelectedCategories([]);
 
     api.getCategories(language)
       .then(result => {
@@ -269,8 +313,12 @@ export function CreateRoomScreen() {
       : mode === 'SOLO_BATTLE'
         ? 1 + botCount
         : mode === 'HYBRID'
-          ? Math.max(maxPlayers, botCount + 1)
+          ? Math.max(maxPlayers, botCount + (reconfiguration?.humanCount ?? 1))
           : maxPlayers;
+
+  const capacityValid =
+    totalPlayers <= 8 &&
+    totalPlayers - botCount >= (reconfiguration?.humanCount ?? 1);
 
   function toggleBot(id: BotProfileId) {
     setSelectedBots(previous => {
@@ -280,7 +328,7 @@ export function CreateRoomScreen() {
           : previous.filter(item => item !== id);
       }
 
-      return previous.length < 7
+      return previous.length < Math.min(7, 8 - (reconfiguration?.humanCount ?? 1))
         ? [...previous, id]
         : previous;
     });
@@ -291,7 +339,8 @@ export function CreateRoomScreen() {
 
     if (
       submitting.current ||
-      !configurationReady
+      !configurationReady ||
+      !capacityValid
     ) return;
 
     submitting.current = true;
@@ -299,7 +348,7 @@ export function CreateRoomScreen() {
     setError(null);
 
     try {
-      const room = await api.createRoom({
+      const configuration: RoomConfigurationInput = {
         mode,
         language,
         maxPlayers: totalPlayers,
@@ -312,7 +361,16 @@ export function CreateRoomScreen() {
         difficulty,
         buzzTimeSeconds,
         answerTimeSeconds,
-      });
+      };
+
+      if (reconfiguration) {
+        await reconfiguration.onSubmit(configuration);
+        submitting.current = false;
+        setLoading(false);
+        return;
+      }
+
+      const room = await api.createRoom(configuration);
 
       saveSession({
         roomCode: room.code,
@@ -337,7 +395,7 @@ export function CreateRoomScreen() {
 
       router.push(`/lobby/${room.code}`);
     } catch {
-      setError(t('error'));
+      setError(isReconfiguration ? reconfigurationT.error : t('error'));
       submitting.current = false;
       setLoading(false);
     }
@@ -392,26 +450,38 @@ export function CreateRoomScreen() {
 
       <header className="relative z-10 mx-auto flex w-full max-w-7xl min-[120rem]:max-w-[94vw] items-center justify-between gap-3 px-4 py-4 sm:px-10 sm:py-6">
         <div className="min-[120rem]:origin-left min-[120rem]:scale-125 min-[160rem]:scale-150"><ArenaLogo /></div>
-        <LanguageSwitcher />
+        {!isReconfiguration && <LanguageSwitcher />}
       </header>
 
       <section className="relative z-10 mx-auto w-full max-w-3xl lg:max-w-7xl min-[120rem]:max-w-[94vw] px-4 pb-12 pt-4 sm:px-6">
 
-        <Link
-          href="/"
-          className="mb-6 inline-flex items-center gap-2 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400 transition-colors hover:text-white"
-        >
-          <ArrowLeft size={18} />
-          {common('back')}
-        </Link>
+        {reconfiguration ? (
+          <button
+            type="button"
+            disabled={loading}
+            onClick={reconfiguration.onCancel}
+            className="mb-6 inline-flex items-center gap-2 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400 transition-colors hover:text-white disabled:opacity-50"
+          >
+            <ArrowLeft size={18} />
+            {reconfigurationT.back}
+          </button>
+        ) : (
+          <Link
+            href="/"
+            className="mb-6 inline-flex items-center gap-2 text-sm min-[120rem]:text-xl min-[160rem]:text-2xl text-slate-400 transition-colors hover:text-white"
+          >
+            <ArrowLeft size={18} />
+            {common('back')}
+          </Link>
+        )}
 
         <div className="mb-8">
           <h1 className="bg-gradient-to-r from-white via-violet-200 to-amber-400 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-5xl min-[120rem]:text-7xl min-[160rem]:text-8xl">
-            {t('title')}
+            {isReconfiguration ? reconfigurationT.title : t('title')}
           </h1>
 
           <p className="mt-3 font-medium bg-gradient-to-r from-slate-200 via-violet-200 to-amber-200 bg-clip-text text-transparent min-[120rem]:text-2xl min-[160rem]:text-4xl">
-            {t('subtitle')}
+            {isReconfiguration ? reconfigurationT.subtitle : t('subtitle')}
           </p>
         </div>
 
@@ -421,7 +491,7 @@ export function CreateRoomScreen() {
           className="space-y-7 rounded-3xl border border-white/10 bg-slate-900/70 p-5 shadow-2xl backdrop-blur-xl sm:p-8"
         >
 
-          <fieldset disabled={loading}>
+          <fieldset disabled={loading || isReconfiguration}>
             <legend className={labelClass}>
               {t('mode')}
             </legend>
@@ -489,7 +559,7 @@ export function CreateRoomScreen() {
             </div>
           </fieldset>
 
-          {mode === 'LOCAL' && (
+          {!isReconfiguration && mode === 'LOCAL' && (
             <label className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 p-4">
               <input
                 type="checkbox"
@@ -504,7 +574,7 @@ export function CreateRoomScreen() {
             </label>
           )}
 
-          {joinsAsPlayer && (
+          {!isReconfiguration && joinsAsPlayer && (
             <div>
               <label
                 htmlFor="host-nickname"
@@ -591,7 +661,10 @@ export function CreateRoomScreen() {
               id="game-language"
               value={language}
               disabled={loading}
-              onChange={(e) => setLanguage(e.target.value as Language)}
+              onChange={(e) => {
+                setSelectedCategories([]);
+                setLanguage(e.target.value as Language);
+              }}
               className={fieldClass}
             >
               <option value="fr">Français</option>
@@ -617,8 +690,8 @@ export function CreateRoomScreen() {
                   ? [totalPlayers]
                   : [2, 3, 4, 5, 6, 7, 8].filter(
                       number =>
-                        mode !== 'HYBRID' ||
-                        number > botCount,
+                        number >= botCount + (reconfiguration?.humanCount ?? 1) &&
+                        (mode !== 'HYBRID' || number > botCount),
                     )
                 ).map((number) => (
                   <option key={number} value={number}>
@@ -859,7 +932,7 @@ export function CreateRoomScreen() {
 
           <button
             type="submit"
-            disabled={loading || !configurationReady}
+            disabled={loading || !configurationReady || !capacityValid}
             className="flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-5 text-lg min-[120rem]:text-2xl min-[160rem]:text-4xl font-bold text-white shadow-[0_0_35px_rgba(124,58,237,0.35)] transition-all hover:brightness-125 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
           >
             {loading ? (
@@ -868,7 +941,9 @@ export function CreateRoomScreen() {
               <Zap size={24} className="text-amber-400" />
             )}
 
-            {loading ? t('creating') : t('create')}
+            {isReconfiguration
+              ? (loading ? reconfigurationT.starting : reconfigurationT.start)
+              : (loading ? t('creating') : t('create'))}
           </button>
 
         </form>

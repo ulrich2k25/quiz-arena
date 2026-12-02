@@ -21,6 +21,7 @@ import type {
   GamePhaseChangedEvent,
   GameStartResponse,
   GameCommandResponse,
+  RoomConfigurationInput,
 } from '@/lib/types';
 
 export type LobbyConnectionStatus =
@@ -273,6 +274,15 @@ export function useLobby(
     [sendCommand],
   );
 
+  const reconfigureGame = useCallback(
+    (configuration: RoomConfigurationInput) => sendCommand<GameStartResponse>(
+      'game:reconfigure',
+      configuration,
+      60000,
+    ),
+    [sendCommand],
+  );
+
   const buzz = useCallback(
     (gameQuestionId: string) =>
       sendCommand<
@@ -317,6 +327,7 @@ export function useLobby(
 
     startGame,
     replayGame,
+    reconfigureGame,
     pauseGame,
     resumeGame,
     buzz,

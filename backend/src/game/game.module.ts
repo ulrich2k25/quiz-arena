@@ -1,4 +1,5 @@
 import { Module } from '@nestjs/common';
+import { RoomsModule } from '../rooms/rooms.module.js';
 
 import {
   GamePersistenceQueueService,
@@ -69,6 +70,7 @@ import {
 } from './services/game-engine.service.js';
 
 @Module({
+  imports: [RoomsModule],
   providers: [
     GameAttemptService,
     GamePersistenceService,

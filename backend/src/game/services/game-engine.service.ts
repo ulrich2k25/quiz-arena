@@ -7,6 +7,8 @@ import {
 
 import { EventEmitter } from 'node:events';
 
+import type { CreateRoomDto } from '../../rooms/dto/create-room.dto.js';
+
 import {
   GamePersistenceService,
 } from './game-persistence.service.js';
@@ -330,9 +332,24 @@ export class GameEngineService implements OnModuleInit, OnModuleDestroy {
     return this.startMatch(roomId, true);
   }
 
+  async reconfigure(
+    roomId: string,
+    configuration: CreateRoomDto,
+    beforeStart?: () => Promise<void>,
+  ) {
+    return this.startMatch(
+      roomId,
+      true,
+      configuration,
+      beforeStart,
+    );
+  }
+
   private async startMatch(
     roomId: string,
     replay: boolean,
+    configuration?: CreateRoomDto,
+    beforeStart?: () => Promise<void>,
   ) {
     if (this.cancellingRooms.has(roomId)) {
       throw new Error('GAME_CANCELLATION_IN_PROGRESS');
@@ -404,7 +421,12 @@ export class GameEngineService implements OnModuleInit, OnModuleDestroy {
         await this.initialization.initialize(
           roomId,
           replay,
+          configuration,
         );
+
+      if (beforeStart) {
+        await beforeStart();
+      }
 
       this.transitions.startCountdown(state);
 

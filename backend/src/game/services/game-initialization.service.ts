@@ -7,6 +7,9 @@ import {
 
 import { randomInt, randomUUID } from 'node:crypto';
 
+import { RoomsService } from '../../rooms/rooms.service.js';
+import type { CreateRoomDto } from '../../rooms/dto/create-room.dto.js';
+
 import {
   PrismaService,
 } from '../../prisma/prisma.service.js';
@@ -35,6 +38,7 @@ export class GameInitializationService {
     private readonly prisma: PrismaService,
     private readonly selection: QuestionSelectionService,
     private readonly runtime: GameRuntimeService,
+    private readonly roomsService: RoomsService,
   ) {}
 
   private shuffle<T>(items: T[]): T[] {
@@ -108,6 +112,7 @@ export class GameInitializationService {
   async initialize(
     roomId: string,
     replay = false,
+    configuration?: CreateRoomDto,
   ) {
     const previousState = this.runtime.find(roomId);
 
@@ -149,10 +154,35 @@ export class GameInitializationService {
       player => player.isConnected,
     );
 
-    this.validateParticipants(
-      room.mode,
-      connectedPlayers,
-    );
+    if (configuration) {
+      if (!replay || configuration.mode !== room.mode) {
+        throw new BadRequestException('INVALID_RECONFIGURATION');
+      }
+
+      await this.roomsService.validateReconfiguration(configuration);
+    } else {
+      this.validateParticipants(
+        room.mode,
+        connectedPlayers,
+      );
+    }
+
+    const language = configuration?.language ?? room.language;
+    const questionCount = configuration?.questionCount ?? room.questionCount;
+    const difficulty = configuration
+      ? (configuration.difficulty === 'MIXED'
+          ? null
+          : configuration.difficulty)
+      : room.difficulty;
+
+    const categoryIds = configuration?.categoryIds ??
+      room.categories.map(category => category.categoryId);
+
+    const buzzTimeSeconds =
+      configuration?.buzzTimeSeconds ?? room.buzzTimeSeconds;
+
+    const answerTimeSeconds =
+      configuration?.answerTimeSeconds ?? room.answerTimeSeconds;
 
     const previousQuestions =
       await this.prisma.gameQuestion.findMany({
@@ -170,31 +200,35 @@ export class GameInitializationService {
     );
 
     const selectedIds = await this.selection.select({
-      language: room.language,
-      count: room.questionCount,
-      difficulty: room.difficulty,
+      language,
+      count: questionCount,
+      difficulty,
       preferExcludeIds: previouslySelectedIds,
-      categoryIds: room.categories.map(
-        category => category.categoryId,
-      ),
+      categoryIds,
     });
 
     const reserveIds =
       room.mode === 'SOLO_TRAINING'
         ? []
         : await this.selection.select({
-            language: room.language,
+            language,
             count: 10,
-            difficulty: room.difficulty,
+            difficulty,
             preferExcludeIds: previouslySelectedIds,
-            categoryIds: room.categories.map(
-              category => category.categoryId,
-            ),
+            categoryIds,
             excludeIds: selectedIds,
             allowPartial: true,
           });
 
     const state = await this.prisma.$transaction(async tx => {
+      if (configuration) {
+        await this.roomsService.reconfigureRoom(
+          roomId,
+          configuration,
+          tx,
+        );
+      }
+
       const startedAt = new Date();
 
       const updatedRoom = await tx.gameRoom.updateMany({
@@ -231,7 +265,7 @@ export class GameInitializationService {
         where: {
           id: { in: selectedIds },
           status: 'APPROVED',
-          language: room.language,
+          language,
           category: {
             isActive: true,
           },
@@ -343,7 +377,7 @@ export class GameInitializationService {
             where: {
               id: { in: reserveIds },
               status: 'APPROVED',
-              language: room.language,
+              language,
               category: { isActive: true },
             },
             include: {
@@ -354,7 +388,7 @@ export class GameInitializationService {
         : [];
 
       const runtimeState: RuntimeGameState = {
-        regularQuestionCount: room.questionCount,
+        regularQuestionCount: questionCount,
         tieBreak: null,
 
         reserveQuestions: this.shuffle(
@@ -407,8 +441,8 @@ export class GameInitializationService {
           buzzCount: 0,
         })),
 
-        buzzTimeSeconds: room.buzzTimeSeconds,
-        answerTimeSeconds: room.answerTimeSeconds,
+        buzzTimeSeconds,
+        answerTimeSeconds,
 
         phaseStartedAt: null,
         phaseEndsAt: null,

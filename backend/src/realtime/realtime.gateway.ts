@@ -18,6 +18,9 @@ import {
 } from '@nestjs/websockets';
 import type { Namespace, Socket } from 'socket.io';
 import { RealtimeService } from './realtime.service.js';
+import { CreateRoomDto } from '../rooms/dto/create-room.dto.js';
+import { plainToInstance } from 'class-transformer';
+import { validate } from 'class-validator';
 
 const SOCKET_EVENT_WINDOW_MS = 10_000;
 const SOCKET_EVENT_LIMIT = 120;
@@ -548,6 +551,127 @@ export class RealtimeGateway
       return {
         success: false,
         error: 'GAME_REPLAY_FAILED',
+      };
+    }
+  }
+
+  @SubscribeMessage('game:reconfigure')
+  async handleGameReconfigure(
+    @ConnectedSocket() client: Socket,
+    @MessageBody() payload: unknown,
+  ) {
+    const participant = client.data.participant;
+
+    if (
+      !participant ||
+      (participant.role !== 'HOST' &&
+        participant.role !== 'PLAYER')
+    ) {
+      return {
+        success: false,
+        error: 'HOST_PERMISSION_REQUIRED',
+      };
+    }
+
+    if (
+      !payload ||
+      typeof payload !== 'object' ||
+      Array.isArray(payload)
+    ) {
+      return {
+        success: false,
+        error: 'INVALID_CONFIGURATION',
+      };
+    }
+
+    const requiredFields = [
+      'mode',
+      'language',
+      'maxPlayers',
+      'botCount',
+      'botProfileIds',
+      'categoryIds',
+      'questionCount',
+      'buzzTimeSeconds',
+      'answerTimeSeconds',
+      'difficulty',
+    ];
+
+    if (!requiredFields.every(
+      field =>
+        Object.prototype.hasOwnProperty.call(payload, field) &&
+        (payload as Record<string, unknown>)[field] !== undefined,
+    )) {
+      return {
+        success: false,
+        error: 'INCOMPLETE_CONFIGURATION',
+      };
+    }
+
+    try {
+      if (participant.role === 'PLAYER') {
+        const lobby = await this.realtimeService.getLobbyState(
+          participant.roomId,
+        );
+
+        if (!lobby || lobby.mode !== 'LOCAL') {
+          return {
+            success: false,
+            error: 'HOST_PERMISSION_REQUIRED',
+          };
+        }
+      }
+
+      const configuration = plainToInstance(
+        CreateRoomDto,
+        payload,
+        { enableImplicitConversion: false },
+      );
+
+      const errors = await validate(configuration, {
+        whitelist: true,
+        forbidNonWhitelisted: true,
+        forbidUnknownValues: true,
+      });
+
+      if (errors.length > 0) {
+        return {
+          success: false,
+          error: 'INVALID_CONFIGURATION',
+        };
+      }
+
+      const state = await this.gameEngine.reconfigure(
+        participant.roomId,
+        configuration,
+        async () => {
+          try {
+            await this.broadcastLobbyState(participant.roomId);
+          } catch (syncError: unknown) {
+            this.logger.error(
+              'Lobby synchronization before countdown failed',
+              syncError,
+            );
+          }
+        },
+      );
+
+      return {
+        success: true,
+        state,
+      };
+    } catch (error: unknown) {
+      const message = error instanceof Error
+        ? error.message
+        : 'GAME_RECONFIGURATION_FAILED';
+
+      this.logger.warn(
+        `Game reconfiguration failed for ${participant.roomCode}: ${message}`,
+      );
+
+      return {
+        success: false,
+        error: 'GAME_RECONFIGURATION_FAILED',
       };
     }
   }

@@ -33,6 +33,7 @@ import {
   clearSession,
 } from '@/lib/session';
 import { useLobby } from '@/hooks/use-lobby';
+import { CreateRoomScreen } from '@/components/create/create-room-screen';
 import { useFullscreen } from '@/hooks/use-fullscreen';
 
 import type {
@@ -77,6 +78,8 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
     toggleFullscreen,
   } = useFullscreen();
   const [confirmLeave, setConfirmLeave] = useState(false);
+  const [configurationMatchId, setConfigurationMatchId] =
+    useState<string | null>(null);
 
   const leaveLabels = {
     fr: {
@@ -113,6 +116,7 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
     serverOffset,
     startGame,
     replayGame,
+    reconfigureGame,
     pauseGame,
     resumeGame,
     buzz,
@@ -140,6 +144,22 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
   }, [code]);
 
   const isHost = session?.role === 'HOST';
+
+  const canReconfigure =
+    isHost ||
+    (
+      session?.role === 'PLAYER' &&
+      lobby?.mode === 'LOCAL'
+    );
+
+  useEffect(() => {
+    if (
+      game?.phase !== 'FINISHED' ||
+      configurationMatchId !== (game.matchId ?? game.roomCode)
+    ) {
+      setConfigurationMatchId(null);
+    }
+  }, [game?.phase, game?.matchId, game?.roomCode, configurationMatchId]);
 
   const humanPlayers =
     lobby?.players.filter(
@@ -323,6 +343,51 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
 
   if (
     initialized &&
+    canReconfigure &&
+    session &&
+    lobby &&
+    game?.phase === 'FINISHED' &&
+    game.roomCode === code.trim().toUpperCase() &&
+    configurationMatchId === (game.matchId ?? game.roomCode)
+  ) {
+    return (
+      <CreateRoomScreen
+        key={configurationMatchId}
+        reconfiguration={{
+          initial: {
+            mode: lobby.mode,
+            language: lobby.language,
+            maxPlayers: lobby.maxPlayers,
+            botCount: lobby.botCount,
+            botProfileIds: lobby.botProfileIds,
+            categoryIds: lobby.categories?.map(
+              category => category.categoryId,
+            ) ?? [],
+            questionCount: lobby.questionCount,
+            difficulty: lobby.difficulty ?? 'MIXED',
+            buzzTimeSeconds: lobby.buzzTimeSeconds,
+            answerTimeSeconds: lobby.answerTimeSeconds,
+          },
+          humanCount: lobby.players.filter(
+            player => player.type === 'HUMAN',
+          ).length,
+          onCancel: () => setConfigurationMatchId(null),
+          onSubmit: async configuration => {
+            const response = await reconfigureGame(configuration);
+
+            if (!response.success) {
+              throw new Error(response.error);
+            }
+
+            setConfigurationMatchId(null);
+          },
+        }}
+      />
+    );
+  }
+
+  if (
+    initialized &&
     session &&
     game &&
     game.roomCode === code.trim().toUpperCase() &&
@@ -355,10 +420,9 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
         onResume={resumeGame}
         onReplay={replayGame}
         onNewConfiguration={() => {
-          clearSession(code);
-          setSession(null);
-          setPlayerSession(null);
-          router.push('/create');
+          if (canReconfigure && lobby && game.phase === 'FINISHED') {
+            setConfigurationMatchId(game.matchId ?? game.roomCode);
+          }
         }}
         onLeave={leaveRoom}
       />

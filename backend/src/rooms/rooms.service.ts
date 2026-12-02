@@ -285,6 +285,144 @@ export class RoomsService {
     );
   }
 
+  async validateReconfiguration(dto: CreateRoomDto) {
+    this.roomConfiguration.validate(dto);
+    await this.validateQuestionAvailability(dto);
+  }
+
+  async reconfigureRoom(
+    roomId: string,
+    dto: CreateRoomDto,
+    transaction?: Prisma.TransactionClient,
+  ) {
+    if (!transaction) {
+      await this.validateReconfiguration(dto);
+    }
+
+    const applyConfiguration = async (
+      tx: Prisma.TransactionClient,
+    ) => {
+      const room = await tx.gameRoom.findUnique({
+        where: { id: roomId },
+        include: { players: true },
+      });
+
+      if (!room) {
+        throw new NotFoundException('ROOM_NOT_FOUND');
+      }
+
+      if (room.status !== 'FINISHED') {
+        throw new ConflictException('GAME_NOT_FINISHED');
+      }
+
+      if (dto.mode !== room.mode) {
+        throw new BadRequestException('GAME_MODE_CHANGE_NOT_ALLOWED');
+      }
+
+      const humans = room.players.filter(
+        player => player.type === 'HUMAN',
+      );
+
+      if (humans.length > dto.maxPlayers - dto.botCount) {
+        throw new BadRequestException('EXISTING_PLAYERS_EXCEED_CAPACITY');
+      }
+
+      await tx.gameRoom.update({
+        where: { id: roomId },
+        data: {
+          language: dto.language,
+          maxPlayers: dto.maxPlayers,
+          botCount: dto.botCount,
+          botProfileIds: dto.botProfileIds,
+          questionCount: dto.questionCount,
+          buzzTimeSeconds: dto.buzzTimeSeconds,
+          answerTimeSeconds: dto.answerTimeSeconds,
+          difficulty:
+            dto.difficulty === 'MIXED'
+              ? null
+              : dto.difficulty,
+          categories: {
+            deleteMany: {},
+            create: dto.categoryIds.map(
+              categoryId => ({ categoryId }),
+            ),
+          },
+        },
+      });
+
+      await tx.player.updateMany({
+        where: {
+          roomId,
+          type: 'BOT',
+        },
+        data: {
+          isConnected: false,
+        },
+      });
+
+      for (const profileId of dto.botProfileIds) {
+        const profile = BOT_PROFILES.find(
+          item => item.id === profileId,
+        );
+
+        if (!profile) {
+          throw new BadRequestException('INVALID_BOT_PROFILE');
+        }
+
+        const existing = room.players.find(
+          player =>
+            player.type === 'BOT' &&
+            player.botProfileId === profileId,
+        );
+
+        if (existing) {
+          await tx.player.update({
+            where: { id: existing.id },
+            data: {
+              isConnected: true,
+            },
+          });
+        } else {
+          let nickname = profile.name;
+          let suffix = 2;
+
+          while (await tx.player.findUnique({
+            where: {
+              roomId_nickname: {
+                roomId,
+                nickname,
+              },
+            },
+          })) {
+            nickname = profile.name + ' ' + suffix++;
+          }
+
+          await tx.player.create({
+            data: {
+              roomId,
+              nickname,
+              avatar: profile.avatar,
+              color: profile.color,
+              type: 'BOT',
+              botProfileId: profile.id,
+              sessionTokenHash: null,
+              isConnected: true,
+              score: 0,
+            },
+          });
+        }
+      }
+    };
+
+    if (transaction) {
+      return applyConfiguration(transaction);
+    }
+
+    return this.prisma.$transaction(applyConfiguration, {
+      isolationLevel: Prisma.TransactionIsolationLevel.Serializable,
+    });
+  }
+
   async getRoom(code: string) {
     const room = await this.prisma.gameRoom.findUnique({
       where: {
@@ -327,7 +465,16 @@ export class RoomsService {
           where: { code: dto.code },
           include: {
             _count: {
-              select: { players: true },
+              select: {
+                players: {
+                  where: {
+                    OR: [
+                      { type: 'HUMAN' },
+                      { type: 'BOT', isConnected: true },
+                    ],
+                  },
+                },
+              },
             },
           },
         });

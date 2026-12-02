@@ -1321,7 +1321,10 @@ export function LiveGameScreen({
                   </span>
                 </button>
 
-                {isHost && (
+                {(isHost || (
+                  game.mode === 'LOCAL' &&
+                  session.role === 'PLAYER'
+                )) && (
                 <button
                   type="button"
                   disabled={replaying}

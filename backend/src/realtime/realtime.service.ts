@@ -138,7 +138,18 @@ export class RealtimeService {
         buzzTimeSeconds: true,
         answerTimeSeconds: true,
         difficulty: true,
+        categories: {
+          select: {
+            categoryId: true,
+          },
+        },
         players: {
+          where: {
+            OR: [
+              { type: 'HUMAN' },
+              { type: 'BOT', isConnected: true },
+            ],
+          },
           orderBy: {
             joinedAt: 'asc',
           },
