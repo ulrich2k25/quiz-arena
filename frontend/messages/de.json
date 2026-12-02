@@ -129,7 +129,8 @@
     "startUnavailable": "Die Spiellogik ist noch nicht verfügbar.",
     "interruptedTitle": "Spiel unterbrochen",
     "interruptedDescription": "Dieses Spiel wurde unterbrochen und kann nicht fortgesetzt werden. Du kannst einen neuen Raum erstellen.",
-    "createNewRoom": "Neuen Raum erstellen"
+    "createNewRoom": "Neuen Raum erstellen",
+    "minimumSoloPlayer": "Nur ein verbundener Spieler ist erforderlich."
   },
   "Avatar": {
     "title": "Wähle deine Spielfigur",

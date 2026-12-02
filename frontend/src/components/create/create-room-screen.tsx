@@ -191,6 +191,9 @@ export function CreateRoomScreen({
   const [hostPlays, setHostPlays] =
     useState(false);
 
+  const [soloProjection, setSoloProjection] =
+    useState(false);
+
   const [selectedBots, setSelectedBots] =
     useState<BotProfileId[]>(initial?.botProfileIds ?? ['nova']);
 
@@ -299,10 +302,10 @@ export function CreateRoomScreen({
     mode === 'SOLO_BATTLE';
 
   const joinsAsPlayer =
-    isSolo ||
+    (isSolo && !soloProjection) ||
     mode === 'ONLINE' ||
     mode === 'HYBRID' ||
-    hostPlays;
+    (mode === 'LOCAL' && hostPlays);
 
   const botCount =
     usesBots ? selectedBots.length : 0;
@@ -571,6 +574,38 @@ export function CreateRoomScreen({
                 className="h-5 w-5 accent-violet-500"
               />
               {labels.hostPlays}
+            </label>
+          )}
+
+          {!isReconfiguration && isSolo && (
+            <label className="flex items-start gap-3 rounded-xl border border-cyan-400/20 bg-cyan-500/5 p-4">
+              <input
+                type="checkbox"
+                checked={soloProjection}
+                disabled={loading}
+                onChange={event =>
+                  setSoloProjection(event.target.checked)
+                }
+                className="mt-1 h-5 w-5 shrink-0 accent-violet-500"
+              />
+
+              <span className="flex flex-col gap-1">
+                <span className="font-bold text-cyan-200">
+                  {({
+                    fr: 'Mode projection TV / PC',
+                    en: 'TV / PC projection mode',
+                    de: 'TV- / PC-Projektionsmodus',
+                  })[locale as Language]}
+                </span>
+
+                <span className="text-sm text-slate-400">
+                  {({
+                    fr: 'Affiche le jeu sur grand écran et utilise ton téléphone comme manette.',
+                    en: 'Display the game on a big screen and use your phone as a controller.',
+                    de: 'Zeige das Spiel auf einem großen Bildschirm und nutze dein Smartphone als Controller.',
+                  })[locale as Language]}
+                </span>
+              </span>
             </label>
           )}
 

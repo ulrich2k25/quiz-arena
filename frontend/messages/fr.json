@@ -129,7 +129,8 @@
     "startUnavailable": "Le moteur de jeu n'est pas encore disponible.",
     "interruptedTitle": "Partie interrompue",
     "interruptedDescription": "Cette partie a été interrompue et ne peut plus être reprise. Tu peux créer un nouveau salon.",
-    "createNewRoom": "Créer un nouveau salon"
+    "createNewRoom": "Créer un nouveau salon",
+    "minimumSoloPlayer": "Un seul joueur connecté est nécessaire."
   },
   "Avatar": {
     "title": "Choisir ton personnage",

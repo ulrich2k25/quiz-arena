@@ -594,7 +594,10 @@ export function LiveGameScreen({
       data-mode={game.mode}
       data-phase={game.phase}
       data-has-turn={hasTurn}
-      data-broadcast={isBroadcast}
+      data-broadcast={
+        isBroadcast &&
+        !(isTraining && game.phase === 'FINISHED')
+      }
       data-immersive={immersive}
       data-large-studio={largeStudioScreen}
       data-training={isTraining}
@@ -660,7 +663,11 @@ export function LiveGameScreen({
             activePlayerId={studio.activePlayerId}
             currentPlayerId={studio.currentPlayerId}
             cameraMode={
-              game.mode === 'LOCAL' &&
+              (
+                game.mode === 'LOCAL' ||
+                game.mode === 'SOLO_TRAINING' ||
+                game.mode === 'SOLO_BATTLE'
+              ) &&
               isBroadcast &&
               largeStudioScreen &&
               game.phase !== 'FINISHED' &&
@@ -877,7 +884,8 @@ export function LiveGameScreen({
           role="status"
           aria-live="polite"
           className={`qa-active-player relative z-10 rounded-2xl border bg-[#070B18]/90 text-center backdrop-blur-md ${
-            isBroadcast && immersive && game.mode !== 'LOCAL'
+            isBroadcast && immersive &&
+            !['LOCAL', 'SOLO_TRAINING', 'SOLO_BATTLE'].includes(game.mode)
               ? 'lg:hidden'
               : 'lg:mx-5 lg:max-w-sm'
           }`}
@@ -1194,7 +1202,7 @@ export function LiveGameScreen({
 
         <AnimatePresence>
           {result && (
-            game.mode !== 'LOCAL' ||
+            !['LOCAL', 'SOLO_TRAINING', 'SOLO_BATTLE'].includes(game.mode) ||
             !isBroadcast ||
             (
               game.phase === 'ROUND_RESULT' &&
@@ -1322,7 +1330,11 @@ export function LiveGameScreen({
                 </button>
 
                 {(isHost || (
-                  game.mode === 'LOCAL' &&
+                  (
+                    game.mode === 'LOCAL' ||
+                    game.mode === 'SOLO_TRAINING' ||
+                    game.mode === 'SOLO_BATTLE'
+                  ) &&
                   session.role === 'PLAYER'
                 )) && (
                 <button

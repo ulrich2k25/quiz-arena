@@ -129,7 +129,8 @@
     "startUnavailable": "The game engine is not available yet.",
     "interruptedTitle": "Game interrupted",
     "interruptedDescription": "This game was interrupted and cannot be resumed. You can create a new room.",
-    "createNewRoom": "Create a new room"
+    "createNewRoom": "Create a new room",
+    "minimumSoloPlayer": "Only one connected player is required."
   },
   "Avatar": {
     "title": "Choose your character",

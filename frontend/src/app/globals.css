@@ -1143,19 +1143,19 @@ button, a, input, select {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer-slot {
     display: block;
     order: 3;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer-grid button {
     min-height: 48px;
     padding: 8px;
@@ -1164,35 +1164,35 @@ button, a, input, select {
     overflow-wrap: anywhere;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer {
     order: 4;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring {
     inline-size: clamp(100px, 16dvh, 140px);
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard > div {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard article {
     zoom: 0.65;
   }
 }
 
 @media (max-width: 639px) {
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"][data-broadcast="false"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-broadcast="false"]
   .qa-answer-slot {
     display: block;
     order: 3;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer-text {
     font-size: 15px;
     line-height: 1.3;
@@ -1776,31 +1776,31 @@ and (orientation: landscape) {
 
 @media (min-width: 1920px) and (min-height: 1000px) {
 
-  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard > div {
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"] .qa-leaderboard > div {
     grid-template-columns: minmax(0, 1fr) !important;
     justify-items: center !important;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard article {
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"] .qa-leaderboard article {
     justify-self: center;
     margin-inline: auto;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard h2 {
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"] .qa-leaderboard h2 {
     text-align: center;
   }
 }
 
 @media (min-width: 1920px) and (min-height: 1000px) {
 
-  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard > div {
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"] .qa-leaderboard > div {
     display: flex !important;
     flex-direction: column;
     align-items: center;
     width: 100%;
   }
 
-  .qa-live[data-mode="SOLO_TRAINING"] .qa-leaderboard article {
+  .qa-live[data-mode="SOLO_TRAINING"][data-broadcast="false"] .qa-leaderboard article {
     width: 100%;
     max-width: 100%;
     align-items: center;
@@ -2074,10 +2074,10 @@ and (orientation: landscape) {
 
 @media (min-width: 1100px) and (orientation: landscape) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"][data-has-turn="false"]
   .qa-active-player,
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-has-turn="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"][data-has-turn="false"]
   .qa-ready-buzzer {
     display: none !important;
   }
@@ -2087,79 +2087,79 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"] {
     --qa-gap: 4px;
     --qa-padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-round {
     gap: 5px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-round-status {
     order: 0;
     padding: 4px 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-question-slot {
     order: 2;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-question-content {
     padding-block: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer-slot {
     display: block !important;
     order: 3;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 6px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer {
     min-block-size: 48px;
     padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-answer-text {
     font-size: 15px;
     line-height: 1.3;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer {
     order: 4;
     padding: 4px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring {
     inline-size: clamp(96px, 12dvh, 115px);
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard {
     padding: 6px 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard > div {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard article {
     zoom: 0.5;
   }
@@ -2167,28 +2167,28 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-broadcast="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-broadcast="false"]
   .qa-answer-slot {
     display: block !important;
     order: 3 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-question-slot {
     order: 2 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer {
     order: 4 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring {
     inline-size: clamp(96px, 12dvh, 115px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard article {
     zoom: 0.5 !important;
   }
@@ -2198,51 +2198,51 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"] {
     --qa-gap: 4px;
     --qa-padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-round {
     gap: 5px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 6px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer {
     min-block-size: 48px;
     padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-text {
     font-size: 15px;
     line-height: 1.3;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-accepted-buzzer,
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-ready-buzzer,
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-active-player {
     display: none !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-leaderboard {
     padding: 6px 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-leaderboard article {
     zoom: 0.5 !important;
   }
@@ -2252,7 +2252,7 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"]:is(
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"]
   ) {
@@ -2260,56 +2260,56 @@ and (orientation: landscape) {
     --qa-padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:is(
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"]
   ) .qa-round {
     gap: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:is(
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"]
   ) .qa-live-header {
     padding-block: 4px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:is(
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"]
   ) .qa-round-status {
     padding: 4px 8px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:is(
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"]
   ) .qa-question-content {
     padding-block: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:is(
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"]
   ) .qa-leaderboard {
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:is(
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"]
   ) .qa-leaderboard article {
     zoom: 0.45 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-confirm {
     min-height: 44px;
     padding: 8px !important;
     font-size: 15px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-your-turn {
     padding: 4px !important;
   }
@@ -2319,73 +2319,73 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"] {
     --qa-gap: 4px;
     --qa-padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round {
     gap: 5px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-question-content {
     padding-block: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 5px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer {
     min-block-size: 44px;
     padding: 6px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-text {
     font-size: 14px;
     line-height: 1.25;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   :is(.qa-active-player, .qa-ready-buzzer, .qa-accepted-buzzer) {
     display: none !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result {
     padding: 8px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result h2 {
     font-size: 20px !important;
     line-height: 1.2;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result p {
     margin-top: 4px !important;
     font-size: 14px;
     line-height: 1.3;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result p.text-amber-300 {
     font-size: 24px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-leaderboard {
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-leaderboard article {
     zoom: 0.45 !important;
   }
@@ -2395,38 +2395,38 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"] {
     --qa-gap: 3px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-live-header {
     padding-block: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-status {
     padding: 3px 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-game-panel {
     gap: 4px !important;
     padding-block: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-leaderboard > div {
     margin-top: 4px !important;
     gap: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-leaderboard > div > div {
     padding-block: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result {
     padding: 6px 8px !important;
   }
@@ -2436,63 +2436,63 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"] {
     --qa-gap: 4px;
     --qa-padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-studio-background {
     height: 25dvh !important;
     min-height: 0 !important;
     flex-shrink: 0;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-game-panel {
     gap: 5px !important;
     padding-block: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result {
     padding: 8px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result h1 {
     font-size: 20px !important;
     margin-top: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result h2 {
     font-size: 22px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result svg {
     width: 28px;
     height: 28px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions {
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions button {
     min-height: 44px !important;
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-leaderboard {
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-leaderboard article {
     zoom: 0.4 !important;
   }
@@ -2500,7 +2500,7 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     height: 25dvh !important;
     min-height: 0 !important;
@@ -2511,30 +2511,30 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"]
   .qa-studio-background {
     height: 20dvh !important;
     max-height: 20dvh !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result :is(h1, h2, p, div) {
     margin-top: 3px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions > button {
     margin-top: 4px !important;
     min-height: 44px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-leaderboard article {
     padding-top: 4px !important;
     zoom: 0.35 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-live-header {
     padding-block: 4px !important;
   }
@@ -2546,62 +2546,62 @@ and (orientation: landscape) {
 (min-width: 640px) and (max-width: 1366px)
 and (pointer: coarse) {
 
-  .qa-live[data-mode="SOLO_BATTLE"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] {
     --qa-gap: clamp(4px, 0.8dvh, 10px);
     --qa-padding: clamp(8px, 1.2vw, 16px);
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"] .qa-live-header {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] .qa-live-header {
     padding-block: 6px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"] .qa-round {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] .qa-round {
     gap: var(--qa-gap);
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"] .qa-question-content {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] .qa-question-content {
     padding: clamp(8px, 1.2dvh, 16px);
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"] .qa-answer {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] .qa-answer {
     min-block-size: clamp(48px, 5.5dvh, 64px);
     padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-ready-buzzer .qa-buzzer-ring {
     inline-size: clamp(100px, 13dvh, 170px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   :is(.qa-accepted-buzzer, .qa-ready-buzzer, .qa-active-player) {
     display: none !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"] .qa-leaderboard {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] .qa-leaderboard {
     padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"] .qa-leaderboard article {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] .qa-leaderboard article {
     zoom: 0.5 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"] .qa-round-result {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] .qa-round-result {
     padding: clamp(8px, 1.4dvh, 16px);
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     height: 28dvh !important;
     max-height: 28dvh !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result {
     padding: 10px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions button {
     min-height: 44px;
     padding: 8px;
@@ -2614,81 +2614,81 @@ and (pointer: coarse) {
 (min-width: 640px) and (max-width: 1366px)
 and (pointer: coarse) {
 
-  .qa-live[data-mode="SOLO_BATTLE"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] {
     --qa-gap: 4px;
     --qa-padding: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-live-header {
     padding-block: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-game-panel {
     gap: 5px !important;
     padding-block: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-round {
     gap: 5px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-round-status {
     padding: 4px 8px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-question-content {
     padding-block: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-answer-grid {
     gap: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-answer {
     min-block-size: 44px !important;
     padding-block: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-ready-buzzer .qa-buzzer-ring {
     inline-size: clamp(100px, 11dvh, 145px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-leaderboard {
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-leaderboard article {
     padding-top: 6px !important;
     zoom: 0.45 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-round-result {
     padding: 8px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-round-result p {
     margin-top: 4px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     height: 24dvh !important;
     max-height: 24dvh !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result :is(h1, h2, p, div) {
     margin-top: 4px !important;
   }
@@ -2698,24 +2698,24 @@ and (pointer: coarse) {
 
 @media (min-width: 640px) and (max-width: 1366px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
   .qa-answer-slot {
     display: block !important;
     order: 3 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
   .qa-answer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 8px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
   .qa-question-slot {
     order: 2 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="false"]
   .qa-ready-buzzer {
     order: 4 !important;
   }
@@ -2723,7 +2723,7 @@ and (pointer: coarse) {
 
 @media (min-width: 640px) and (max-width: 1366px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-broadcast="false"][data-large-studio="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-broadcast="false"][data-large-studio="false"]
   .qa-answer-slot {
     display: block !important;
     order: 3 !important;
@@ -2735,46 +2735,46 @@ and (pointer: coarse) {
 @media (min-width: 640px) and (max-width: 1366px)
 and (orientation: portrait) {
 
-  .qa-live[data-mode="SOLO_BATTLE"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"] {
     display: flex;
     flex-direction: column;
     min-height: 100dvh;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:not([data-phase="FINISHED"])
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:not([data-phase="FINISHED"])
   .qa-game-panel {
     flex: 1;
     justify-content: space-evenly;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]:not([data-phase="FINISHED"])
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]:not([data-phase="FINISHED"])
   .qa-round {
     gap: clamp(8px, 1.2dvh, 16px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-ready-buzzer .qa-buzzer-ring {
     inline-size: clamp(150px, 15dvh, 200px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-buzzer-label {
     white-space: nowrap;
     font-size: 20px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"]
   .qa-leaderboard article {
     zoom: 0.6 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     height: 35dvh !important;
     max-height: 35dvh !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-game-panel {
     flex: 1;
     justify-content: space-evenly;
@@ -2786,20 +2786,20 @@ and (orientation: portrait) {
 @media (min-width: 640px) and (max-width: 1366px)
 and (orientation: portrait) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     height: 40dvh !important;
     max-height: 40dvh !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-game-panel {
     flex: 1 0 auto !important;
     justify-content: space-evenly !important;
     gap: 12px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-leaderboard article {
     zoom: 0.65 !important;
   }
@@ -2810,7 +2810,7 @@ and (orientation: portrait) {
 @media (min-width: 1100px) and (max-width: 1366px)
 and (orientation: landscape) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     height: 100% !important;
     max-height: none !important;
@@ -2824,11 +2824,11 @@ and (orientation: landscape) {
 @media (min-width: 1100px) and (max-width: 1366px)
 and (orientation: landscape) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"] {
     min-height: 100dvh;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     position: fixed !important;
     inset: 0 !important;
@@ -2843,29 +2843,29 @@ and (orientation: landscape) {
 
 @media (min-width: 1920px) and (min-height: 1000px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions {
     padding: clamp(12px, 1vw, 36px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions button {
     min-height: clamp(64px, 7dvh, 150px) !important;
     font-size: clamp(20px, 1.3vw, 48px) !important;
     padding: 12px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions button .text-xl {
     font-size: clamp(24px, 1.5vw, 56px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions button .text-xs {
     font-size: clamp(14px, 0.9vw, 32px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions button svg {
     width: clamp(24px, 1.5vw, 56px);
     height: clamp(24px, 1.5vw, 56px);
@@ -2875,7 +2875,7 @@ and (orientation: landscape) {
 
 @media (min-width: 1920px) and (min-height: 1000px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-final-actions {
     width: 18vw !important;
     max-width: 18vw !important;
@@ -2883,18 +2883,18 @@ and (orientation: landscape) {
     justify-self: end;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-final-actions button {
     min-height: 8dvh !important;
     font-size: clamp(24px, 1.5vw, 58px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-final-actions button .text-xl {
     font-size: clamp(30px, 1.8vw, 70px) !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-final-actions button .text-xs {
     font-size: clamp(16px, 1vw, 38px) !important;
   }
@@ -2904,48 +2904,48 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"][data-large-studio="true"]
   .qa-game-panel {
     width: 24vw !important;
     inline-size: 24vw !important;
     zoom: 1 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard {
     width: 15vw !important;
     inline-size: 15vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard article {
     zoom: 1.2 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-question-text {
     font-size: 48px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring {
     width: 500px !important;
     inline-size: 500px !important;
     max-inline-size: 100% !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring > button {
     width: 78% !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-icon {
     width: 80px !important;
     height: 80px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-label {
     font-size: 42px !important;
   }
@@ -2955,19 +2955,19 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-immersive="true"][data-large-studio="true"][data-phase="BUZZ_OPEN"] {
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-immersive="true"][data-large-studio="true"][data-phase="BUZZ_OPEN"] {
     --live-sidebar: 24vw !important;
     --live-score-width: 15vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-game-panel {
     zoom: 1 !important;
     width: 24vw !important;
     inline-size: 24vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard {
     width: 15vw !important;
     inline-size: 15vw !important;
@@ -2978,24 +2978,24 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-leaderboard article {
     zoom: 1.2 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring {
     inline-size: clamp(240px, 10vw, 380px) !important;
     max-inline-size: 100%;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-icon {
     inline-size: 60px;
     block-size: 60px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-label {
     font-size: 30px !important;
   }
@@ -3005,7 +3005,7 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring {
     width: 500px !important;
     inline-size: 500px !important;
@@ -3013,18 +3013,18 @@ and (orientation: landscape) {
     flex-shrink: 0;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-ring > button {
     width: 78% !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-icon {
     width: 80px !important;
     height: 80px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="BUZZ_OPEN"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="BUZZ_OPEN"]
   .qa-ready-buzzer .qa-buzzer-label {
     font-size: 42px !important;
   }
@@ -3034,46 +3034,46 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"][data-large-studio="true"]
   .qa-game-panel {
     width: 25vw !important;
     inline-size: 25vw !important;
     zoom: 1 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-question-text {
     font-size: 48px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid button {
     min-block-size: 110px;
     padding: 20px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-text {
     font-size: 36px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-confirm {
     min-height: 110px;
     font-size: 36px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-your-turn {
     font-size: 32px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-leaderboard {
     width: 15vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-leaderboard article {
     zoom: 1.2 !important;
   }
@@ -3081,25 +3081,25 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid {
     gap: 18px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer {
     min-block-size: 140px !important;
     padding: 20px !important;
     gap: 24px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-text {
     font-size: 48px !important;
     line-height: 1.25;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-letter {
     width: 76px !important;
     height: 76px !important;
@@ -3109,23 +3109,23 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid {
     gap: 24px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid > button {
     min-height: 170px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid .qa-answer-text {
     font-size: 56px !important;
     line-height: 1.25;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-confirm {
     min-height: 140px !important;
     font-size: 46px !important;
@@ -3137,23 +3137,23 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"][data-large-studio="true"]
   .qa-game-panel {
     width: 25vw !important;
     inline-size: 25vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"][data-large-studio="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"][data-large-studio="true"]
   .qa-question-text {
     font-size: 48px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid {
     gap: 24px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid > button {
     min-height: 170px !important;
     min-block-size: 170px !important;
@@ -3161,20 +3161,20 @@ and (orientation: landscape) {
     gap: 24px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-grid .qa-answer-text {
     font-size: 56px !important;
     line-height: 1.25;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-answer-letter {
     width: 76px !important;
     height: 76px !important;
     font-size: 38px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ANSWERING"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ANSWERING"]
   .qa-confirm {
     min-height: 140px !important;
     font-size: 46px !important;
@@ -3185,60 +3185,60 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"][data-large-studio="true"]
   .qa-game-panel {
     width: 25vw !important;
     inline-size: 25vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-question-text {
     font-size: 48px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-grid {
     gap: 18px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-grid > button {
     min-block-size: 110px !important;
     padding: 16px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-text {
     font-size: 48px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result {
     padding: 24px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result h2 {
     font-size: 48px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result p {
     font-size: 32px !important;
     line-height: 1.4;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-round-result p.text-amber-300 {
     font-size: 56px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-leaderboard {
     width: 15vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-leaderboard article {
     zoom: 1.2 !important;
   }
@@ -3248,23 +3248,23 @@ and (orientation: landscape) {
 
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"][data-large-studio="true"]
   .qa-game-panel {
     width: 25vw !important;
     inline-size: 25vw !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"][data-large-studio="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"][data-large-studio="true"]
   .qa-question-text {
     font-size: 48px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-grid {
     gap: 24px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-grid > button {
     min-height: 170px !important;
     min-block-size: 170px !important;
@@ -3272,20 +3272,20 @@ and (orientation: landscape) {
     gap: 24px;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-grid .qa-answer-text {
     font-size: 56px !important;
     line-height: 1.25;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-answer-letter {
     width: 76px !important;
     height: 76px !important;
     font-size: 38px !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="ROUND_RESULT"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="ROUND_RESULT"]
   .qa-confirm {
     min-height: 140px !important;
     font-size: 46px !important;
@@ -4053,7 +4053,7 @@ and (orientation: portrait) {
 @media (min-width: 640px) and (max-width: 1366px)
 and (orientation: portrait) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     position: fixed !important;
     inset: 0 !important;
@@ -4063,7 +4063,7 @@ and (orientation: portrait) {
     z-index: -10 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-game-panel {
     display: grid !important;
     grid-template-columns: 24% minmax(0, 1fr) 26%;
@@ -4073,23 +4073,23 @@ and (orientation: portrait) {
     align-items: center;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-result {
     display: none !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-leaderboard {
     grid-column: 1;
     grid-row: 1;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-leaderboard > div {
     grid-template-columns: 1fr;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-final-actions {
     grid-column: 3;
     grid-row: 1;
@@ -4099,19 +4099,19 @@ and (orientation: portrait) {
 @media (min-width: 640px) and (max-width: 1366px)
 and (orientation: portrait) {
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"][data-immersive="true"]
   .qa-studio-background {
     z-index: 0 !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-game-panel {
     position: relative;
     z-index: 10;
     background: transparent !important;
   }
 
-  .qa-live[data-mode="SOLO_BATTLE"][data-phase="FINISHED"]
+  .qa-live[data-mode="SOLO_BATTLE"][data-broadcast="false"][data-phase="FINISHED"]
   .qa-live-header {
     z-index: 20;
   }
@@ -5335,7 +5335,7 @@ and (orientation: portrait) {
 
 /* LOCAL — DESKTOP BROADCAST */
 @media (min-width: 1100px) and (max-width: 1919px) {
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   :is(.qa-question-slot, .qa-answer-slot) {
     display: none !important;
   }
@@ -5344,7 +5344,7 @@ and (orientation: portrait) {
 /* LOCAL — RESPONSIVE BROADCAST EVENTS */
 @media (min-width: 1100px) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   :is(.qa-active-player, .qa-round-result) {
     display: block !important;
     position: fixed !important;
@@ -5358,28 +5358,28 @@ and (orientation: portrait) {
     z-index: 20;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-active-name {
     font-size: clamp(24px, 2.5vw, 100px);
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-active-player p:not(.qa-active-name) {
     font-size: clamp(13px, 1vw, 40px);
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-round-result h2 {
     color: #4ade80;
     font-size: clamp(22px, 2vw, 80px);
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-round-result p {
     font-size: clamp(14px, 1.1vw, 44px);
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-round-result p.text-amber-300 {
     font-size: clamp(30px, 3vw, 120px);
   }
@@ -5388,7 +5388,7 @@ and (orientation: portrait) {
 /* LOCAL — BROADCAST SIDE PANEL SPACING */
 @media (min-width: 1100px) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   :is(
     .qa-active-player,
     .qa-round-result
@@ -5398,7 +5398,7 @@ and (orientation: portrait) {
     left: 0.8vw !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   :is(
     [data-phase="BUZZ_OPEN"],
     [data-phase="ANSWERING"],
@@ -5407,7 +5407,7 @@ and (orientation: portrait) {
     --live-sidebar: 18vw !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]:not([data-phase="FINISHED"])
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]:not([data-phase="FINISHED"])
   .qa-game-panel {
     width: 18vw !important;
     inline-size: 18vw !important;
@@ -5419,14 +5419,14 @@ and (orientation: portrait) {
 @media (min-width: 1100px) and (max-width: 1366px)
   and (orientation: landscape) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   :is(.qa-active-player, .qa-round-result) {
     width: 11vw !important;
     max-width: 11vw !important;
     left: 0.5vw !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]:not([data-phase="FINISHED"])
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]:not([data-phase="FINISHED"])
   .qa-game-panel {
     width: 11vw !important;
     inline-size: 11vw !important;
@@ -5439,7 +5439,7 @@ and (orientation: portrait) {
 @media (min-width: 640px) and (max-width: 1366px)
 and (orientation: portrait) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     position: fixed !important;
     inset: 0 !important;
@@ -5449,7 +5449,7 @@ and (orientation: portrait) {
     z-index: -10 !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-game-panel {
     display: grid !important;
     grid-template-columns: 24% minmax(0, 1fr) 26%;
@@ -5459,23 +5459,23 @@ and (orientation: portrait) {
     align-items: center;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-result {
     display: none !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-leaderboard {
     grid-column: 1;
     grid-row: 1;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-leaderboard > div {
     grid-template-columns: 1fr;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions {
     grid-column: 3;
     grid-row: 1;
@@ -5485,19 +5485,19 @@ and (orientation: portrait) {
 @media (min-width: 640px) and (max-width: 1366px)
 and (orientation: portrait) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"]
   .qa-studio-background {
     z-index: 0 !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-game-panel {
     position: relative;
     z-index: 10;
     background: transparent !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-live-header {
     z-index: 20;
   }
@@ -5505,7 +5505,7 @@ and (orientation: portrait) {
 
 /* LOCAL — TV BROADCAST */
 @media (min-width: 1920px) {
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-immersive="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-immersive="true"]
   :is(.qa-question-slot, .qa-answer-slot) {
     display: none !important;
   }
@@ -5514,30 +5514,30 @@ and (orientation: portrait) {
 /* LOCAL — FULL HD BROADCAST FINAL */
 @media (min-width: 1920px) and (max-width: 2559px) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions {
     width: 18vw !important;
     max-width: 18vw !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button {
     min-height: 8dvh !important;
     font-size: 24px !important;
     padding: 14px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button span.block.text-xl {
     font-size: 32px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button span.block.text-xs {
     font-size: 18px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-leaderboard article {
     zoom: 0.85 !important;
   }
@@ -5546,7 +5546,7 @@ and (orientation: portrait) {
 /* LOCAL — FULL HD FINAL ACTIONS ALIGNMENT */
 @media (min-width: 1920px) and (max-width: 2559px) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions {
     width: 15vw !important;
     max-width: 15vw !important;
@@ -5556,7 +5556,7 @@ and (orientation: portrait) {
     box-sizing: border-box;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button {
     width: 100% !important;
     min-width: 0 !important;
@@ -5567,50 +5567,50 @@ and (orientation: portrait) {
 /* LOCAL — 4K BROADCAST COMPLETE */
 @media (min-width: 2560px) and (min-height: 1440px) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-live-header {
     zoom: 2;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-round-status {
     zoom: 2;
     padding: 16px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   :is(.qa-active-player, .qa-round-result) {
     width: 15vw !important;
     max-width: 15vw !important;
     padding: 32px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-active-name {
     font-size: 64px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-round-result h2 {
     font-size: 56px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-round-result p {
     font-size: 36px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-round-result p.text-amber-300 {
     font-size: 80px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-leaderboard article {
     zoom: 1.7 !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions {
     width: 15vw !important;
     max-width: 15vw !important;
@@ -5620,7 +5620,7 @@ and (orientation: portrait) {
     box-sizing: border-box;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button {
     width: 100% !important;
     min-width: 0 !important;
@@ -5630,12 +5630,12 @@ and (orientation: portrait) {
     white-space: normal !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button span.block.text-xl {
     font-size: 64px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button span.block.text-xs {
     font-size: 36px !important;
   }
@@ -7101,45 +7101,45 @@ and (orientation: landscape) {
 
 @media (max-width: 639px) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"] {
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"] {
     --qa-gap: 4px !important;
     --qa-padding: 6px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-game-panel {
     gap: 4px !important;
     padding-block: 4px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-leaderboard {
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"]
   .qa-leaderboard article {
     zoom: 0.5 !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"][data-immersive="true"][data-training="false"]
   .qa-studio-background {
     height: 18dvh !important;
     max-height: 18dvh !important;
     min-height: 0 !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-result {
     padding: 8px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions {
     padding: 6px !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="FINISHED"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="FINISHED"]
   .qa-final-actions button {
     min-height: 44px !important;
     padding: 6px !important;
@@ -7151,12 +7151,12 @@ and (orientation: landscape) {
 @media (min-width: 640px) and (max-width: 1366px)
 and (orientation: portrait) {
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="ANSWERING"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="ANSWERING"]
   .qa-leaderboard article {
     zoom: 0.6 !important;
   }
 
-  .qa-live[data-mode="LOCAL"][data-broadcast="true"][data-phase="ANSWERING"]
+  .qa-live:is([data-mode="LOCAL"],[data-mode="SOLO_TRAINING"],[data-mode="SOLO_BATTLE"])[data-broadcast="true"][data-phase="ANSWERING"]
   .qa-leaderboard {
     padding: 8px !important;
   }

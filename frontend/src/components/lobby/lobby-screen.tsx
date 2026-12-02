@@ -149,7 +149,11 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
     isHost ||
     (
       session?.role === 'PLAYER' &&
-      lobby?.mode === 'LOCAL'
+      (
+        lobby?.mode === 'LOCAL' ||
+        lobby?.mode === 'SOLO_TRAINING' ||
+        lobby?.mode === 'SOLO_BATTLE'
+      )
     );
 
   useEffect(() => {
@@ -200,7 +204,11 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
     session?.role === 'HOST' ||
     (
       session?.role === 'PLAYER' &&
-      lobby?.mode === 'LOCAL'
+      (
+        lobby?.mode === 'LOCAL' ||
+        lobby?.mode === 'SOLO_TRAINING' ||
+        lobby?.mode === 'SOLO_BATTLE'
+      )
     );
 
   const canStart =
@@ -742,7 +750,12 @@ export function LobbyScreen({ code }: LobbyScreenProps) {
 
                     {!enoughPlayers && (
                       <p className="text-center text-xs min-[120rem]:text-lg min-[160rem]:text-2xl text-slate-400">
-                        {t('minimumPlayers')}
+                        {t(
+                          lobby?.mode === 'SOLO_TRAINING' ||
+                          lobby?.mode === 'SOLO_BATTLE'
+                            ? 'minimumSoloPlayer'
+                            : 'minimumPlayers'
+                        )}
                       </p>
                     )}
 

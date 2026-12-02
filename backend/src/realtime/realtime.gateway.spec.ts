@@ -67,10 +67,10 @@ describe('Game start permissions', () => {
     },
   );
 
-  it('PLAYER can start LOCAL', async () => {
-    realtimeService.getLobbyState.mockResolvedValue({
-      mode: 'LOCAL',
-    });
+  it.each(['LOCAL', 'SOLO_TRAINING', 'SOLO_BATTLE'])(
+    'PLAYER can start %s',
+    async (mode) => {
+    realtimeService.getLobbyState.mockResolvedValue({ mode });
 
     const result = await gateway.handleGameStart(
       createSocket('PLAYER'),
@@ -81,7 +81,7 @@ describe('Game start permissions', () => {
     expect(gameEngine.start).toHaveBeenCalledWith('test-room');
   });
 
-  it.each(modes.filter(mode => mode !== 'LOCAL'))(
+  it.each(['ONLINE', 'HYBRID'])(
     'PLAYER cannot start %s',
     async (mode) => {
       realtimeService.getLobbyState.mockResolvedValue({ mode });

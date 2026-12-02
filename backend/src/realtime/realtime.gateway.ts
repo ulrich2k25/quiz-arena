@@ -406,7 +406,10 @@ export class RealtimeGateway
           participant.roomId,
         );
 
-        if (!lobby || lobby.mode !== 'LOCAL') {
+        if (
+          !lobby ||
+          !['LOCAL', 'SOLO_TRAINING', 'SOLO_BATTLE'].includes(lobby.mode)
+        ) {
           return {
             success: false,
             error: 'HOST_PERMISSION_REQUIRED',
@@ -614,7 +617,10 @@ export class RealtimeGateway
           participant.roomId,
         );
 
-        if (!lobby || lobby.mode !== 'LOCAL') {
+        if (
+          !lobby ||
+          !['LOCAL', 'SOLO_TRAINING', 'SOLO_BATTLE'].includes(lobby.mode)
+        ) {
           return {
             success: false,
             error: 'HOST_PERMISSION_REQUIRED',
